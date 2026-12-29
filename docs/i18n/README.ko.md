@@ -1,5 +1,1236 @@
+<div align="center">
+
+[🇺🇸 EN](../../README.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · **🇰🇷 한국어** · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md) · [🇪🇸 ES](README.es.md)
+
 # Explainer Video Studio
 
-**By Sushil Kumar Sah** · [@Sushil25742](https://github.com/Sushil25742)
+<p align="center"><b>By Sushil Kumar Sah</b></p>
 
-133 deterministic Three.js/Canvas explainer, Shorts and thumbnail templates in pure code, $0 AI generation cost. See the main [README](../../README.md) for collections, quick start and license.
+**인기 YouTube 3D 및 애니메이션 채널 100+곳의 스타일을 코드만으로 재현하세요. AI 생성 비용은 $0입니다.**
+
+<p align="center">
+  <a href="https://github.com/Sushil25742/explainer-video-studio/stargazers"><img src="https://img.shields.io/github/stars/Sushil25742/explainer-video-studio?style=flat-square&logo=github&color=18181b" alt="GitHub Stars" /></a>
+  <a href="#styles"><img src="https://img.shields.io/badge/YouTube_Styles-100%2B-ef4444?style=flat-square&logo=youtube&logoColor=white" alt="100+ YouTube Styles" /></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
+</p>
+
+💬 **프롬프트 1줄** → 🎨 **100+ 인기 YouTube 스타일 선택** → 🎬 **1080p 완성 영상 로컬 렌더링 (음성·자막 포함)**
+
+<br/>
+
+Editorial, Science, Documentary, Maths, Mystery, Engineering 등의 스타일을 제공합니다. `Three.js`, `WebGL`, `Canvas` 기반의 **결정론적 템플릿 133개** 중 **33개**는 개발자용 3D 제품 출시 영상, CLI 데모, 쇼츠용입니다. **Claude Code**, **Codex**, **Antigravity**, **Cursor**로 1080p 영상을 로컬에서 렌더링하세요.
+
+[빠른 시작](#quick-start) · [133가지 스타일](#styles) · [FAQ](#faq) · [커뮤니티](#community)
+
+[**▶ 사운드 켜고 시청 & 100+ 스타일 라이브 체험 ↗**](https://github.com/Sushil25742/explainer-video-studio)
+
+<br/>
+
+<a href="https://github.com/Sushil25742/explainer-video-studio">
+  <img src="../readme/trailer-hero.webp" width="100%" alt="Explainer Video Studio — Official Launch Trailer" />
+</a>
+
+</div>
+
+---
+
+## 왜 Explainer Video Studio 인가요?
+
+| 방식 | 텍스트·데이터 정확도 | 영상당 비용 | 작업량 & 스타일 라이브러리 |
+| :--- | :--- | :--- | :--- |
+| **AI 영상 모델** (Sora / Runway / Kling) | 글자 깨짐 및 수치·차트 왜곡 빈번 | $5 – $30 / 회 (반복 뽑기) | 스타일 유지 불가, 수정 시 전체 재생성 |
+| **직접 코딩** (Remotion / Manim) | 선명하고 정확한 텍스트 | $0 | 씬과 카메라 구성을 매번 수백 줄 코딩 |
+| **Explainer Video Studio (본 스킬)** | **1080p 코드 렌더링 + 자동 겹침 QA** | **$0 API 요금** | **프롬프트 1줄로 100+ 검증된 YouTube 화풍 즉시 적용** |
+
+---
+
+## 코드로 재현한 인기 YouTube 영상 스타일
+
+수백만 구독자 해설·다큐멘터리 채널의 시그니처 3D 및 모션 그래픽을 Three.js와 Canvas 코드만으로 구현했습니다. 카드를 클릭해 실시간 미리보기 및 프롬프트를 복사하세요:
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/desktop-stickman-studio.webp" width="100%" alt="Desktop Stickman Animation" /></a><br/>
+      <a href="../../styles/desktop-stickman-studio/STYLE.md"><b>Desktop Stickman Animation</b></a><br/>
+      <sub>A stick figure steals the marquee tool and turns the tables on a very pushy cursor.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/flat-vector-cosmos.webp" width="100%" alt="Flat Vector Science Cosmos" /></a><br/>
+      <a href="../../styles/flat-vector-cosmos/STYLE.md"><b>Flat Vector Science Cosmos</b></a><br/>
+      <sub>A seaside expedition follows a beam of white light through a crystal and into a sky full of color.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/storybook-editorial-cutout.webp" width="100%" alt="Storybook Paper-Cut Animation" /></a><br/>
+      <a href="../../styles/storybook-editorial-cutout/STYLE.md"><b>Storybook Paper-Cut Animation</b></a><br/>
+      <sub>A breeze turns a dandelion's white filaments into a tiny traveler's parachute.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/editorial-halftone.webp" width="100%" alt="Editorial Halftone &amp; Relief Map" /></a><br/>
+      <a href="../../styles/editorial-halftone/STYLE.md"><b>Editorial Halftone &amp; Relief Map</b></a><br/>
+      <sub>Trace Vancouver’s shoreline from orbit, then see how a slender tower meets the street.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/llm-transformer-3d.webp" width="100%" alt="3D Neural &amp; Math Matrix" /></a><br/>
+      <a href="../../styles/llm-transformer-3d/STYLE.md"><b>3D Neural &amp; Math Matrix</b></a><br/>
+      <sub>Follow four tokens through a stack of matrices to see how context shapes the next word.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/geopolitics-chokepoint.webp" width="100%" alt="3D Geopolitical Map &amp; Globe" /></a><br/>
+      <a href="../../styles/geopolitics-chokepoint/STYLE.md"><b>3D Geopolitical Map &amp; Globe</b></a><br/>
+      <sub>Dive from a paper globe to tanker level, measure a strait and follow the oil east.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/noir-dossier.webp" width="100%" alt="Dark Minimalist Mystery Dossier" /></a><br/>
+      <a href="../../styles/noir-dossier/STYLE.md"><b>Dark Minimalist Mystery Dossier</b></a><br/>
+      <sub>An ink portrait leads to a single red landing and two witnesses, seventy-five minutes apart.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/crime-room-3d.webp" width="100%" alt="3D Isometric Crime Scene" /></a><br/>
+      <a href="../../styles/crime-room-3d/STYLE.md"><b>3D Isometric Crime Scene</b></a><br/>
+      <sub>A steel door swings open. Follow a seven-second walk through the vault, then read the route on the floor plan.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/machine-cutaway-3d.webp" width="100%" alt="3D Engineering Cutaway" /></a><br/>
+      <a href="../../styles/machine-cutaway-3d/STYLE.md"><b>3D Engineering Cutaway</b></a><br/>
+      <sub>Follow a moving part from the whole machine into a working cross section and back.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/3d-globe-network.webp" width="100%" alt="3D Subsea &amp; Orbital Network" /></a><br/>
+      <a href="../../styles/3d-globe-network/STYLE.md"><b>3D Subsea &amp; Orbital Network</b></a><br/>
+      <sub>Trace a signal across the Atlantic, inside an armored fiber cable and through low Earth orbit.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/hardware-engineering-3d.webp" width="100%" alt="3D Microchip &amp; Silicon Cutaway" /></a><br/>
+      <a href="../../styles/hardware-engineering-3d/STYLE.md"><b>3D Microchip &amp; Silicon Cutaway</b></a><br/>
+      <sub>Follow a processor from its voltage regulators down to a single conducting channel.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/wealth-scale-skyscraper.webp" width="100%" alt="3D City-Scale Size Comparison" /></a><br/>
+      <a href="../../styles/wealth-scale-skyscraper/STYLE.md"><b>3D City-Scale Size Comparison</b></a><br/>
+      <sub>Stand beside a million-dollar cube, then watch a thousand of them rise above the city.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+
+---
+
+<a id="quick-start"></a>
+
+## 빠른 시작
+
+Works locally with **Claude Code**, **OpenAI Codex**, **Google Antigravity**, and **Cursor** — no paid image or video API keys needed.
+
+### 1. 코딩 에이전트로 설치
+
+아래 메시지를 에이전트에게 전송하세요:
+
+```text
+https://github.com/Sushil25742/explainer-video-studio 저장소를 클론하고 npm install 실행 후 skills/explainer-video-studio/SKILL.md 를 읽어줘.
+```
+
+또는 [skills.sh](https://skills.sh)로 명령어 한 줄 설치:
+
+```bash
+npx skills add Sushil25742/explainer-video-studio
+```
+
+### 2. 원하는 영상을 자연어로 설명
+
+**YouTube 3D · 애니메이션 해설 영상:**
+
+```text
+explainer-video의 wealth-scale-skyscraper 스타일로 100만 달러와 10억 달러의 물리적 높이를 비교하는 25초 16:9 영상을 내레이션, 자막, 효과음과 함께 1080p MP4로 제작해 줘.
+```
+
+**개발자 제품 · 오픈소스 3D 런칭 영상:**
+
+```text
+explainer-video로 내 프로젝트의 핵심 특징을 읽고 saas-spatial-tour 또는 laptop-3d-showcase 스타일로 20초 16:9 3D 제품 출시 영상을 1080p MP4로 만들어 줘.
+```
+
+<details>
+<summary><b>Manual CLI setup (Antigravity / Claude Code / Codex / Cursor)</b></summary>
+
+```bash
+# One-line CLI install via skills.sh (Claude Code / Codex / Cursor / Antigravity)
+npx skills add Sushil25742/explainer-video-studio
+
+# Or manual full-engine clone
+git clone https://github.com/Sushil25742/explainer-video-studio.git
+cd explainer-video-studio
+npm install
+
+# Google Antigravity (loads Skill + Explainer Studio side-pane + director agent)
+agy plugin install .
+
+# Claude Code
+ln -s "$PWD/skills/explainer-video-studio" ~/.claude/skills/explainer-video-studio-studio
+
+# OpenAI Codex / Cursor
+ln -s "$PWD/skills/explainer-video-studio" ~/.codex/skills/explainer-video-studio-studio
+```
+
+</details>
+
+---
+
+<a id="styles"></a>
+
+## 전체 카탈로그 — 8개 컬렉션 133가지 스타일
+
+모든 템플릿이 **`16:9`** · **`9:16`** 화면을 네이티브 지원합니다 — 아래 컬렉션을 클릭해 미리보기를 펼쳐 보세요:
+
+<a id="01-product-launch"></a>
+<details>
+<summary><b>01 · 제품 출시 · SaaS 런칭</b> &nbsp;<code>11 개</code> &nbsp;<sub>3D Laptop · Spatial Glass · Commit Skyline</sub></summary>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Sushil25742/explainer-video-studio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../readme/stations/01-product-launch-en-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="../readme/stations/01-product-launch-en-light.webp" />
+    <img src="../readme/stations/01-product-launch-en-light.webp" width="100%" alt="01 · 제품 출시 · SaaS 런칭" />
+  </picture>
+  </a>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/laptop-3d-showcase.webp" width="100%" alt="Titanium Laptop Reveal" /></a><br/>
+      <a href="../../styles/laptop-3d-showcase/STYLE.md"><b>Titanium Laptop Reveal</b></a><br/>
+      <sub>A hinged notebook opens on a porcelain turntable. Its live blue display carries the camera into a personalized repository launch.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/saas-spatial-tour.webp" width="100%" alt="Spatial Glass Walkthrough" /></a><br/>
+      <a href="../../styles/saas-spatial-tour/STYLE.md"><b>Spatial Glass Walkthrough</b></a><br/>
+      <sub>Perspective-tilted frosted workspace with animated cursor choreography, Command-K modal, and live metrics.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/iphone-spatial-reel.webp" width="100%" alt="Mobile Studio Reel" /></a><br/>
+      <a href="../../styles/iphone-spatial-reel/STYLE.md"><b>Mobile Studio Reel</b></a><br/>
+      <sub>Warm cyclorama 3D smartphone showcase with live Dynamic Island waveforms and swipeable cards.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/spatial-command-k.webp" width="100%" alt="Command-K Spotlight" /></a><br/>
+      <a href="../../styles/spatial-command-k/STYLE.md"><b>Command-K Spotlight</b></a><br/>
+      <sub>Aurora mesh-gradient shader behind a frosted spotlight bar, keystroke search, and edge deployment pulse.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/code-3d-skyline.webp" width="100%" alt="Commit Skyline" /></a><br/>
+      <a href="../../styles/code-3d-skyline/STYLE.md"><b>Commit Skyline</b></a><br/>
+      <sub>Isometric 3D city of emerald contribution towers with low-altitude camera fly-through and release milestones.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/bento-keynote.webp" width="100%" alt="Keynote Bento Grid" /></a><br/>
+      <a href="../../styles/bento-keynote/STYLE.md"><b>Keynote Bento Grid</b></a><br/>
+      <sub>Daylight architectural Bento layout with macro camera dives into custom silicon and performance tiles.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/product-launch-teaser.webp" width="100%" alt="Launch Day Reel" /></a><br/>
+      <a href="../../styles/product-launch-teaser/STYLE.md"><b>Launch Day Reel</b></a><br/>
+      <sub>Before-and-after workflow contrast, 3D product card flip, maker quotes, and launch-day milestone lockup.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/before-after-ux-slider.webp" width="100%" alt="Before &amp; After Split Wipe" /></a><br/>
+      <a href="../../styles/before-after-ux-slider/STYLE.md"><b>Before &amp; After Split Wipe</b></a><br/>
+      <sub>One checkout stays in register as a laser handle strips away competing controls.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/pricing-tier-magnet.webp" width="100%" alt="SaaS Pricing &amp; Pro-Tier Spotlight" /></a><br/>
+      <a href="../../styles/pricing-tier-magnet/STYLE.md"><b>SaaS Pricing &amp; Pro-Tier Spotlight</b></a><br/>
+      <sub>Three glass plans orbit a billing switch before the Pro cohort resolves into monthly revenue.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/founder-mrr-milestone.webp" width="100%" alt="Founder Revenue Milestone" /></a><br/>
+      <a href="../../styles/founder-mrr-milestone/STYLE.md"><b>Founder Revenue Milestone</b></a><br/>
+      <sub>Follow the first subscription through a sapphire ledger to a five-figure monthly run rate.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/glb-3d-showcase.webp" width="100%" alt="Showcase Your Own 3D Model" /></a><br/>
+      <a href="../../styles/glb-3d-showcase/STYLE.md"><b>Showcase Your Own 3D Model</b></a><br/>
+      <sub>Drop a .glb file exported from Blender into the template. Show your model in studio lighting, keep its animation and render both landscape and portrait video.</sub>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+</details>
+
+<a id="02-viral-shorts"></a>
+<details>
+<summary><b>02 · 쇼츠 훅 · 카운트다운</b> &nbsp;<code>11 개</code> &nbsp;<sub>Original studio styles</sub></summary>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Sushil25742/explainer-video-studio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../readme/stations/02-viral-shorts-en-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="../readme/stations/02-viral-shorts-en-light.webp" />
+    <img src="../readme/stations/02-viral-shorts-en-light.webp" width="100%" alt="02 · 쇼츠 훅 · 카운트다운" />
+  </picture>
+  </a>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/kinetic-stomp-drums.webp" width="100%" alt="Percussion Type Stomp" /></a><br/>
+      <a href="../../styles/kinetic-stomp-drums/STYLE.md"><b>Percussion Type Stomp</b></a><br/>
+      <sub>Full-bleed color inversions and beat-synced typographic slams built for fast-paced teasers.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/social-thread-viral.webp" width="100%" alt="Thread &amp; Chat Breakdown" /></a><br/>
+      <a href="../../styles/social-thread-viral/STYLE.md"><b>Thread &amp; Chat Breakdown</b></a><br/>
+      <sub>3D-angled social post thread paired with team chat excerpts and optical highlight zoom.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/year-wrapped-recap.webp" width="100%" alt="Annual Wrapped Reel" /></a><br/>
+      <a href="../../styles/year-wrapped-recap/STYLE.md"><b>Annual Wrapped Reel</b></a><br/>
+      <sub>Kinetic geometric ribbons, rolling milestone odometers, ranked highlights, and summary persona card.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/satire-punch-explainer.webp" width="100%" alt="Satire Punch Explainer" /></a><br/>
+      <a href="../../styles/satire-punch-explainer/STYLE.md"><b>Satire Punch Explainer</b></a><br/>
+      <sub>A smug stick figure makes one tiny change. Hand-lettered punchlines and a row of toppling dominoes do the rest.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/quiz-countdown-hook.webp" width="100%" alt="5-Second Brain-Teaser Quiz Reel" /></a><br/>
+      <a href="../../styles/quiz-countdown-hook/STYLE.md"><b>5-Second Brain-Teaser Quiz Reel</b></a><br/>
+      <sub>Three folds, one hole, and five seconds to call the result.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/receipt-expose-scroll.webp" width="100%" alt="Itemized Cost Receipt Unroll" /></a><br/>
+      <a href="../../styles/receipt-expose-scroll/STYLE.md"><b>Itemized Cost Receipt Unroll</b></a><br/>
+      <sub>An adding machine follows a cabin quote all the way to checkout.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/day30-challenge-tracker.webp" width="100%" alt="30-Day Experiment Scoreboard" /></a><br/>
+      <a href="../../styles/day30-challenge-tracker/STYLE.md"><b>30-Day Experiment Scoreboard</b></a><br/>
+      <sub>A printmaker's order log stamps every sale and every quiet day.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/quote-highlighter-reel.webp" width="100%" alt="Editorial Book Quote Highlighter" /></a><br/>
+      <a href="../../styles/quote-highlighter-reel/STYLE.md"><b>Editorial Book Quote Highlighter</b></a><br/>
+      <sub>An open clothbound book becomes a two-color pull quote you can pass on.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/viral-retention-hook.webp" width="100%" alt="3-Second Pattern-Interrupt Hook" /></a><br/>
+      <a href="../../styles/viral-retention-hook/STYLE.md"><b>3-Second Pattern-Interrupt Hook</b></a><br/>
+      <sub>A drop jumps back into the pipette, posing a question that holds the cut together.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/casually-minimal-doodle.webp" width="100%" alt="Deadpan Minimalist Stick Doodle" /></a><br/>
+      <a href="../../styles/casually-minimal-doodle/STYLE.md"><b>Deadpan Minimalist Stick Doodle</b></a><br/>
+      <sub>A crooked marker line, an uncomfortably long stare and a chart that gives away the joke.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/infographics-flat-motion.webp" width="100%" alt="Bold Flat Motion Infographic" /></a><br/>
+      <a href="../../styles/infographics-flat-motion/STYLE.md"><b>Bold Flat Motion Infographic</b></a><br/>
+      <sub>A broker takes a four-dollar coupon from the bank steps to a crowded market and a classroom.</sub>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+</details>
+
+<a id="03-ai-tech"></a>
+<details>
+<summary><b>03 · AI 워크플로우 · 테크 리뷰</b> &nbsp;<code>18 개</code> &nbsp;<sub>Original studio styles</sub></summary>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Sushil25742/explainer-video-studio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../readme/stations/03-ai-tech-en-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="../readme/stations/03-ai-tech-en-light.webp" />
+    <img src="../readme/stations/03-ai-tech-en-light.webp" width="100%" alt="03 · AI 워크플로우 · 테크 리뷰" />
+  </picture>
+  </a>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/agent-swarm-orch.webp" width="100%" alt="Multi-Agent Topology" /></a><br/>
+      <a href="../../styles/agent-swarm-orch/STYLE.md"><b>Multi-Agent Topology</b></a><br/>
+      <sub>Central orchestrator fanning tasks across six live sandbox panes with self-healing QA feedback.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/cinema-code-diff.webp" width="100%" alt="Code Diff &amp; Flamegraph" /></a><br/>
+      <a href="../../styles/cinema-code-diff/STYLE.md"><b>Code Diff &amp; Flamegraph</b></a><br/>
+      <sub>Clean dark-mode editor showing a live algorithmic refactor alongside a collapsing latency flamegraph.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/cli-terminal-launch.webp" width="100%" alt="Frosted CLI Walkthrough" /></a><br/>
+      <a href="../../styles/cli-terminal-launch/STYLE.md"><b>Frosted CLI Walkthrough</b></a><br/>
+      <sub>Translucent terminal over an aurora desktop running a one-line build alongside a live preview window.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/llm-transformer-3d.webp" width="100%" alt="3D Neural &amp; Math Matrix" /></a><br/>
+      <a href="../../styles/llm-transformer-3d/STYLE.md"><b>3D Neural &amp; Math Matrix</b></a><br/>
+      <sub>Follow four tokens through a stack of matrices to see how context shapes the next word.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/system-arch-iso.webp" width="100%" alt="Isometric Cloud Diagram" /></a><br/>
+      <a href="../../styles/system-arch-iso/STYLE.md"><b>Isometric Cloud Diagram</b></a><br/>
+      <sub>Follow a profile request through an isometric server pool, Redis and PostgreSQL on a white diagram board.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/algorithm-manim-canvas.webp" width="100%" alt="Animated Algorithm Visualizer" /></a><br/>
+      <a href="../../styles/algorithm-manim-canvas/STYLE.md"><b>Animated Algorithm Visualizer</b></a><br/>
+      <sub>Watch two search fronts cross a river of violet ink and trace the same shortest path.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/intuitive-3d-physics.webp" width="100%" alt="Intuitive 3D Physics" /></a><br/>
+      <a href="../../styles/intuitive-3d-physics/STYLE.md"><b>Intuitive 3D Physics</b></a><br/>
+      <sub>Follow the red arrows around a gold circuit, then look inside the transistor to see what sets the electrons in motion.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/kinetic-data-poster.webp" width="100%" alt="Kinetic Data Poster" /></a><br/>
+      <a href="../../styles/kinetic-data-poster/STYLE.md"><b>Kinetic Data Poster</b></a><br/>
+      <sub>A red electric sedan races from a factory floor to a global delivery tally, one illustrated chart at a time.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/stat-chart-race.webp" width="100%" alt="Animated Bar Chart Race" /></a><br/>
+      <a href="../../styles/stat-chart-race/STYLE.md"><b>Animated Bar Chart Race</b></a><br/>
+      <sub>Follow ten colorful bars through a thousand years of changing ranks.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/ai-risk-creature-fable.webp" width="100%" alt="Illustrated Thought-Experiment Fable" /></a><br/>
+      <a href="../../styles/ai-risk-creature-fable/STYLE.md"><b>Illustrated Thought-Experiment Fable</b></a><br/>
+      <sub>A one-eyed guard earns a medal for locking up the rabbits it was meant to protect.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/ai-automation-pipeline.webp" width="100%" alt="Autonomous Content &amp; Lead Pipeline" /></a><br/>
+      <a href="../../styles/ai-automation-pipeline/STYLE.md"><b>Autonomous Content &amp; Lead Pipeline</b></a><br/>
+      <sub>Slate marbles pass through three brass gates and a glass prism. A stream of gold takes over the flywheel.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/old-vs-new-workflow.webp" width="100%" alt="Manual vs. AI Split Comparison" /></a><br/>
+      <a href="../../styles/old-vs-new-workflow/STYLE.md"><b>Manual vs. AI Split Comparison</b></a><br/>
+      <sub>Run one edit through a tangled timeline and a single command.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/prompt-to-profit-loop.webp" width="100%" alt="Multi-Channel Content Flywheel" /></a><br/>
+      <a href="../../styles/prompt-to-profit-loop/STYLE.md"><b>Multi-Channel Content Flywheel</b></a><br/>
+      <sub>Watch one research idea take five shapes and feed the next edition.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/side-hustle-scoreboard.webp" width="100%" alt="ROI Tier &amp; Ranking Scoreboard" /></a><br/>
+      <a href="../../styles/side-hustle-scoreboard/STYLE.md"><b>ROI Tier &amp; Ranking Scoreboard</b></a><br/>
+      <sub>Put five creator businesses on the same ninety-day score sheet.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/api-cost-showdown.webp" width="100%" alt="SaaS vs. Open-Source Cost Breakdown" /></a><br/>
+      <a href="../../styles/api-cost-showdown/STYLE.md"><b>SaaS vs. Open-Source Cost Breakdown</b></a><br/>
+      <sub>Break a monthly software bill into four replaceable line items.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/local-vs-cloud-stack.webp" width="100%" alt="Cloud vs. Local AI Architecture" /></a><br/>
+      <a href="../../styles/local-vs-cloud-stack/STYLE.md"><b>Cloud vs. Local AI Architecture</b></a><br/>
+      <sub>Follow a single prompt from a throttled cloud gate into a shielded GPU.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/tool-stack-blueprint.webp" width="100%" alt="Solo Creator Tech Stack Layers" /></a><br/>
+      <a href="../../styles/tool-stack-blueprint/STYLE.md"><b>Solo Creator Tech Stack Layers</b></a><br/>
+      <sub>Explode a one-person production line into four glass plates and follow one idea through it.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/hardware-engineering-3d.webp" width="100%" alt="3D Microchip &amp; Silicon Cutaway" /></a><br/>
+      <a href="../../styles/hardware-engineering-3d/STYLE.md"><b>3D Microchip &amp; Silicon Cutaway</b></a><br/>
+      <sub>Follow a processor from its voltage regulators down to a single conducting channel.</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="04-documentary"></a>
+<details>
+<summary><b>04 · 심층 취재 · 사건 재구성</b> &nbsp;<code>14 개</code> &nbsp;<sub>Original studio styles</sub></summary>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Sushil25742/explainer-video-studio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../readme/stations/04-documentary-en-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="../readme/stations/04-documentary-en-light.webp" />
+    <img src="../readme/stations/04-documentary-en-light.webp" width="100%" alt="04 · 심층 취재 · 사건 재구성" />
+  </picture>
+  </a>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/business-empire-story.webp" width="100%" alt="Dark Tech Empire Documentary" /></a><br/>
+      <a href="../../styles/business-empire-story/STYLE.md"><b>Dark Tech Empire Documentary</b></a><br/>
+      <sub>Follow a graphics chip from a flight simulator to the racks of an AI data center.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/editorial-halftone.webp" width="100%" alt="Editorial Halftone &amp; Relief Map" /></a><br/>
+      <a href="../../styles/editorial-halftone/STYLE.md"><b>Editorial Halftone &amp; Relief Map</b></a><br/>
+      <sub>Trace Vancouver’s shoreline from orbit, then see how a slender tower meets the street.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/magnates-corkboard.webp" width="100%" alt="Investigative Evidence Board" /></a><br/>
+      <a href="../../styles/magnates-corkboard/STYLE.md"><b>Investigative Evidence Board</b></a><br/>
+      <sub>Follow a crimson thread from a shared mailbox to a midnight wire under a moving tungsten lamp.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/split-timeline-heist.webp" width="100%" alt="Split Timeline Heist" /></a><br/>
+      <a href="../../styles/split-timeline-heist/STYLE.md"><b>Split Timeline Heist</b></a><br/>
+      <sub>One clock follows a figure at a window and a car on the street until their paths meet.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/rise-and-fall-story.webp" width="100%" alt="Creator Rise &amp; Fall Documentary" /></a><br/>
+      <a href="../../styles/rise-and-fall-story/STYLE.md"><b>Creator Rise &amp; Fall Documentary</b></a><br/>
+      <sub>A skater spends four years building an audience. In three minutes, 4.2 million subscribers leave.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/aviation-blackbox-radar.webp" width="100%" alt="Flight Radar &amp; Black-Box Timeline" /></a><br/>
+      <a href="../../styles/aviation-blackbox-radar/STYLE.md"><b>Flight Radar &amp; Black-Box Timeline</b></a><br/>
+      <sub>Radar loses Flight 721. The recorders capture another 36 seconds.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/crime-room-3d.webp" width="100%" alt="3D Isometric Crime Scene" /></a><br/>
+      <a href="../../styles/crime-room-3d/STYLE.md"><b>3D Isometric Crime Scene</b></a><br/>
+      <sub>A steel door swings open. Follow a seven-second walk through the vault, then read the route on the floor plan.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/ponzi-pyramid-collapse.webp" width="100%" alt="3D Ponzi Liquidity Collapse" /></a><br/>
+      <a href="../../styles/ponzi-pyramid-collapse/STYLE.md"><b>3D Ponzi Liquidity Collapse</b></a><br/>
+      <sub>Trace a $100 deposit up a glass pyramid and watch the base split when the money stops.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/journal-docu-essay.webp" width="100%" alt="Monochrome Ink &amp; Crimson Essay" /></a><br/>
+      <a href="../../styles/journal-docu-essay/STYLE.md"><b>Monochrome Ink &amp; Crimson Essay</b></a><br/>
+      <sub>A shadow offers one more minute. A bedside clock keeps the receipt.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/aviation-design-chronicle.webp" width="100%" alt="Cinematic 3D Aviation Cutaway" /></a><br/>
+      <a href="../../styles/aviation-design-chronicle/STYLE.md"><b>Cinematic 3D Aviation Cutaway</b></a><br/>
+      <sub>Orbit a polar airliner, peel back its silver skin and trace the route that shaped its wings.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/kento-bento-blueprint.webp" width="100%" alt="Paper-Cut Heist Blueprint" /></a><br/>
+      <a href="../../styles/kento-bento-blueprint/STYLE.md"><b>Paper-Cut Heist Blueprint</b></a><br/>
+      <sub>A broken cord, three suspects and two photographs trace a missing theatre mask.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/noir-dossier.webp" width="100%" alt="Dark Minimalist Mystery Dossier" /></a><br/>
+      <a href="../../styles/noir-dossier/STYLE.md"><b>Dark Minimalist Mystery Dossier</b></a><br/>
+      <sub>An ink portrait leads to a single red landing and two witnesses, seventy-five minutes apart.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/history-3d-campaign.webp" width="100%" alt="Atmospheric 3D Historical Campaign" /></a><br/>
+      <a href="../../styles/history-3d-campaign/STYLE.md"><b>Atmospheric 3D Historical Campaign</b></a><br/>
+      <sub>A commander signals through a break in the storm. A painted chart follows his fleet through the narrows.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/mystery-3d-case.webp" width="100%" alt="Noir 3D Night Mystery Scene" /></a><br/>
+      <a href="../../styles/mystery-3d-case/STYLE.md"><b>Noir 3D Night Mystery Scene</b></a><br/>
+      <sub>A search helicopter banks over a mountain lake. A second light holds still above the water.</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<a id="05-finance-maps"></a>
+<details>
+<summary><b>05 · 비즈니스 · 글로벌 맵</b> &nbsp;<code>31 개</code> &nbsp;<sub>Original studio styles</sub></summary>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Sushil25742/explainer-video-studio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../readme/stations/05-finance-maps-en-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="../readme/stations/05-finance-maps-en-light.webp" />
+    <img src="../readme/stations/05-finance-maps-en-light.webp" width="100%" alt="05 · 비즈니스 · 글로벌 맵" />
+  </picture>
+  </a>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/3d-globe-network.webp" width="100%" alt="3D Subsea &amp; Orbital Network" /></a><br/>
+      <a href="../../styles/3d-globe-network/STYLE.md"><b>3D Subsea &amp; Orbital Network</b></a><br/>
+      <sub>Trace a signal across the Atlantic, inside an armored fiber cable and through low Earth orbit.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/geopolitics-chokepoint.webp" width="100%" alt="3D Geopolitical Map &amp; Globe" /></a><br/>
+      <a href="../../styles/geopolitics-chokepoint/STYLE.md"><b>3D Geopolitical Map &amp; Globe</b></a><br/>
+      <sub>Dive from a paper globe to tanker level, measure a strait and follow the oil east.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/wealth-compounding.webp" width="100%" alt="Editorial Finance &amp; Compounding" /></a><br/>
+      <a href="../../styles/wealth-compounding/STYLE.md"><b>Editorial Finance &amp; Compounding</b></a><br/>
+      <sub>A torn banknote opens onto a working brass vault. Follow one deposit from a split paycheck to four decades of growth.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/macro-cycle-clock.webp" width="100%" alt="Macroeconomic Gear Train" /></a><br/>
+      <a href="../../styles/macro-cycle-clock/STYLE.md"><b>Macroeconomic Gear Train</b></a><br/>
+      <sub>A brass gear train shows how a rate change travels through credit, spending, inflation and asset prices.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/rich-vs-broke-cashflow.webp" width="100%" alt="Dual-Path Cashflow Diagram" /></a><br/>
+      <a href="../../styles/rich-vs-broke-cashflow/STYLE.md"><b>Dual-Path Cashflow Diagram</b></a><br/>
+      <sub>One paycheck splits between car payments and shares that can pay dividends.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/inflation-basket-shrink.webp" width="100%" alt="Purchasing Power &amp; Shrinkflation" /></a><br/>
+      <a href="../../styles/inflation-basket-shrink/STYLE.md"><b>Purchasing Power &amp; Shrinkflation</b></a><br/>
+      <sub>Follow $100 through a grocery aisle, weigh a lighter pack and compare cash with a hypothetical CPI hedge.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/spotlight-map-flyover.webp" width="100%" alt="Dark Topographic Spotlight Map" /></a><br/>
+      <a href="../../styles/spotlight-map-flyover/STYLE.md"><b>Dark Topographic Spotlight Map</b></a><br/>
+      <sub>A spotlight follows one gold container from a ship in Honolulu to a barge bound for Hilo.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/empire-territory-timelapse.webp" width="100%" alt="Market Conquest Map Timelapse" /></a><br/>
+      <a href="../../styles/empire-territory-timelapse/STYLE.md"><b>Market Conquest Map Timelapse</b></a><br/>
+      <sub>Follow a fictional parcel carrier from one Portland depot to six rail hubs and 74% of U.S. parcel volume.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/battle-map-tactics.webp" width="100%" alt="Tactical Battle Maps" /></a><br/>
+      <a href="../../styles/battle-map-tactics/STYLE.md"><b>Tactical Battle Maps</b></a><br/>
+      <sub>Rank by rank, an army disappears inside a closing crescent on a sculpted parchment map.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/billion-dark-cinema.webp" width="100%" alt="Dark Minimalist Wealth Essay" /></a><br/>
+      <a href="../../styles/billion-dark-cinema/STYLE.md"><b>Dark Minimalist Wealth Essay</b></a><br/>
+      <sub>A gold pawn advances, sand falls and a staircase climbs out of black marble.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/metro-line-growth.webp" width="100%" alt="Metro Line Growth" /></a><br/>
+      <a href="../../styles/metro-line-growth/STYLE.md"><b>Metro Line Growth</b></a><br/>
+      <sub>Follow a waterfront railway across the river and out to the suburbs, one station at a time.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/ops-room-track.webp" width="100%" alt="Tactical Radar &amp; Naval Unit Tracks" /></a><br/>
+      <a href="../../styles/ops-room-track/STYLE.md"><b>Tactical Radar &amp; Naval Unit Tracks</b></a><br/>
+      <sub>Follow a fleet and an air wing past a moonlit coastline, one GMT fix at a time.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/military-toe-cards.webp" width="100%" alt="Military TO&amp;E Cards" /></a><br/>
+      <a href="../../styles/military-toe-cards/STYLE.md"><b>Military TO&amp;E Cards</b></a><br/>
+      <sub>Follow one field ambulance from an empty slot on a team card to the platoon inventory.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/siege-fortress-diagram.webp" width="100%" alt="Siege Fortress Diagram" /></a><br/>
+      <a href="../../styles/siege-fortress-diagram/STYLE.md"><b>Siege Fortress Diagram</b></a><br/>
+      <sub>An engraved map of Candia tilts into relief as twenty-one years pass along the coast of Crete.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/naval-convoy-chart.webp" width="100%" alt="Naval Convoy Chart" /></a><br/>
+      <a href="../../styles/naval-convoy-chart/STYLE.md"><b>Naval Convoy Chart</b></a><br/>
+      <sub>Follow a convoy from a banked aerial view to the pencil line on a wartime chart.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/polity-year-morph.webp" width="100%" alt="Year-by-Year Political Atlas" /></a><br/>
+      <a href="../../styles/polity-year-morph/STYLE.md"><b>Year-by-Year Political Atlas</b></a><br/>
+      <sub>Follow a moving frontier one year at a time, from the whole continent down to a single strait.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/empire-rank-timeline.webp" width="100%" alt="Empire Rank Timeline" /></a><br/>
+      <a href="../../styles/empire-rank-timeline/STYLE.md"><b>Empire Rank Timeline</b></a><br/>
+      <sub>Follow five empires across the map and watch each take its place by peak land area.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/border-microcartography.webp" width="100%" alt="Border Microcartography" /></a><br/>
+      <a href="../../styles/border-microcartography/STYLE.md"><b>Border Microcartography</b></a><br/>
+      <sub>Follow a pin from a shaded world map into the twists of a single border.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/geo-puzzle-diagram.webp" width="100%" alt="Geography Puzzles" /></a><br/>
+      <a href="../../styles/geo-puzzle-diagram/STYLE.md"><b>Geography Puzzles</b></a><br/>
+      <sub>Spot the difference between two maps, then follow a boat and a grain of silt to the answer.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/nation-animated-chronicle.webp" width="100%" alt="Nation Animated Chronicle" /></a><br/>
+      <a href="../../styles/nation-animated-chronicle/STYLE.md"><b>Nation Animated Chronicle</b></a><br/>
+      <sub>The courtiers reach across the table. On the map beneath their hands, a country disappears.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/rise-fall-map-essay.webp" width="100%" alt="Bold Flat History Character &amp; Map" /></a><br/>
+      <a href="../../styles/rise-fall-map-essay/STYLE.md"><b>Bold Flat History Character &amp; Map</b></a><br/>
+      <sub>Two envoys agree on a price. A flag comes down and Alaska changes color.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/ancient-civ-mapboard.webp" width="100%" alt="Ancient Civilization Mapboard" /></a><br/>
+      <a href="../../styles/ancient-civ-mapboard/STYLE.md"><b>Ancient Civilization Mapboard</b></a><br/>
+      <sub>Ink portraits give way to a parchment atlas of sea crossings, coastal cities and painted pottery.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/token-senate-diagram.webp" width="100%" alt="Senate Token Diagram" /></a><br/>
+      <a href="../../styles/token-senate-diagram/STYLE.md"><b>Senate Token Diagram</b></a><br/>
+      <sub>Follow a single square across the senate floor and watch a tied vote release three ships.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/flotilla-track-diagram.webp" width="100%" alt="Flotilla Track Diagram" /></a><br/>
+      <a href="../../styles/flotilla-track-diagram/STYLE.md"><b>Flotilla Track Diagram</b></a><br/>
+      <sub>Follow two white tracks across a midnight sea and watch the order of events reverse.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/finance-diorama-3d.webp" width="100%" alt="Stylized Finance History Diorama" /></a><br/>
+      <a href="../../styles/finance-diorama-3d/STYLE.md"><b>Stylized Finance History Diorama</b></a><br/>
+      <sub>Follow a bank receipt from a moonlit deal to a boardroom reckoning in Bombay.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/vector-economics.webp" width="100%" alt="Pastel Vector Economics" /></a><br/>
+      <a href="../../styles/vector-economics/STYLE.md"><b>Pastel Vector Economics</b></a><br/>
+      <sub>Follow one bag of tortilla chips from a store roof to a doorstep and isolate the online markup.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/realdata-3d-columns.webp" width="100%" alt="3D Monument Scale Comparison" /></a><br/>
+      <a href="../../styles/realdata-3d-columns/STYLE.md"><b>3D Monument Scale Comparison</b></a><br/>
+      <sub>Travel along a waterfront line of statues, then read their heights on flag-topped towers above the clouds.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/battlefield-war-parchment.webp" width="100%" alt="Parchment Heraldry Battle Map" /></a><br/>
+      <a href="../../styles/battlefield-war-parchment/STYLE.md"><b>Parchment Heraldry Battle Map</b></a><br/>
+      <sub>Ivory portraits and gilded standards track two armies across a crimson relief map.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/frontline-map-story.webp" width="100%" alt="Animated Frontline War Map" /></a><br/>
+      <a href="../../styles/frontline-map-story/STYLE.md"><b>Animated Frontline War Map</b></a><br/>
+      <sub>Follow a changing front day by day, from a continental atlas to individual counters on a relief map.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/history-map-chronicle.webp" width="100%" alt="Flat Atlas &amp; Border Timelapse" /></a><br/>
+      <a href="../../styles/history-map-chronicle/STYLE.md"><b>Flat Atlas &amp; Border Timelapse</b></a><br/>
+      <sub>Follow the line between two German states until it disappears from the map.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/animated-history-stage.webp" width="100%" alt="Comic Character &amp; Map History" /></a><br/>
+      <a href="../../styles/animated-history-stage/STYLE.md"><b>Comic Character &amp; Map History</b></a><br/>
+      <sub>Two armies cross Europe for one carrot. A horse settles the dispute.</sub>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+</details>
+
+<a id="06-science-3d"></a>
+<details>
+<summary><b>06 · 3D 스케일 · 과학 해설</b> &nbsp;<code>33 개</code> &nbsp;<sub>Original studio styles</sub></summary>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Sushil25742/explainer-video-studio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../readme/stations/06-science-3d-en-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="../readme/stations/06-science-3d-en-light.webp" />
+    <img src="../readme/stations/06-science-3d-en-light.webp" width="100%" alt="06 · 3D 스케일 · 과학 해설" />
+  </picture>
+  </a>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/blackhole-glsl.webp" width="100%" alt="Relativistic Black Hole" /></a><br/>
+      <a href="../../styles/blackhole-glsl/STYLE.md"><b>Relativistic Black Hole</b></a><br/>
+      <sub>Fall feet first toward a black hole and follow the light from the far side of its disk.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/exploded-3d.webp" width="100%" alt="3D Compute Node Cutaway" /></a><br/>
+      <a href="../../styles/exploded-3d/STYLE.md"><b>3D Compute Node Cutaway</b></a><br/>
+      <sub>Follow coolant through copper fins, then lift the cooler to trace data from stacked memory to silicon.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/flat-vector-cosmos.webp" width="100%" alt="Flat Vector Science Cosmos" /></a><br/>
+      <a href="../../styles/flat-vector-cosmos/STYLE.md"><b>Flat Vector Science Cosmos</b></a><br/>
+      <sub>A seaside expedition follows a beam of white light through a crystal and into a sky full of color.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/bio-cellular-micro.webp" width="100%" alt="Clinical Anatomy &amp; Cellular Cutaways" /></a><br/>
+      <a href="../../styles/bio-cellular-micro/STYLE.md"><b>Clinical Anatomy &amp; Cellular Cutaways</b></a><br/>
+      <sub>Travel from a glistening organ surface to the cells and ducts beneath it.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/wealth-scale-skyscraper.webp" width="100%" alt="3D City-Scale Size Comparison" /></a><br/>
+      <a href="../../styles/wealth-scale-skyscraper/STYLE.md"><b>3D City-Scale Size Comparison</b></a><br/>
+      <sub>Stand beside a million-dollar cube, then watch a thousand of them rise above the city.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/dopamine-brain-spike.webp" width="100%" alt="Neural Pathway Medical Diagram" /></a><br/>
+      <a href="../../styles/dopamine-brain-spike/STYLE.md"><b>Neural Pathway Medical Diagram</b></a><br/>
+      <sub>Follow dopamine across a synapse, then compare a sharp spike with a gradual rise.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/clean-vector-explainer.webp" width="100%" alt="Clean Vector Explainer" /></a><br/>
+      <a href="../../styles/clean-vector-explainer/STYLE.md"><b>Clean Vector Explainer</b></a><br/>
+      <sub>A tiny runner pushes a giant switch. Each morning, a colored signal traces the habit taking shape.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/motorsport-crash-replay.webp" width="100%" alt="Motorsport Crash Replay" /></a><br/>
+      <a href="../../styles/motorsport-crash-replay/STYLE.md"><b>Motorsport Crash Replay</b></a><br/>
+      <sub>Follow the draft into a banked chicane and freeze the instant two wheels touch.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/heritage-architecture-walk.webp" width="100%" alt="Heritage Architecture Walk" /></a><br/>
+      <a href="../../styles/heritage-architecture-walk/STYLE.md"><b>Heritage Architecture Walk</b></a><br/>
+      <sub>Descend from tiled rooftops to a Roman forum, walk beneath its marble arches and watch the roof rise one truss at a time.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/medical-3d-lab.webp" width="100%" alt="Clinical 3D Tissue Cutaway" /></a><br/>
+      <a href="../../styles/medical-3d-lab/STYLE.md"><b>Clinical 3D Tissue Cutaway</b></a><br/>
+      <sub>Follow a fine mist through a translucent nasal passage to the surface of the lining.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/ancient-athens-3d.webp" width="100%" alt="3D Classical Temple Reconstruction" /></a><br/>
+      <a href="../../styles/ancient-athens-3d/STYLE.md"><b>3D Classical Temple Reconstruction</b></a><br/>
+      <sub>Fly over a marble roof, look up into a painted pediment and cross the shaded hall toward daylight.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/stellar-space-odyssey.webp" width="100%" alt="Deep Space Planetary Flyby" /></a><br/>
+      <a href="../../styles/stellar-space-odyssey/STYLE.md"><b>Deep Space Planetary Flyby</b></a><br/>
+      <sub>Follow Voyager 1 past the cloud belts of Jupiter and the rings of Saturn into interstellar space.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/cellular-bio-3d.webp" width="100%" alt="Bioluminescent Microscopic 3D Biology" /></a><br/>
+      <a href="../../styles/cellular-bio-3d/STYLE.md"><b>Bioluminescent Microscopic 3D Biology</b></a><br/>
+      <sub>Travel from a capillary bed through a translucent cell to the rotating machinery of a mitochondrial membrane.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/crash-physics-3d.webp" width="100%" alt="3D Vehicle Trajectory &amp; Impact Physics" /></a><br/>
+      <a href="../../styles/crash-physics-3d/STYLE.md"><b>3D Vehicle Trajectory &amp; Impact Physics</b></a><br/>
+      <sub>Follow a yellow coupe into a tunnel and replay the instant a glancing blow turns its nose.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/evolution-agent-blobs.webp" width="100%" alt="Evolutionary Blob Agents" /></a><br/>
+      <a href="../../styles/evolution-agent-blobs/STYLE.md"><b>Evolutionary Blob Agents</b></a><br/>
+      <sub>Watch two blobs fight over lunch, then follow the cost of that fight across fifty generations.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/hoog-3d-monolith.webp" width="100%" alt="Stylized 3D Civil Engineering" /></a><br/>
+      <a href="../../styles/hoog-3d-monolith/STYLE.md"><b>Stylized 3D Civil Engineering</b></a><br/>
+      <sub>A cargo ship approaches a low bridge. Four counterweights sink as the road rises above the mast.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/engineering-systems-3d.webp" width="100%" alt="3D Electromechanical Cutaway" /></a><br/>
+      <a href="../../styles/engineering-systems-3d/STYLE.md"><b>3D Electromechanical Cutaway</b></a><br/>
+      <sub>Slide a motor apart and follow the current from copper windings to a spinning fan.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/science-scale-journeys.webp" width="100%" alt="3D Aerospace &amp; Cosmic Scale" /></a><br/>
+      <a href="../../styles/science-scale-journeys/STYLE.md"><b>3D Aerospace &amp; Cosmic Scale</b></a><br/>
+      <sub>Follow a silver research aircraft above the clouds, then pull back from a solar loop to the observable universe.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/pharma-moa-whiteboard.webp" width="100%" alt="Pharmacology MOA Whiteboard" /></a><br/>
+      <a href="../../styles/pharma-moa-whiteboard/STYLE.md"><b>Pharmacology MOA Whiteboard</b></a><br/>
+      <sub>Follow the marker from a stomach cutaway to the receptor where famotidine acts.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/machine-cutaway-3d.webp" width="100%" alt="3D Engineering Cutaway" /></a><br/>
+      <a href="../../styles/machine-cutaway-3d/STYLE.md"><b>3D Engineering Cutaway</b></a><br/>
+      <sub>Follow a moving part from the whole machine into a working cross section and back.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/engineering-force-diagram.webp" width="100%" alt="Engineering Force Diagram" /></a><br/>
+      <a href="../../styles/engineering-force-diagram/STYLE.md"><b>Engineering Force Diagram</b></a><br/>
+      <sub>Follow a streamline through a narrowing pipe as section cuts, pressure forces and equations explain the flow.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/civic-infra-exploded.webp" width="100%" alt="Civic Infrastructure Exploded" /></a><br/>
+      <a href="../../styles/civic-infra-exploded/STYLE.md"><b>Civic Infrastructure Exploded</b></a><br/>
+      <sub>Lift a city street, peel back a submarine cable and follow a flash of light across the Atlantic.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/structural-load-sketch.webp" width="100%" alt="Structural Load Sketches" /></a><br/>
+      <a href="../../styles/structural-load-sketch/STYLE.md"><b>Structural Load Sketches</b></a><br/>
+      <sub>Trace a load through a concrete section with force arrows, bending diagrams and a rotating cutaway.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/industrial-flow-cutaway.webp" width="100%" alt="Industrial Flow Cutaway" /></a><br/>
+      <a href="../../styles/industrial-flow-cutaway/STYLE.md"><b>Industrial Flow Cutaway</b></a><br/>
+      <sub>Follow a stream through a cutaway plant, from the feed pipe to a glass of separated product.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/nautical-diagram-cutaway.webp" width="100%" alt="Nautical Engineering Cutaways" /></a><br/>
+      <a href="../../styles/nautical-diagram-cutaway/STYLE.md"><b>Nautical Engineering Cutaways</b></a><br/>
+      <sub>Follow a trimaran from overhead to the waterline and see how a small float can right a leaning ship.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/anatomy-orbit-tutorial.webp" width="100%" alt="3D Anatomy Orbit Tutorial" /></a><br/>
+      <a href="../../styles/anatomy-orbit-tutorial/STYLE.md"><b>3D Anatomy Orbit Tutorial</b></a><br/>
+      <sub>Orbit a dissected shoulder and follow each golden muscle from the shoulder blade to the upper arm.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/organ-physiology-anim.webp" width="100%" alt="Clean Clinical Anatomy &amp; Bloodflow" /></a><br/>
+      <a href="../../styles/organ-physiology-anim/STYLE.md"><b>Clean Clinical Anatomy &amp; Bloodflow</b></a><br/>
+      <sub>Follow a red cell through a vessel, examine separated blood and watch a valve close in a leg vein.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/clinical-procedure-3d.webp" width="100%" alt="Clinical Procedures &amp; Childbirth in 3D" /></a><br/>
+      <a href="../../styles/clinical-procedure-3d/STYLE.md"><b>Clinical Procedures &amp; Childbirth in 3D</b></a><br/>
+      <sub>Follow a birth from the first incision to the last stitch with close surgical views and a four-stage timeline.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/cosmos-ambient-odyssey.webp" width="100%" alt="Ambient Cosmos Odyssey" /></a><br/>
+      <a href="../../styles/cosmos-ambient-odyssey/STYLE.md"><b>Ambient Cosmos Odyssey</b></a><br/>
+      <sub>Drift through a spiral galaxy, follow filaments around a void and pull back to the horizon of visible space.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/speculative-ship-systems.webp" width="100%" alt="Speculative Ship Systems" /></a><br/>
+      <a href="../../styles/speculative-ship-systems/STYLE.md"><b>Speculative Ship Systems</b></a><br/>
+      <sub>Orbit a starship, peel back its armor and follow a pulse from the core to the exhaust.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/canon-ship-turntable.webp" width="100%" alt="Cinematic Ship Turntable" /></a><br/>
+      <a href="../../styles/canon-ship-turntable/STYLE.md"><b>Cinematic Ship Turntable</b></a><br/>
+      <sub>Orbit a weathered cargo tug, duck beneath its hull and measure the gap that makes the whole design work.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/globaldata-3d-scale.webp" width="100%" alt="Dark Studio 3D Scale Arena" /></a><br/>
+      <a href="../../styles/globaldata-3d-scale/STYLE.md"><b>Dark Studio 3D Scale Arena</b></a><br/>
+      <sub>Track a row of sculpted worlds from Hyperion to Ganymede, with their diameters suspended above the floor.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/space-cosmos-sim.webp" width="100%" alt="Scientific Orbital &amp; Space Simulation" /></a><br/>
+      <a href="../../styles/space-cosmos-sim/STYLE.md"><b>Scientific Orbital &amp; Space Simulation</b></a><br/>
+      <sub>Follow light from an orbiting observatory to the warped image of a black hole’s disk.</sub>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+</details>
+
+<a id="07-courses-books"></a>
+<details>
+<summary><b>07 · 마인드셋 · 도서 요약</b> &nbsp;<code>9 개</code> &nbsp;<sub>Original studio styles</sub></summary>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Sushil25742/explainer-video-studio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../readme/stations/07-courses-books-en-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="../readme/stations/07-courses-books-en-light.webp" />
+    <img src="../readme/stations/07-courses-books-en-light.webp" width="100%" alt="07 · 마인드셋 · 도서 요약" />
+  </picture>
+  </a>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/domino-chain-3d.webp" width="100%" alt="Exponential Domino Chain" /></a><br/>
+      <a href="../../styles/domino-chain-3d/STYLE.md"><b>Exponential Domino Chain</b></a><br/>
+      <sub>A steel ball tips a five-centimetre domino. The thirtieth towers over the park at 101 metres.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/pareto-80-20-lever.webp" width="100%" alt="Minimalist Productivity &amp; Lever Diagram" /></a><br/>
+      <a href="../../styles/pareto-80-20-lever/STYLE.md"><b>Minimalist Productivity &amp; Lever Diagram</b></a><br/>
+      <sub>Four iron weights, one gold ball. See how a small share of the work can drive most of the results.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/desktop-stickman-studio.webp" width="100%" alt="Desktop Stickman Animation" /></a><br/>
+      <a href="../../styles/desktop-stickman-studio/STYLE.md"><b>Desktop Stickman Animation</b></a><br/>
+      <sub>A stick figure steals the marquee tool and turns the tables on a very pushy cursor.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/mindset-minimal-ink.webp" width="100%" alt="Minimal Ink Mindset Essays" /></a><br/>
+      <a href="../../styles/mindset-minimal-ink/STYLE.md"><b>Minimal Ink Mindset Essays</b></a><br/>
+      <sub>A reader loses their place. A little red bell shows how to get it back.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/stick-qa-history.webp" width="100%" alt="Stick-Figure History Q&amp;A" /></a><br/>
+      <a href="../../styles/stick-qa-history/STYLE.md"><b>Stick-Figure History Q&amp;A</b></a><br/>
+      <sub>The Americans came for a port. France offered an entire territory.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/illustrated-civilization-story.webp" width="100%" alt="Hand-Drawn Chalkboard History" /></a><br/>
+      <a href="../../styles/illustrated-civilization-story/STYLE.md"><b>Hand-Drawn Chalkboard History</b></a><br/>
+      <sub>A raised eyebrow, a clay impression and a question the Indus Valley left us.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/domain-knowledge-poster.webp" width="100%" alt="Subject Map &amp; Knowledge Poster" /></a><br/>
+      <a href="../../styles/domain-knowledge-poster/STYLE.md"><b>Subject Map &amp; Knowledge Poster</b></a><br/>
+      <sub>Follow a falling apple, a curved grid and a photon across one hand-lettered map of physics.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/stick-figure-logic.webp" width="100%" alt="Monochrome Stick-Figure Logic" /></a><br/>
+      <a href="../../styles/stick-figure-logic/STYLE.md"><b>Monochrome Stick-Figure Logic</b></a><br/>
+      <sub>Nine pirates, three candidates and a single very important hat.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/philosophy-vintage-collage.webp" width="100%" alt="Vintage Paper-Collage Essay" /></a><br/>
+      <a href="../../styles/philosophy-vintage-collage/STYLE.md"><b>Vintage Paper-Collage Essay</b></a><br/>
+      <sub>Six paper portraits, two quiet people and a record that keeps skipping.</sub>
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+</details>
+
+<a id="08-creative-brand"></a>
+<details>
+<summary><b>08 · 시네마틱 · 비주얼 아트</b> &nbsp;<code>6 개</code> &nbsp;<sub>Original studio styles</sub></summary>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Sushil25742/explainer-video-studio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../readme/stations/08-creative-brand-en-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="../readme/stations/08-creative-brand-en-light.webp" />
+    <img src="../readme/stations/08-creative-brand-en-light.webp" width="100%" alt="08 · 시네마틱 · 비주얼 아트" />
+  </picture>
+  </a>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/quantum-fluid-shader.webp" width="100%" alt="Iridescent Wavefield" /></a><br/>
+      <a href="../../styles/quantum-fluid-shader/STYLE.md"><b>Iridescent Wavefield</b></a><br/>
+      <sub>Domain-warped liquid shader resolving from organic turbulence into coherent wave interference.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/swiss-kinetic.webp" width="100%" alt="Swiss Grid Typography" /></a><br/>
+      <a href="../../styles/swiss-kinetic/STYLE.md"><b>Swiss Grid Typography</b></a><br/>
+      <sub>Exposed modular grid rules, International Orange slabs, and counter-sliding grotesk bands.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/cyberpunk-glitch.webp" width="100%" alt="Industrial Glitch HUD" /></a><br/>
+      <a href="../../styles/cyberpunk-glitch/STYLE.md"><b>Industrial Glitch HUD</b></a><br/>
+      <sub>High-contrast yellow and carbon frames with chamfered type, telemetry matrices, and RGB cuts.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/liquid-glass-manifesto.webp" width="100%" alt="Liquid Glass &amp; Serif Manifesto" /></a><br/>
+      <a href="../../styles/liquid-glass-manifesto/STYLE.md"><b>Liquid Glass &amp; Serif Manifesto</b></a><br/>
+      <sub>Three turning optics bring a suspended pair of crimson and cobalt spheres into and out of focus.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/storybook-editorial-cutout.webp" width="100%" alt="Storybook Paper-Cut Animation" /></a><br/>
+      <a href="../../styles/storybook-editorial-cutout/STYLE.md"><b>Storybook Paper-Cut Animation</b></a><br/>
+      <sub>A breeze turns a dandelion's white filaments into a tiny traveler's parachute.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sushil25742/explainer-video-studio"><img src="../cards/sports-telestrator.webp" width="100%" alt="3D Sports Tactical Telestrator" /></a><br/>
+      <a href="../../styles/sports-telestrator/STYLE.md"><b>3D Sports Tactical Telestrator</b></a><br/>
+      <sub>A winger pulls a defender wide. Freeze the play, draw the passing lane and watch the move unfold.</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+---
+
+<a id="faq"></a>
+
+## 자주 묻는 질문 (FAQ)
+
+<details open>
+<summary><b>Is this really 100% free with $0 image/video API cost?</b></summary>
+
+Yes — MIT open-source with zero subscriptions. Every frame renders deterministically in local headless Chromium (`Three.js`, `WebGL`, `Canvas`, `CSS3`) and mixes locally via FFmpeg + procedural Foley + free neural `edge-tts`, so **rendering 1080p videos costs $0 in third-party image or video API bills**.
+
+</details>
+
+<details open>
+<summary><b>How does it compare to AI video models (Sora/Runway) or Remotion/Manim?</b></summary>
+
+**AI video models** garble text, hallucinate numbers, and charge per retry. **Remotion & Manim** require building scenes from scratch. **`explainer-video-studio`** equips your coding agent with 133 art-directed 3D & editorial worlds plus automated `readcheck` overlap QA — crisp typography, accurate data, and instant re-renders.
+
+</details>
+
+<details>
+<summary><b>Can I monetize rendered videos on YouTube (YPP) and TikTok?</b></summary>
+
+Yes. Rendered MP4s are 100% yours under MIT, combining bespoke scripts, custom 3D camera choreography, and original voiceover rather than recycled stock clips. Final YPP / Creator Rewards approval always depends on your overall channel and original commentary.
+
+</details>
+
+<details>
+<summary><b>Do I need Three.js experience or a dedicated GPU?</b></summary>
+
+No. You pick a style ID and describe the topic; your agent writes the scene parameters, runs `readcheck` QA, and exports the MP4 on any modern Apple Silicon or standard laptop.
+
+</details>
+
+<details>
+<summary><b>Does every style support both 16:9 horizontal and 9:16 vertical?</b></summary>
+
+Yes. All 133 templates support `16:9` (1920×1080) and `9:16` (1080×1920). The automated `readcheck` suite checks text bounds and collisions in both formats.
+
+</details>
+
+---
+
+<a id="community"></a>
+
+## 커뮤니티 & 스타일 요청
+
+다음에 추가되길 원하는 YouTube 채널 화풍이 있거나 만든 영상을 공유하고 싶다면 **[GitHub 커뮤니티](https://github.com/Sushil25742/explainer-video-studio/issues)** 에 참여하세요:
+
+- **새 스타일 요청**: 원하는 YouTube 채널이나 참고 영상 링크를 올려 주시면 요청이 많은 스타일을 우선 제작합니다.
+- **작품 소개**: 이 스킬로 만든 영상을 공유해 주시면 README와 [GitHub `@Sushil25742`](https://github.com/Sushil25742/explainer-video-studio) 에 소개해 드립니다.
+
+🔔 **X에서 [Sushil25742 on GitHub](https://github.com/Sushil25742/explainer-video-studio)를 팔로우하고 최신 튜토리얼, 3D 영상 제작 워크플로, 채널 성장 팁을 확인하세요.**
+
+
+## Binary Assets
+
+Binary files (images, video, models) are kept in this repo as an encoded backup under `assets-encoded/`. After cloning, restore them to their original paths with `node scripts/restore-assets.mjs` — see [ASSETS.md](../ASSETS.md).
+
+This is Sushil Kumar Sah's branded edition of the studio, maintained by Sushil for his own video production work. Style names in this edition are generic studio names.
+
+## License
+
+Released under the [MIT License](../../LICENSE). Free for personal and commercial use.
