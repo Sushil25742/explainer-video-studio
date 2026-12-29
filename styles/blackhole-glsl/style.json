@@ -1,0 +1,48 @@
+{
+  "id": "blackhole-glsl",
+  "station": "06-science-3d",
+  "stationTitleEn": "How Things Work & 3D Cutaways",
+  "stationTitleZh": "万物原理与三维视觉奇观",
+  "order": 85,
+  "titleEn": "Relativistic Black Hole",
+  "titleZh": "黑洞引力透镜着色器",
+  "taglineEn": "Fall feet first toward a black hole and follow the light from the far side of its disk.",
+  "taglineZh": "以第一人称视角坠向黑洞，追踪吸积盘背面绕行而来的光。",
+  "palette": [
+    "#090519",
+    "#56245E",
+    "#FF5321",
+    "#FFBF52",
+    "#3865FC",
+    "#8EEBFF",
+    "#FFFDEB",
+    "#FF1015"
+  ],
+  "bgm": "editorial_pulse",
+  "bestForEn": [
+    "Astrophysics & hard-science explainers",
+    "Deep-tech & compute engine reveals",
+    "Cosmology documentary cold opens"
+  ],
+  "bestForZh": [
+    "天体物理与硬核科学可视化",
+    "底层算力与物理引擎宣传片",
+    "宇宙纪录片高燃冷开场"
+  ],
+  "demoTitleEn": "What would you see falling toward a black hole?",
+  "demoTitleZh": "坠向黑洞时，你会看见什么？",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "GLSL Schwarzschild ray tracing",
+    "Doppler beaming",
+    "Articulated EVA suit"
+  ],
+  "fps": 30
+  
+  
+}

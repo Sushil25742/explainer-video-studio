@@ -1,0 +1,47 @@
+{
+  "id": "3d-globe-network",
+  "station": "05-finance-maps",
+  "stationTitleEn": "Business, Money & Global Maps",
+  "stationTitleZh": "商业拆解、财富逻辑与全球地图",
+  "order": 54,
+  "titleEn": "3D Subsea & Orbital Network",
+  "titleZh": "三维全球网络与光缆",
+  "taglineEn": "Trace a signal across the Atlantic, inside an armored fiber cable and through low Earth orbit.",
+  "taglineZh": "跟随信号跨越大西洋，剖开铠装海缆，再升至近地轨道。",
+  "palette": [
+    "#142235",
+    "#344A61",
+    "#ECF2F6",
+    "#1761AB",
+    "#65CEDD",
+    "#FFAD52"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Global cloud & CDN infrastructure films",
+    "Telecom, subsea cable & satellite explainers",
+    "Geopolitical & cross-border payment stories"
+  ],
+  "bestForZh": [
+    "全球云计算与 CDN 骨干网宣传片",
+    "海底光缆、低轨星链与通信科普",
+    "跨境金融清算与全球化基础设施叙事"
+  ],
+  "demoTitleEn": "How a Message Crosses the Atlantic",
+  "demoTitleZh": "一条消息如何跨越大西洋",
+  "duration": 24,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Natural Earth coastlines",
+    "GLSL ocean and atmospheric scattering",
+    "Helical cable cutaway",
+    "Orbital relay and projected labels"
+  ],
+  "fps": 30
+  
+  
+}

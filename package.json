@@ -1,0 +1,55 @@
+{
+  "name": "explainer-video-studio",
+  "version": "4.0.0",
+  "description": "Explainer Video Studio by Sushil Kumar Sah \u2014 133 deterministic Three.js/Canvas explainer, Shorts and thumbnail templates in pure code, $0 AI generation cost. Developer launches, CLI demos, investigations, maps, science and mindset styles in 16:9 and 9:16.",
+  "type": "module",
+  "bin": {
+    "explainer-video-studio": "./core/cli.mjs"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Sushil Kumar Sah",
+    "url": "https://github.com/Sushil25742"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sushil25742/explainer-video-studio.git"
+  },
+  "homepage": "https://sushil25742.github.io/explainer-video-studio/",
+  "keywords": [
+    "explainer-video",
+    "motion-graphics",
+    "google-antigravity",
+    "antigravity-plugin",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "faceless-youtube",
+    "youtube-animation",
+    "3d-explainer",
+    "kinetic-typography",
+    "code-animation",
+    "threejs",
+    "canvas",
+    "explainer-video-studio",
+    "sushil-kumar-sah"
+  ],
+  "scripts": {
+    "render": "node core/render/render-video.mjs",
+    "readcheck": "node core/render/readcheck.mjs",
+    "serve": "node core/render/server.mjs",
+    "gallery": "node core/render/server.mjs",
+    "build:catalog": "node core/scripts/build-catalog.mjs",
+    "build:gallery": "node core/scripts/build-gallery.mjs",
+    "build:readmes": "node core/scripts/build-readmes.mjs",
+    "build:cards": "node core/scripts/build-readme-assets.mjs",
+    "mcp": "node core/mcp/server.mjs",
+    "trailer": "node core/scripts/build-launch-trailer.mjs",
+    "test:thumbnails": "node --test skills/explainer-video-studio/scripts/thumbnail.test.mjs",
+    "test": "node --test core/tests/repo-ingest.test.mjs && node core/tests/run-all-tests.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0",
+    "three": "^0.170.0"
+  }
+}
