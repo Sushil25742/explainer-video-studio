@@ -3,7 +3,7 @@
 The binary files of this project (images, video, 3D models, WASM — 459
 files) are stored in this repository as base64 text under
 `assets-encoded/`, mirroring their original paths with a `.b64` suffix.
-Files whose encoded form is larger than 8 MiB are split into
+Files whose encoded form is larger than 4 MiB are split into
 `.b64.part001`, `.b64.part002`, ... chunks.
 
 `assets-encoded/manifest.json` lists every original file with its size,

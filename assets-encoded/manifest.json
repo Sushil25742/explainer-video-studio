@@ -1383,7 +1383,8 @@
    "size": 4595346,
    "sha256": "74ed109803486b0876e7391b9dfbbf468ab44f5d9311c6e3d6e7fbf0135a0946",
    "encoded_parts": [
-    "assets-encoded/docs/readme/trailer-hero.webp.b64"
+    "assets-encoded/docs/readme/trailer-hero.webp.b64.part001",
+    "assets-encoded/docs/readme/trailer-hero.webp.b64.part002"
    ]
   },
   {
@@ -3657,7 +3658,9 @@
    "encoded_parts": [
     "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part001",
     "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part002",
-    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part003"
+    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part003",
+    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part004",
+    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part005"
    ]
   },
   {
