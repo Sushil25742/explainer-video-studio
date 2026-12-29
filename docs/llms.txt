@@ -1,0 +1,48 @@
+# Explainer Video Studio
+
+> Explainer Video Studio is an open-source toolkit for 3D explainers and code-driven animation with 133 templates. Preview in a browser and render locally without a video generation API. Your agent and voice service may cost extra.
+
+## Official resources
+
+- [Website](https://sushil25742.github.io/explainer-video-studio/)
+- [Source and installation](https://github.com/Sushil25742/explainer-video-studio)
+- [Maintainer · Doorless Labs](https://github.com/Studio)
+- [MIT license](https://github.com/Sushil25742/explainer-video-studio/blob/main/LICENSE)
+
+## Guides
+
+- [Guides](https://sushil25742.github.io/explainer-video-studio/guides/)
+- [How do I make a 3D explainer video with code?](https://sushil25742.github.io/explainer-video-studio/guides/3d-explainer-with-code/)
+- [怎么用代码做一条 3D 科普视频？](https://sushil25742.github.io/explainer-video-studio/zh/guides/3d-explainer-with-code/)
+- [How do I connect Explainer Video Studio to an AI coding assistant with MCP?](https://sushil25742.github.io/explainer-video-studio/mcp/)
+- [怎么用 MCP 把 Explainer Video Studio 接入 AI 编码助手？](https://sushil25742.github.io/explainer-video-studio/zh/mcp/)
+
+- [Resources](https://sushil25742.github.io/explainer-video-studio/resources/)
+- [How can I make a 3D explainer without a paid API?](https://sushil25742.github.io/explainer-video-studio/guides/free-3d-explainer/)
+- [Which open-source tool fits a faceless YouTube explainer?](https://sushil25742.github.io/explainer-video-studio/guides/faceless-youtube-tools/)
+- [How do I keep a 3D bar chart accurate on screen?](https://sushil25742.github.io/explainer-video-studio/guides/accurate-3d-charts/)
+- [How do I turn a README into a launch video with Claude Code or Codex?](https://sushil25742.github.io/explainer-video-studio/guides/readme-to-launch-video/)
+- [How do I make a vertical 3D Short from a widescreen animation?](https://sushil25742.github.io/explainer-video-studio/guides/vertical-3d-shorts/)
+- [资源库](https://sushil25742.github.io/explainer-video-studio/zh/resources/)
+- [中文指南](https://sushil25742.github.io/explainer-video-studio/zh/guides/)
+- [不用付费 API 怎么做 3D 科普视频](https://sushil25742.github.io/explainer-video-studio/zh/guides/free-3d-explainer/)
+- [不露脸的 YouTube 科普视频用什么工具](https://sushil25742.github.io/explainer-video-studio/zh/guides/faceless-youtube-tools/)
+- [3D 柱状图怎样避免透视误导](https://sushil25742.github.io/explainer-video-studio/zh/guides/accurate-3d-charts/)
+- [怎么用 Claude Code 或 Codex 把 README 做成发布短片](https://sushil25742.github.io/explainer-video-studio/zh/guides/readme-to-launch-video/)
+- [横屏 3D 动画怎样改成竖屏 Shorts](https://sushil25742.github.io/explainer-video-studio/zh/guides/vertical-3d-shorts/)
+
+## Capabilities and limits
+
+- How do I make a faceless YouTube explainer with code? Start with a scene that matches your idea. Change its data, labels and timing, preview both orientations and export a local MP4. For character-led 2D stories, try Explainer Video Studio. Doorless Labs maintains both projects.
+- What does the MCP server do? It opens the studio in compatible clients, lists matching styles and returns a style specification. Edit files with your own tools and run the local CLI to render.
+- Do I need a paid video API? No. The scene is rendered locally with Chromium and FFmpeg. You may pay separately for your coding agent, voice or third-party assets.
+- Can I export both landscape and portrait? Yes. Select 16:9 or 9:16 and check labels, composition and safe areas in each version before export.
+
+## Examples
+
+- [3D scale comparison](https://sushil25742.github.io/explainer-video-studio/demos/wealth-scale-skyscraper/)
+- [MCP tool definitions](https://github.com/Sushil25742/explainer-video-studio/blob/main/core/mcp/server.mjs)
+
+## Also by Doorless Labs
+
+- [Explainer Video Studio](https://github.com/Sushil25742/explainer-video-studio) · Explainer Video Studio is an open-source coding agent skill for 2D stickman stories and faceless YouTube explainers. B9 draws whiteboard scenes locally without an image or video generation API. Your agent and voice service may cost extra.
