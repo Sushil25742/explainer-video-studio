@@ -1,0 +1,3680 @@
+{
+ "format": "base64-parts-v1",
+ "count": 459,
+ "files": [
+  {
+   "path": "core/tests/fixtures/orbital-relay-draco.glb",
+   "size": 61008,
+   "sha256": "576c71639b3ec2649274754f103635c65fe917480aa1292fabe9c67930052cc5",
+   "encoded_parts": [
+    "assets-encoded/core/tests/fixtures/orbital-relay-draco.glb.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/3d-globe-network.webp",
+   "size": 461656,
+   "sha256": "4e26bc0463a0130de775ef08609abbceeb3d91ea5ea817f61d8d05ae102008ad",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/3d-globe-network.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/agent-swarm-orch.webp",
+   "size": 415642,
+   "sha256": "090563efab79f14a5c820ddd2361357ff635864b662bc4f423d70feec87c6080",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/agent-swarm-orch.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/ai-automation-pipeline.webp",
+   "size": 514872,
+   "sha256": "6923ddbdd6c9f9b96eea173bd9efc8c5285101f948a04fa2dfc98aab78eaa46c",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/ai-automation-pipeline.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/ai-risk-creature-fable.webp",
+   "size": 553140,
+   "sha256": "be5ad441b0dd316d94169b4c2be73b786e8f2866e93c46957784d82488222bf3",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/ai-risk-creature-fable.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/algorithm-manim-canvas.webp",
+   "size": 647760,
+   "sha256": "7593881e58994c1817656196853c89e97e9e7f4d2d317ffce3d1328689ab8e1e",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/algorithm-manim-canvas.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/anatomy-orbit-tutorial.webp",
+   "size": 315576,
+   "sha256": "4f9ca3eba6962c407c6ea3a649e9f3bf10034174285469965d043979d2045c7b",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/anatomy-orbit-tutorial.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/ancient-athens-3d.webp",
+   "size": 635666,
+   "sha256": "e928f0b7baee553873818e6f703552ef2fd59cdae3ba7fbc08a64c79c5f8d797",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/ancient-athens-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/ancient-civ-mapboard.webp",
+   "size": 778114,
+   "sha256": "8ffce4e156c5d3b69882d46163b35516a253f99a1feee97b364763460b012fa4",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/ancient-civ-mapboard.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/animated-history-stage.webp",
+   "size": 609616,
+   "sha256": "0f1a2bb471912a1be8c4f66d43e12a2de065363834676c313be6313cc35d7bf7",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/animated-history-stage.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/api-cost-showdown.webp",
+   "size": 163918,
+   "sha256": "f5fcf8235a3f72d1ca066fe9893211e7ffd5d5917e890b8779a037c7e91e3819",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/api-cost-showdown.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/aviation-blackbox-radar.webp",
+   "size": 479240,
+   "sha256": "d015fd823e9a81a1ec8f48012ab2a30780a3b72acb34830f8fd6e2e607701cfc",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/aviation-blackbox-radar.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/aviation-design-chronicle.webp",
+   "size": 645520,
+   "sha256": "9f3c067b3c6e0ea61ab4214a37f706f6e1bcde5e20c8506fafb818f3f29d3f90",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/aviation-design-chronicle.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/battle-map-tactics.webp",
+   "size": 1233010,
+   "sha256": "98f8ade1b62916e86bcca04563855ce586f5ff74c6a24e4b64c67e471b3b7204",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/battle-map-tactics.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/battlefield-war-parchment.webp",
+   "size": 926438,
+   "sha256": "1aadfa9d37045a0947883a1deb2d42218f7de5ec9517b89bd102935ab0d66759",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/battlefield-war-parchment.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/before-after-ux-slider.webp",
+   "size": 94336,
+   "sha256": "a897a7cd7596b8962f1d071fea797439c2dbc0ce79a8d4d50671ec88b3bb1080",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/before-after-ux-slider.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/bento-keynote.webp",
+   "size": 250272,
+   "sha256": "98c4f14bd1997c82fe5082a6aae19551bf1a4d757d750b2515fbb5f22957d933",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/bento-keynote.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/billion-dark-cinema.webp",
+   "size": 611012,
+   "sha256": "eebfeaa82294d323be3aed920cda2c0fca05c42c6ab0971e4f9d0fa8825659ae",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/billion-dark-cinema.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/bio-cellular-micro.webp",
+   "size": 696974,
+   "sha256": "e0dcbb18f8ba7d4397ed0d771afe09bff04dbde81af8d8ee525b2987dd8ae24e",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/bio-cellular-micro.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/blackhole-glsl.webp",
+   "size": 831706,
+   "sha256": "27720f2e9d430521790d73fd1b173f546fde5db61d7cd6504c59bf25a5e6c45f",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/blackhole-glsl.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/border-microcartography.webp",
+   "size": 832270,
+   "sha256": "dee035cc7af4c61a0dbe0c3ba1cac0d996d0a05f2b5fc29e1bca0119d7d5bfc2",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/border-microcartography.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/business-empire-story.webp",
+   "size": 782646,
+   "sha256": "ead7df6af34b627b38e8bc98bf418340e57ab80e1027be9e41d9ded7af26661c",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/business-empire-story.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/canon-ship-turntable.webp",
+   "size": 670088,
+   "sha256": "76dd9dd99f2181f592b99f514f470abd1b7e3b874e12e825a7051bbd1de7069a",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/canon-ship-turntable.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/casually-minimal-doodle.webp",
+   "size": 203740,
+   "sha256": "9e352bc9c0944f471e6e5a625fb3074c2323249ce4b85d89a599ddf8c7d59cd4",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/casually-minimal-doodle.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/cellular-bio-3d.webp",
+   "size": 572834,
+   "sha256": "9201bbc873fd9b724f06b32289c2502a8b886f2fbb5e713e128ded39857ec308",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/cellular-bio-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/cinema-code-diff.webp",
+   "size": 81954,
+   "sha256": "d6f0f2c34e4408557c3f5dd316a8166eb6fb1b6634c783dcb37fd7e227a2c549",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/cinema-code-diff.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/civic-infra-exploded.webp",
+   "size": 542920,
+   "sha256": "48b8328c25732f106e38b1743431d91ccbbc7bae0a12b9d74289ca8243a6fab6",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/civic-infra-exploded.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/clean-vector-explainer.webp",
+   "size": 432118,
+   "sha256": "3b8804d20e705c08c1c3323f20d29b92bbdc9a54c4417764a964d88b5c1c1df1",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/clean-vector-explainer.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/cli-terminal-launch.webp",
+   "size": 110552,
+   "sha256": "686aa15a207d77fcaa1c14c48531e0646c3e45fdbc32d7baa9e721eb3e217c73",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/cli-terminal-launch.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/clinical-procedure-3d.webp",
+   "size": 374894,
+   "sha256": "41bf335f17809fb5eb2f04c1f947d9eb870972837ff5923f9c4e8c0dcfbb850f",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/clinical-procedure-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/code-3d-skyline.webp",
+   "size": 426134,
+   "sha256": "8d357fcf999a5e4f3bc62d21a8b1aab655a5b7d9ba12cd937144e749a119579e",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/code-3d-skyline.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/cosmos-ambient-odyssey.webp",
+   "size": 720014,
+   "sha256": "49131a4b5d76e2d7371a26f1a79cc35e78c54aae6899115babf124f4f81de9f4",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/cosmos-ambient-odyssey.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/crash-physics-3d.webp",
+   "size": 556198,
+   "sha256": "7c8c4cdb127ac330ec3e738df0d1969b4ef3be24996ea2a526ba2c666d16f855",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/crash-physics-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/crime-room-3d.webp",
+   "size": 740318,
+   "sha256": "56b08514e4b81ae9c26053d8dd0c168ede0ee6a90c86170432b3672fd829e54f",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/crime-room-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/cyberpunk-glitch.webp",
+   "size": 231666,
+   "sha256": "463e9252d858316add47ef7d85e85d89b024d1cc59df87f114e009140b776f55",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/cyberpunk-glitch.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/day30-challenge-tracker.webp",
+   "size": 370220,
+   "sha256": "368d96e6c2b24c987301bd643a4f8161138aaae8925ad63efda5f871d28682a8",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/day30-challenge-tracker.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/desktop-stickman-studio.webp",
+   "size": 572004,
+   "sha256": "a7d61742114a432ae4ce8bca7e00122907fe78984a8e73964b35d0209c8a97d1",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/desktop-stickman-studio.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/domain-knowledge-poster.webp",
+   "size": 906386,
+   "sha256": "8e742fccd72e4a2d743ee7413a339c44fb3755245518a738921a80d4678a231e",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/domain-knowledge-poster.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/domino-chain-3d.webp",
+   "size": 638760,
+   "sha256": "c3be037b715a0877586ec9cb9c830e90fae010dee70edb96fb6ec198794f8bd3",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/domino-chain-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/dopamine-brain-spike.webp",
+   "size": 313926,
+   "sha256": "d35c8864cb0db44e1114f24fc3459ac3281febd9bc6f43181a72095c7c7270f8",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/dopamine-brain-spike.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/editorial-halftone.webp",
+   "size": 728596,
+   "sha256": "6d1d1adcd0a28e3871211faa9b9cf6b05a36d34db68a292afdd1f6ac0f7c0617",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/editorial-halftone.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/empire-rank-timeline.webp",
+   "size": 338156,
+   "sha256": "ed386db8b47483d3a3ea466eba1eee9feca086b5d4284a092abc1aa125e180a8",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/empire-rank-timeline.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/empire-territory-timelapse.webp",
+   "size": 1174152,
+   "sha256": "c10abd0fd58d57f92525412c99c94822dc76ef4a3246bc0e846d8f2a27e45646",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/empire-territory-timelapse.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/engineering-force-diagram.webp",
+   "size": 533528,
+   "sha256": "7aae14db4b77fa19252e09302083c79540be331498882222ea23bdeb1909e84f",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/engineering-force-diagram.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/engineering-systems-3d.webp",
+   "size": 510566,
+   "sha256": "46ece615b88e675e98acc1bfbb92b2806b50b072d5d904a0b963257e43d31dda",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/engineering-systems-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/evolution-agent-blobs.webp",
+   "size": 412068,
+   "sha256": "ab70125b43ebb6ec59ac79c9e2231b6a99cbb426f465b077f3b80a6c7bf8ba76",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/evolution-agent-blobs.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/exploded-3d.webp",
+   "size": 601554,
+   "sha256": "e25ee9e61f328a95ca40b6bb26ae7169bebdcc219dfdf4691a0606d142fe2b27",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/exploded-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/finance-diorama-3d.webp",
+   "size": 803068,
+   "sha256": "cc94b6fa0edcd95ac01fea3e86df14f2b066f3183c5387da9cf7a1e7d2372f23",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/finance-diorama-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/flat-vector-cosmos.webp",
+   "size": 598712,
+   "sha256": "dc89a0d252931c5116e6bda653785359d001de8d9212ca286eaf7c10b73defd3",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/flat-vector-cosmos.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/flotilla-track-diagram.webp",
+   "size": 643596,
+   "sha256": "131a272501008fb0ebd909a554be5277fe2f098f67ed1771c85b1ad3cf963e27",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/flotilla-track-diagram.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/founder-mrr-milestone.webp",
+   "size": 431124,
+   "sha256": "02a1091276865cdd4be391d7ce8bcebd17f37009368a34245f55ccb4b1ab2950",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/founder-mrr-milestone.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/frontline-map-story.webp",
+   "size": 731852,
+   "sha256": "d589a7d4e086857492fb159fa6820d356d58057483798b66e08fa19dfeaf9e1c",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/frontline-map-story.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/geo-puzzle-diagram.webp",
+   "size": 968568,
+   "sha256": "40d539185c98f41c58c412b3b45242e25ff5c3b8536155511b4e6e7de7920a74",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/geo-puzzle-diagram.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/geopolitics-chokepoint.webp",
+   "size": 836776,
+   "sha256": "0bb05df385ebc8397ecd40fdf405cc6131f22ff3ca5028239c48596343182154",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/geopolitics-chokepoint.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/glb-3d-showcase.webp",
+   "size": 305786,
+   "sha256": "93ce8633fec95cd181328a98ad31a7ebd26beb340d5a184f67bfed470a95618a",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/glb-3d-showcase.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/globaldata-3d-scale.webp",
+   "size": 442338,
+   "sha256": "53e454d6a71d25046ca3adc3541f33a716bc35c18a50284c85ba17535527983f",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/globaldata-3d-scale.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/hardware-engineering-3d.webp",
+   "size": 813818,
+   "sha256": "765b4295e5ea4cd7933151da892f9bfcb022ecc38e4e1f12447eb0afeb81516a",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/hardware-engineering-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/heritage-architecture-walk.webp",
+   "size": 1095332,
+   "sha256": "cfb34ca8b8893a08edbc5dd015c75f8b99f361e4418c9c01b174ce2e3962ea2f",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/heritage-architecture-walk.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/history-3d-campaign.webp",
+   "size": 461680,
+   "sha256": "c76033e585bfafeaa9bd029dd96c83b6b69ee2cd6b431ba8e9fadfd177b36331",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/history-3d-campaign.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/history-map-chronicle.webp",
+   "size": 647618,
+   "sha256": "ef833a3c6b077fd03caa9de834a484c711d0aa7412d1d4f0a8bf4aa411893792",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/history-map-chronicle.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/hoog-3d-monolith.webp",
+   "size": 615812,
+   "sha256": "7f5696921a10877585784faf8189be97e4bec2b76a11762c70543e7ecae1932c",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/hoog-3d-monolith.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/illustrated-civilization-story.webp",
+   "size": 632954,
+   "sha256": "29c4865f7a529e09d38083d22a81f03c31c25fe11ca9f66b3185981b36fcc374",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/illustrated-civilization-story.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/industrial-flow-cutaway.webp",
+   "size": 937498,
+   "sha256": "e071f4475bb231d6589274457036cd1ac1379c53cea67975c52c7b68d04bccae",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/industrial-flow-cutaway.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/inflation-basket-shrink.webp",
+   "size": 628086,
+   "sha256": "4440f54f06f898237c9e29d8a6dcc3b21f1d2c13eee32c914ca9a12e34fcbba6",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/inflation-basket-shrink.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/infographics-flat-motion.webp",
+   "size": 533552,
+   "sha256": "6356fefade4730d10b746c4048265133ccd6f63a01519424af455efa74578904",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/infographics-flat-motion.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/intuitive-3d-physics.webp",
+   "size": 450324,
+   "sha256": "40e48a952c349df8224d9c7fe307e9e82a62ef6bdae72cf905feca07c7af27bc",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/intuitive-3d-physics.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/iphone-spatial-reel.webp",
+   "size": 349622,
+   "sha256": "3840a3be6780ea91cbb188c6817d15da53a0a0a2eaf7a01132a4616beef1a0dd",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/iphone-spatial-reel.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/journal-docu-essay.webp",
+   "size": 187538,
+   "sha256": "1bb2280baab66121613d8c90479672c5876852b7ff1f6df534df6e982939b678",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/journal-docu-essay.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/kento-bento-blueprint.webp",
+   "size": 550872,
+   "sha256": "8947dbcbb788a02a4cd818cba6109dbe016057cfc2d6fd634a1444f19410143b",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/kento-bento-blueprint.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/kinetic-data-poster.webp",
+   "size": 848148,
+   "sha256": "cb3f728415f760ea16fed81373771b33fde4e1495f011ee4cf63c0565d731c0d",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/kinetic-data-poster.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/kinetic-stomp-drums.webp",
+   "size": 323270,
+   "sha256": "b9b1385e757515acf47bce5f0d6afc1b984ca1e4878b41cba9a150145e55794e",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/kinetic-stomp-drums.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/laptop-3d-showcase.webp",
+   "size": 268336,
+   "sha256": "f4c2ffa80430b02655797da7e01c9f7810d1e8fa7da42709a39832d390282d00",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/laptop-3d-showcase.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/liquid-glass-manifesto.webp",
+   "size": 230490,
+   "sha256": "599b17ca691e316bcbccd2646bb2791b4e711ba8531c7078809ad937b61e73f7",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/liquid-glass-manifesto.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/llm-transformer-3d.webp",
+   "size": 538370,
+   "sha256": "6ac1a40952ba1f48b792cbec3dc5e853d301ea29cf9e36f5cb03cb72bee1f62e",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/llm-transformer-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/local-vs-cloud-stack.webp",
+   "size": 181472,
+   "sha256": "6d42b6fd6d95bbd881f04f3332730fced9d25d9f373269cc8def072528537fd2",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/local-vs-cloud-stack.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/machine-cutaway-3d.webp",
+   "size": 461696,
+   "sha256": "aa7d56a1ea909b5dd6f0df27e4aa2287c164537ec65ecdecad87262d05f6246b",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/machine-cutaway-3d.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/macro-cycle-clock.webp",
+   "size": 616494,
+   "sha256": "08aedb170fb4be0c189d44ea7220041e2d7485cdf202e6d91f66a81affb80088",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/macro-cycle-clock.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/magnates-corkboard.webp",
+   "size": 862990,
+   "sha256": "c958262ec10629a4965cf1e0b9f06d8ee02aa50ebab189a3a5d3d6f0372a3635",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/magnates-corkboard.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/medical-3d-lab.webp",
+   "size": 393784,
+   "sha256": "8fb4bb90532c64a3830cc4696c40f8b0a8465585f6d7851f464e90d82bea584f",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/medical-3d-lab.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/metro-line-growth.webp",
+   "size": 797074,
+   "sha256": "f1bad3950c3c2a583ac0f1afe18a305b0428beaeb36c3fde9c71f0454eeda863",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/metro-line-growth.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/military-toe-cards.webp",
+   "size": 805950,
+   "sha256": "e5e75f127a2410b1d4df3dde3738ded395617ad852830a4e8b641e37cc8c58f8",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/military-toe-cards.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/mindset-minimal-ink.webp",
+   "size": 258832,
+   "sha256": "012bc7f64697abe19c191b846eda701ad9d6dc55fe0c6d69e1aa395550d9ac3f",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/mindset-minimal-ink.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/motorsport-crash-replay.webp",
+   "size": 1014940,
+   "sha256": "32ef1dd5d3082ebfd475c570a91b4d3547d30533aa7916a723b7dd0e3b4cff79",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/motorsport-crash-replay.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/mystery-3d-case.webp",
+   "size": 297644,
+   "sha256": "05b0fc2ba6dc62ad40b390e863fc66645a055535c90681b744c1a1a67692015a",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/mystery-3d-case.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/nation-animated-chronicle.webp",
+   "size": 823302,
+   "sha256": "7878e58f6e1f5326358a5c7b5e47b8fba0fdb30329a3a5923de9edb4173ab410",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/nation-animated-chronicle.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/nautical-diagram-cutaway.webp",
+   "size": 693396,
+   "sha256": "39a6832364ee420ae28ace3db2c5dd40b74be960f7da748197b4378bce2feb13",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/nautical-diagram-cutaway.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/naval-convoy-chart.webp",
+   "size": 676600,
+   "sha256": "f8375a96ca80bce1b3ca816f68396cfa3c8217897464dc3bc88fbcf409a76746",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/naval-convoy-chart.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/noir-dossier.webp",
+   "size": 435500,
+   "sha256": "cc05d62a88aa9a4d4e3187e374212f152dfe9a4f98b85f469a2faef0ac6b3e80",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/noir-dossier.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/old-vs-new-workflow.webp",
+   "size": 89180,
+   "sha256": "2605dcbef7579be51f19db000e908bc3b66ebbf5e482fdca72f1f4d414accc33",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/old-vs-new-workflow.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/ops-room-track.webp",
+   "size": 933830,
+   "sha256": "5005070b54192d07698b020312135de98ea69efa830373bf40cc6fd218087ac4",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/ops-room-track.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/organ-physiology-anim.webp",
+   "size": 227562,
+   "sha256": "3e1cea264c0a59dfb60b0bae369650f7d64b972538d747fec6bd7065a330f7f1",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/organ-physiology-anim.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/pareto-80-20-lever.webp",
+   "size": 474562,
+   "sha256": "13d2731e09c00f1292a3a8baaed3179715a00a3d9a8f4bbded63aa6a11ae0fb8",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/pareto-80-20-lever.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/pharma-moa-whiteboard.webp",
+   "size": 619694,
+   "sha256": "52dcae1b47a86dfbbc7158ddebecfe62eda55e8ec2a0591da9f889222f26377f",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/pharma-moa-whiteboard.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/philosophy-vintage-collage.webp",
+   "size": 316204,
+   "sha256": "aa63f2df10c0c22f2479120c551bcf396124b3c9e4e58946c5bd4a180aa5c5c7",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/philosophy-vintage-collage.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/polity-year-morph.webp",
+   "size": 776794,
+   "sha256": "eedf390d88e30c59c58fb80b8a7362693cc8a5dc83075d4111dafcb43490c174",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/polity-year-morph.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/ponzi-pyramid-collapse.webp",
+   "size": 584864,
+   "sha256": "da1de1a3b504c77776b6e475e803bb1455ee5052e5e8610622dff8faf06a83de",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/ponzi-pyramid-collapse.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/pricing-tier-magnet.webp",
+   "size": 157716,
+   "sha256": "e7309cbafa4502e24a464503f0a7b1438637c3a8853faaf5218f1ebd4892a658",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/pricing-tier-magnet.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/product-launch-teaser.webp",
+   "size": 209538,
+   "sha256": "98b8653d0a34c80a1731d8f5254e27d27554123722b933efc9bbb1889aa09ae1",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/product-launch-teaser.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/prompt-to-profit-loop.webp",
+   "size": 253010,
+   "sha256": "8d9efcd30f56ccd2cbad7d384f9bffe4288a7d47ef0e8dbf45c55f6c26f9bfeb",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/prompt-to-profit-loop.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/quantum-fluid-shader.webp",
+   "size": 386138,
+   "sha256": "a1b9db004cfe2177d044fdef7f66dfc8e15508bb8d07b5470097d00dde63a8e7",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/quantum-fluid-shader.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/quiz-countdown-hook.webp",
+   "size": 89346,
+   "sha256": "1c3fcc4980b2fe633c9763603303cc64f60647c52a87a9b75b7032ee0c6c0ac0",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/quiz-countdown-hook.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/quote-highlighter-reel.webp",
+   "size": 238394,
+   "sha256": "c82f7453be6f9a01597b73b201b7c917d30469860e9eb8ed7a85f2db193861d1",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/quote-highlighter-reel.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/realdata-3d-columns.webp",
+   "size": 872104,
+   "sha256": "e72c281f2f186014a3a1930441d8dfe5bab624649c4a053fdf95671d00a82b08",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/realdata-3d-columns.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/receipt-expose-scroll.webp",
+   "size": 276056,
+   "sha256": "64742db7cc0be1a616e79fd3793f6a5e90ce090c59a018390b3592eec2565289",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/receipt-expose-scroll.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/rich-vs-broke-cashflow.webp",
+   "size": 730052,
+   "sha256": "19037530bcdac2af3e78f9c449d36cc5f0935b1c14dd60f32de14f4a7b484648",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/rich-vs-broke-cashflow.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/rise-and-fall-story.webp",
+   "size": 393028,
+   "sha256": "0f8f83eea5b2831a6345f31959caf90bc00bc1ebc2a0656c0818925a0ee3b656",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/rise-and-fall-story.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/rise-fall-map-essay.webp",
+   "size": 459644,
+   "sha256": "30f1fa150355f3b571f1044dc2cc3271e920b86e2ecc6caef6ac2a84700c2343",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/rise-fall-map-essay.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/saas-spatial-tour.webp",
+   "size": 177456,
+   "sha256": "293c4cb3eca062c666a21ad530a74b7710e94cbd905fdccea797efca8ff27b48",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/saas-spatial-tour.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/satire-punch-explainer.webp",
+   "size": 531306,
+   "sha256": "000db59f07b13cb54dce1cef5618d92eaa95bb2696863dfbc43e6bfa5b833128",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/satire-punch-explainer.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/science-scale-journeys.webp",
+   "size": 448394,
+   "sha256": "46c60a64a700aed421af7c244ee6a5070e9a49d9ae77b050036049138c6a94c7",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/science-scale-journeys.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/side-hustle-scoreboard.webp",
+   "size": 327850,
+   "sha256": "52784b9fc3e809edad3a3ddaa79c3bb3d70091ab6dfbba1da96b7cfee6f579ba",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/side-hustle-scoreboard.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/siege-fortress-diagram.webp",
+   "size": 1729222,
+   "sha256": "0900f986b47af418143d432e85d2613188c7f6eb3834c9c78d6ced7703573288",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/siege-fortress-diagram.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/social-thread-viral.webp",
+   "size": 224680,
+   "sha256": "285f6e3f0681da5fa61dfe101b09bc1a317c6323b4d1475def5fb449c972312e",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/social-thread-viral.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/space-cosmos-sim.webp",
+   "size": 655484,
+   "sha256": "716cec2adb9c3a2569f18675b1c54d9305793dcc47fe1da10bc91a8fea912354",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/space-cosmos-sim.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/spatial-command-k.webp",
+   "size": 179576,
+   "sha256": "86dfb35e6f786a0fbb6682357fd4293705660f8e71a1eb385690747d5cd7f656",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/spatial-command-k.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/speculative-ship-systems.webp",
+   "size": 776226,
+   "sha256": "ef3f3d561767ed37a1a4eaa8aca30f775a1f7c0f6483f9776780705936329eb1",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/speculative-ship-systems.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/split-timeline-heist.webp",
+   "size": 506330,
+   "sha256": "14074590f2c0afdae1eb5b060641c244e6ace159e41b0edfdd2306ae33afc082",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/split-timeline-heist.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/sports-telestrator.webp",
+   "size": 529448,
+   "sha256": "7b53cea28f8ead689a99999ac2dceffbe4517de39dd831077feffa52dfd9bb04",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/sports-telestrator.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/spotlight-map-flyover.webp",
+   "size": 623018,
+   "sha256": "f0d83e62dde6c155f0c3934a812fa2cee9b99dad1c75b0baa57ce44ffee35c3b",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/spotlight-map-flyover.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/stat-chart-race.webp",
+   "size": 552898,
+   "sha256": "66052dc44adf6d6737258045a25bcc6d15097ab00ca12acafe7ccf4feffe54f7",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/stat-chart-race.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/stellar-space-odyssey.webp",
+   "size": 524702,
+   "sha256": "c34050ccae598851a18de71d618dc5238aa26d2870c6674a3592a5f46bb22ba1",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/stellar-space-odyssey.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/stick-figure-logic.webp",
+   "size": 381614,
+   "sha256": "beba007e865b7b28253bf6d6b7d3622e99b9f13c29e9adbc7e8248da564ca19c",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/stick-figure-logic.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/stick-qa-history.webp",
+   "size": 662364,
+   "sha256": "bc0a8fa52a2eb4f56b4cc1f6476c0c86f462cfa85155e2881479285557eb8269",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/stick-qa-history.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/storybook-editorial-cutout.webp",
+   "size": 459598,
+   "sha256": "9dfdde0211d4a13610353ee3cfab89d944975411dde1022f4fd475b032aa1f52",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/storybook-editorial-cutout.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/structural-load-sketch.webp",
+   "size": 426406,
+   "sha256": "21cfb1f2f592cc2abda9fd3cc99bee59014d0d585ed4152faf0ab43548b6da07",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/structural-load-sketch.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/swiss-kinetic.webp",
+   "size": 360230,
+   "sha256": "7a0350ee9707f5e77f698b3b33590162861261457eea45d617737e952b17fbf7",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/swiss-kinetic.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/system-arch-iso.webp",
+   "size": 500664,
+   "sha256": "3f61e3242eb80a7e11dad6ece6bf991c79d82bd2142b689632e40f6ea2860f85",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/system-arch-iso.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/token-senate-diagram.webp",
+   "size": 604838,
+   "sha256": "426280be1a2503c5fa5627c310a8921aa29d6c72d5c14ef9444777e242826e46",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/token-senate-diagram.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/tool-stack-blueprint.webp",
+   "size": 373096,
+   "sha256": "2057dfe210b9b2332fc2cafd81f235b2cccdde683fe3a5fe0be4442a817f00e2",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/tool-stack-blueprint.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/vector-economics.webp",
+   "size": 810866,
+   "sha256": "cff74b85ab40f977b208c4ba2c621c955ba1ada0c36e0afbc2d68b062faec3b5",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/vector-economics.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/viral-retention-hook.webp",
+   "size": 162562,
+   "sha256": "1854bf38f15e47b59e0794ed6d0046b3660a9b14a962351d9b4197b842d150e8",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/viral-retention-hook.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/wealth-compounding.webp",
+   "size": 736868,
+   "sha256": "4a4c777553f1024f13beebbeb81a649f112a68beb13c0bf54857aee7caecab6f",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/wealth-compounding.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/wealth-scale-skyscraper.webp",
+   "size": 1024820,
+   "sha256": "7031622db061a4cf2eb87a6338fe4b2ba3e7d730135628aa8b2a4bd6af43014e",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/wealth-scale-skyscraper.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/cards/year-wrapped-recap.webp",
+   "size": 613044,
+   "sha256": "083a1e455d78b0fba5be9f151524e63594661c487383136a41305d656c65ffd8",
+   "encoded_parts": [
+    "assets-encoded/docs/cards/year-wrapped-recap.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/demos/glb-3d-showcase/assets/orbital-relay.glb",
+   "size": 231864,
+   "sha256": "b67c9f0e4c9a592be498d355180ca98b2b7b3148fb8b759e5cd9dbfc123a587e",
+   "encoded_parts": [
+    "assets-encoded/docs/demos/glb-3d-showcase/assets/orbital-relay.glb.b64"
+   ]
+  },
+  {
+   "path": "docs/og-cover.png",
+   "size": 390254,
+   "sha256": "bce27fe94b0c7f2e906afa044a6b24bf92aa74eea335e8ab29b6d00860c2fd6f",
+   "encoded_parts": [
+    "assets-encoded/docs/og-cover.png.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/cover-en-dark.webp",
+   "size": 146660,
+   "sha256": "cfcc3442d172e15753b825978a98cf1b09c4d3fb68cd616ac9590a6d13a8941e",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/cover-en-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/cover-en-light.webp",
+   "size": 147652,
+   "sha256": "fa3515006bc7b95d818484855e7f4865a1f104774659f8a8fbe6cdd5ebc049ff",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/cover-en-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/cover-zh-dark.webp",
+   "size": 144814,
+   "sha256": "b807b30b0ec4bc9be7420dc6523aedf5747462eabe4145faf884bea171af8733",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/cover-zh-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/cover-zh-light.webp",
+   "size": 145910,
+   "sha256": "d5414bee44c44587393fba0990130745675d1fb2ddba86399aa9d94c9050112e",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/cover-zh-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/01-product-launch-en-dark.webp",
+   "size": 11970,
+   "sha256": "62b680aa076dda6a6f22b66049d49fc4dbe2d1b8a49b60e69b89d5da89eeada0",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/01-product-launch-en-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/01-product-launch-en-light.webp",
+   "size": 11986,
+   "sha256": "9c9083424a415d8ef57226eb51be62f11775b311239a0f0aba52559d557e14f8",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/01-product-launch-en-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/01-product-launch-zh-dark.webp",
+   "size": 10698,
+   "sha256": "11dc9598c7fff6792d9b82730cf6c9136dfa2cc74ed20a1dbeb6f4551b3b269e",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/01-product-launch-zh-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/01-product-launch-zh-light.webp",
+   "size": 11050,
+   "sha256": "df2e7a447d413168fff68986e796ba0b127e08a5628c70f09cb0ad62298c4ad7",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/01-product-launch-zh-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/02-viral-shorts-en-dark.webp",
+   "size": 11348,
+   "sha256": "815188b05a7f3f0efd8c72e98745de31219ea8921f455506593662b64c60c342",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/02-viral-shorts-en-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/02-viral-shorts-en-light.webp",
+   "size": 12018,
+   "sha256": "7d80279733573ec80c9b404197b7e194b008ea4fc164c6f95aeaf53b0892013b",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/02-viral-shorts-en-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/02-viral-shorts-zh-dark.webp",
+   "size": 10894,
+   "sha256": "58dd2c325615ad02b5987eb5f3003bced3a8623ab8b85b09a5081f8746e3f222",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/02-viral-shorts-zh-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/02-viral-shorts-zh-light.webp",
+   "size": 11468,
+   "sha256": "6eec589dd8126abddef61a4fd490886bc34d816fdc83aa055e902036fdaba6cf",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/02-viral-shorts-zh-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/03-ai-tech-en-dark.webp",
+   "size": 12512,
+   "sha256": "6344284ba521dc64e94c98f29b3a715d57a9552b40bc3c099ed34d113b7db026",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/03-ai-tech-en-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/03-ai-tech-en-light.webp",
+   "size": 13132,
+   "sha256": "73d4e55ef819d48b6fff0d61dc56c2c729df4d16e0f0981ccad7c2793dd9bce5",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/03-ai-tech-en-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/03-ai-tech-zh-dark.webp",
+   "size": 10574,
+   "sha256": "67642aca35aa7758e8428cc3850ee2578ccf174b88f214f5bd86927926b119fa",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/03-ai-tech-zh-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/03-ai-tech-zh-light.webp",
+   "size": 10812,
+   "sha256": "6eeed58ebb5313fa0754c35bc4150744ad75ed0600effc1c53868b29ea90b48f",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/03-ai-tech-zh-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/04-documentary-en-dark.webp",
+   "size": 12364,
+   "sha256": "d3da61364cb17d3d5cd59aef1014b594a0398becb488c8cb8fe6e82a8d425dc3",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/04-documentary-en-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/04-documentary-en-light.webp",
+   "size": 12782,
+   "sha256": "d9a8d2d31ee737ce08e0ab9e4a02b2278be179fd6ac2ceda33b8582d529b887f",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/04-documentary-en-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/04-documentary-zh-dark.webp",
+   "size": 11162,
+   "sha256": "95184257d69345cd118731819d4f96051d0877fd053610f4650624f837e46963",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/04-documentary-zh-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/04-documentary-zh-light.webp",
+   "size": 11508,
+   "sha256": "00ba83ecf320f6fde82b38f3b87a5af23978a113631a5d15e63bc7b160b19f00",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/04-documentary-zh-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/05-finance-maps-en-dark.webp",
+   "size": 11522,
+   "sha256": "ae1c75b9c55e53b0ed09830b5f8962f64a995bb0207ab1ae6c9f8c83f9eb83fb",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/05-finance-maps-en-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/05-finance-maps-en-light.webp",
+   "size": 12212,
+   "sha256": "9f2914daccf0d76c0463a2135c5a5aa4116cda53920327d41892ee5ec7dab930",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/05-finance-maps-en-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/05-finance-maps-zh-dark.webp",
+   "size": 11462,
+   "sha256": "286ff3c679f50e253ce72787a88f20935fc97a74993135324137ac77ea4ec0ba",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/05-finance-maps-zh-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/05-finance-maps-zh-light.webp",
+   "size": 11694,
+   "sha256": "e137cd228fef5b7c04e0371806c015d1c7eca3186e17bea7c27cb521f5f85f16",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/05-finance-maps-zh-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/06-science-3d-en-dark.webp",
+   "size": 12122,
+   "sha256": "88bc5ba24c9c90a8a9e978b4fdf66762e2a86194e64bf4ed381ef255782cf415",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/06-science-3d-en-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/06-science-3d-en-light.webp",
+   "size": 12794,
+   "sha256": "fd0c5d13a1d536fed87bba3b4c04868d05c8314f2c3c200e0832f95fd01a1abd",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/06-science-3d-en-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/06-science-3d-zh-dark.webp",
+   "size": 11292,
+   "sha256": "08e31664152b4d3332715c7cd7625013a7348f94471b36a6a6af51309baee4aa",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/06-science-3d-zh-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/06-science-3d-zh-light.webp",
+   "size": 11534,
+   "sha256": "bd10c83ca319c9da8fc43cd87bafaa58f3db59be3af88884369d2803ac2b9aa7",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/06-science-3d-zh-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/07-courses-books-en-dark.webp",
+   "size": 11190,
+   "sha256": "125a6ff9f8c2b33b73c49975d40c6832d9e832cbc0143ee27fa8138f166d9b36",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/07-courses-books-en-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/07-courses-books-en-light.webp",
+   "size": 12006,
+   "sha256": "26367271af00a9b89856fb3a453c1223d63b47a5b33e1ee9501aced56c13e2f7",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/07-courses-books-en-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/07-courses-books-zh-dark.webp",
+   "size": 10040,
+   "sha256": "a8e26aaeab5ddb0888f94693161bb21b698a9f945ac048b6fb2911feab2d9740",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/07-courses-books-zh-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/07-courses-books-zh-light.webp",
+   "size": 10590,
+   "sha256": "418f314840b809f8935e2fdd1fd3a7a78fd52a78fb115ce8c921a6ea315c684a",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/07-courses-books-zh-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/08-creative-brand-en-dark.webp",
+   "size": 11622,
+   "sha256": "73019e3ca5996691a1c2db084a99cb5c24ef62c8e45eb843cef0cf26f2bf9622",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/08-creative-brand-en-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/08-creative-brand-en-light.webp",
+   "size": 12308,
+   "sha256": "587eb18424bbf374a2ba545093de1e6f2fb3e3b4c101cf5b93c3a2b441f45302",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/08-creative-brand-en-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/08-creative-brand-zh-dark.webp",
+   "size": 11630,
+   "sha256": "567d3425586677bac62ca82b8f25d435c572875b1e33c97f997bf9a81fc9b3c7",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/08-creative-brand-zh-dark.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/stations/08-creative-brand-zh-light.webp",
+   "size": 12186,
+   "sha256": "3207d1b0ec07ee01c9f59deade7b562cfea5fbbb7f2b3c1164d7df774bfe0de1",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/stations/08-creative-brand-zh-light.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/readme/trailer-hero.webp",
+   "size": 4595346,
+   "sha256": "74ed109803486b0876e7391b9dfbbf468ab44f5d9311c6e3d6e7fbf0135a0946",
+   "encoded_parts": [
+    "assets-encoded/docs/readme/trailer-hero.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/001.jpg",
+   "size": 235135,
+   "sha256": "e8fe8074ad737135507781561c0c41e2bf1e60aacd4e509627171b5e73caf4d9",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/001.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/004-city.jpg",
+   "size": 499579,
+   "sha256": "b6d7b273ec4e55b8abd066bf7be9530883dc2c9514e0c8a0635316c6d3eab180",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/004-city.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/004-comic.jpg",
+   "size": 1166999,
+   "sha256": "cc7900c35f674e58b1646c30346387922841a612d918d5bef614cf01dfb535c2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/004-comic.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/004-portal.jpg",
+   "size": 341007,
+   "sha256": "c698bb52fa255b90ec70de9a8543b83ba4c382befcff2f9595d43870c5c483fd",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/004-portal.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/004-signal.jpg",
+   "size": 677440,
+   "sha256": "3210da9ae276783a515d437cf3d1f5c9bc37b3333c9e8b63cc88c442e537c4b8",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/004-signal.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/004-switch.jpg",
+   "size": 140646,
+   "sha256": "bef0a137584fe1fe0a9b0a93c8bd950aa1fdfc5dbc8c4c52e0c2a79d4d7e4ac0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/004-switch.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/004.jpg",
+   "size": 331478,
+   "sha256": "d65c2b1623fbb2353fa8ec400613db710dbb91d7c8ef11fc88a5052f0284f5eb",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/004.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/005.jpg",
+   "size": 464161,
+   "sha256": "abbe905c7301bb9be57524bb82f9ee6a5a51e82435e18761d7a6dc48121629b0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/005.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/014-fan.jpg",
+   "size": 1024127,
+   "sha256": "ba9ffe1dfc84abab21407b9af02f1fab3565e10cdf665f84c8b6542e3b790a49",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/014-fan.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/014-touch.jpg",
+   "size": 815283,
+   "sha256": "96bb2ee8bf090c37ba2132da83c7df7b1c259552408ddc6b9de1bbb9e12798a3",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/014-touch.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/014.jpg",
+   "size": 873244,
+   "sha256": "dc2f815266bdb3e4f62722c42463073a54dfe6b45d9d9508d78e1800d65c009c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/014.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/024.jpg",
+   "size": 330073,
+   "sha256": "bd5905501ca0ffa7f25bf2edc05ecd94105978bc4e8b17fa7912d6ef592bbe00",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/024.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/046.jpg",
+   "size": 381374,
+   "sha256": "bbbd8e89d246a1739fe69e02772d6cc3180ea1ad7d52297b34f90074e0a01e51",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/046.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/084.jpg",
+   "size": 1232423,
+   "sha256": "fd7fa01400d5659b0aee9c7019a04ab62bc9b57d3f22a7c41bdb35b1399c8ef3",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/084.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/085.jpg",
+   "size": 433177,
+   "sha256": "433715284a8af2d65014dc18a4c249b9bccf814837ac7807411f1f0f1ab06dc8",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/085.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/089.jpg",
+   "size": 451566,
+   "sha256": "63955719009651bf2cf59ae8b7570fe7d575010b9ff0ef5f89bb5e4d0f69c2ad",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/089.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/art/118.jpg",
+   "size": 295089,
+   "sha256": "239e2b9c0732fb2136fa8d446bb9b81afcbe577fb5d19518feff8387993dae17",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/art/118.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/001-laptop-3d-showcase.jpg",
+   "size": 232222,
+   "sha256": "08ee07c5a25d0cd61939b876d56c59ec4359d4492579c73c1d12256fad435170",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/001-laptop-3d-showcase.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/002-saas-spatial-tour.jpg",
+   "size": 263841,
+   "sha256": "6fe27a17457eb3b8730fc50f9ac83c28fc8b69a7beaa70094cafc1c4d8745fa5",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/002-saas-spatial-tour.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/003-iphone-spatial-reel.jpg",
+   "size": 260700,
+   "sha256": "916a3f867fb1936b26cb9c23c6c8a9266569fcf69e1e1627f2c7cd0c2e2b4feb",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/003-iphone-spatial-reel.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/004-spatial-command-k.jpg",
+   "size": 234415,
+   "sha256": "389148f946010d0b3167b34242e20f238d408ca8ec6e6ef96ba61590cfb77552",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/004-spatial-command-k.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/005-code-3d-skyline.jpg",
+   "size": 340092,
+   "sha256": "1c022ff0a0d5c4f81e7af61aa34a76e04257d78f7811cac50c377096927c3eca",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/005-code-3d-skyline.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/006-bento-keynote.jpg",
+   "size": 304065,
+   "sha256": "4b0fc732f84ec1da0c0cb3817a46546fa9ba422d3d006a0d715c0ee4ef7578ad",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/006-bento-keynote.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/007-product-launch-teaser.jpg",
+   "size": 270449,
+   "sha256": "34be2e7888d069a01f48e44b2fbb123474a93f0fa89cdd17ff67b1c8dcccacf5",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/007-product-launch-teaser.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/008-before-after-ux-slider.jpg",
+   "size": 411129,
+   "sha256": "e0a529a703813c02a1d99e48d173de6da67f6db5763a7eed9f6eb528a4995b1e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/008-before-after-ux-slider.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/009-pricing-tier-magnet.jpg",
+   "size": 274263,
+   "sha256": "4715185c2eb45f74aace43755f11e6078505eccd04a05cb903704bb6ed8460a9",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/009-pricing-tier-magnet.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/010-founder-mrr-milestone.jpg",
+   "size": 297722,
+   "sha256": "de5bd7277b79bba414cb27604c4aa8bea87ea613b39a5dafccb111e46c048357",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/010-founder-mrr-milestone.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/011-kinetic-stomp-drums.jpg",
+   "size": 359003,
+   "sha256": "8868a143ee50f37dd11ad582b18f068eb4e19e8ed17a93b17d79710299a00b49",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/011-kinetic-stomp-drums.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/012-social-thread-viral.jpg",
+   "size": 347188,
+   "sha256": "48bcd05c6552869653ceaca68b9a4d82bc1f735001377a5fc4de5d27489851ce",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/012-social-thread-viral.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/013-year-wrapped-recap.jpg",
+   "size": 329292,
+   "sha256": "c9c638d259abe67c22717835954f89dc458c935dba889b99329d12176acfd3ca",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/013-year-wrapped-recap.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/014-satire-punch-explainer.jpg",
+   "size": 533598,
+   "sha256": "1f1ca3d3f6cf8255db71f82b787fe81fc0e63d4f7871a8beddb61a44fbf54508",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/014-satire-punch-explainer.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/015-quiz-countdown-hook.jpg",
+   "size": 188915,
+   "sha256": "e5c1d9d7398d16678e4a31cb41496d65908b869a8297e719872e70010a381aea",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/015-quiz-countdown-hook.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/016-receipt-expose-scroll.jpg",
+   "size": 423382,
+   "sha256": "702d562df433101882056f78f1c03e137e68b2ad87f93827c0938c1bbe2b5639",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/016-receipt-expose-scroll.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/017-day30-challenge-tracker.jpg",
+   "size": 296214,
+   "sha256": "1830b9cf8c0d5ef4ed7c7ba312e3326011c34f5df5ebb1bc29b9f973b0e4f8c0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/017-day30-challenge-tracker.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/018-quote-highlighter-reel.jpg",
+   "size": 399985,
+   "sha256": "2e75feecc8dfe7a135b4c696601766e772f2d771952764891f9fce9f654666ea",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/018-quote-highlighter-reel.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/019-viral-retention-hook.jpg",
+   "size": 294641,
+   "sha256": "9745a32a0b38d5eec74cd7b5d338762ef570ca5aa2ea0f4ef43f803691390bc0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/019-viral-retention-hook.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/020-casually-minimal-doodle.jpg",
+   "size": 295348,
+   "sha256": "831d092043edc596363dbdbd159023e16575552a1d05438ab14b366517447b95",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/020-casually-minimal-doodle.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/021-infographics-flat-motion.jpg",
+   "size": 670093,
+   "sha256": "55ab48ff90a19fe455ad85bf79cbd1d55489c5fe2440c3f0b07a87ebf3c79669",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/021-infographics-flat-motion.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/022-agent-swarm-orch.jpg",
+   "size": 378821,
+   "sha256": "986b972d84b4e8c292db0b0f1f47fb896bb1192db08f12372eeb31c4f48d33c6",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/022-agent-swarm-orch.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/023-cinema-code-diff.jpg",
+   "size": 231749,
+   "sha256": "d56866dbaea8ed0f79735958c9b10156b9abb1ef7fd3de1eaaceb5aa713da05e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/023-cinema-code-diff.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/024-cli-terminal-launch.jpg",
+   "size": 412251,
+   "sha256": "507fd7ff64fd92923fa87061d12881a42bcb29cd6ef85d26122999c2f755747c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/024-cli-terminal-launch.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/025-llm-transformer-3d.jpg",
+   "size": 322821,
+   "sha256": "0161d88fbeb19ce7b2e6943c97612dd292ced7bd7e3cec00acd01cccc1a1f542",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/025-llm-transformer-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/026-system-arch-iso.jpg",
+   "size": 223948,
+   "sha256": "581d9d3a075ecf7a588412e7995103c8b47bbb1c3c3e802d81f4e1149442d2a4",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/026-system-arch-iso.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/027-algorithm-manim-canvas.jpg",
+   "size": 470821,
+   "sha256": "088028e2d1088b8353b502ed8bf36c135411d09ed46af1dd3d15176921ee3cf3",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/027-algorithm-manim-canvas.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/028-intuitive-3d-physics.jpg",
+   "size": 251968,
+   "sha256": "1b9c6161200a8bb10dc5563332824c256a5622352d4f531a1c99b7fcd9880c77",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/028-intuitive-3d-physics.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/029-kinetic-data-poster.jpg",
+   "size": 374356,
+   "sha256": "d9c2a65a318e0006b9445556c3b7ef9ff763e2d2d5fe85cc4bd240d0c24c4cfe",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/029-kinetic-data-poster.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/030-stat-chart-race.jpg",
+   "size": 669547,
+   "sha256": "4f588edca0dd24e8d04b760d4281723fab6b7ee0743e26b2a1c33ce8c9717eb1",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/030-stat-chart-race.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/031-ai-risk-creature-fable.jpg",
+   "size": 430979,
+   "sha256": "2daa3170b7f5d84facca924ee4709673a628b3db5abd8c0c0911978520c2ef10",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/031-ai-risk-creature-fable.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/032-ai-automation-pipeline.jpg",
+   "size": 302709,
+   "sha256": "b0c2f7a8efb5fe6c390dec7b8cf806431eb6358bb5bcfb4829cd4c779f13d635",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/032-ai-automation-pipeline.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/033-old-vs-new-workflow.jpg",
+   "size": 201319,
+   "sha256": "ab22c04fef37db57e548eb6db7585ebf68f2cb7026269de78e37fe177be74833",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/033-old-vs-new-workflow.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/034-prompt-to-profit-loop.jpg",
+   "size": 299645,
+   "sha256": "ec22131782e5ff12a85b5f069b18211176b8b82647e030639af0c53289c789d5",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/034-prompt-to-profit-loop.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/035-side-hustle-scoreboard.jpg",
+   "size": 292247,
+   "sha256": "cf773784bee1c7102771df533a44be1fddc575ad90ee201884f333bc88d3c26c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/035-side-hustle-scoreboard.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/036-api-cost-showdown.jpg",
+   "size": 239727,
+   "sha256": "100ce5f6258a2f60fc0e6dcf677ce82b75b3fa2d2e6135bdfa2aa8a9b0be2978",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/036-api-cost-showdown.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/037-local-vs-cloud-stack.jpg",
+   "size": 275718,
+   "sha256": "8abc83d07879274497ab6576059fa63401c0125942f5255f500999ffb706db74",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/037-local-vs-cloud-stack.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/038-tool-stack-blueprint.jpg",
+   "size": 206320,
+   "sha256": "bbd1298e1ca43af1651069c8e7c371684abd0642eaf77cc983cb7565826d6afc",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/038-tool-stack-blueprint.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/039-hardware-engineering-3d.jpg",
+   "size": 358769,
+   "sha256": "21b84271eb6faf83de6d472224874f8f5f335180132805f9075b7c50b8249f53",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/039-hardware-engineering-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/040-business-empire-story.jpg",
+   "size": 334220,
+   "sha256": "a3f8d9c831938830baee2b64df2246ae9f28390344e57ac813b43c98a916c251",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/040-business-empire-story.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/041-editorial-halftone.jpg",
+   "size": 534895,
+   "sha256": "6eaf679e67ca0d8379a417c8eac79f2c9fda948a8e397538a82de8f0b2efbe2e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/041-editorial-halftone.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/042-magnates-corkboard.jpg",
+   "size": 529269,
+   "sha256": "07d3e443e5a310e0242d224ee90d568a1180d797c0c0dc94c677254a311f0541",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/042-magnates-corkboard.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/043-split-timeline-heist.jpg",
+   "size": 412073,
+   "sha256": "233dac8b36c60b52beabca80fb649b9b711d9141546ee378fb2ac6307993d037",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/043-split-timeline-heist.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/044-rise-and-fall-story.jpg",
+   "size": 428415,
+   "sha256": "9bbe1d59e534acefee41ed22ded225920820433781d2fc3a2d99d034f922da42",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/044-rise-and-fall-story.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/045-aviation-blackbox-radar.jpg",
+   "size": 337021,
+   "sha256": "669778dce04eb499115ba58f9b0c31e5caf4b1c60e46bc68281e1213406cce5d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/045-aviation-blackbox-radar.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/046-crime-room-3d.jpg",
+   "size": 301221,
+   "sha256": "d5606affee131b03316b5c961eb5e3897731d9fb1d124548b887723e2ccebec7",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/046-crime-room-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/047-ponzi-pyramid-collapse.jpg",
+   "size": 318486,
+   "sha256": "855c32fac7a233590f632d41efa8394bf4b18175582796868be81937001a9bf2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/047-ponzi-pyramid-collapse.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/048-journal-docu-essay.jpg",
+   "size": 412418,
+   "sha256": "ce2a0b9deaf9ac0c2e9bfb36d6cad08d2953fe2f19f1d3c004ae8ca7c80513b2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/048-journal-docu-essay.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/049-aviation-design-chronicle.jpg",
+   "size": 396213,
+   "sha256": "fa68516993df9481dfacedd11d277c08d1003b3b613b2e74d6533507a62ad252",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/049-aviation-design-chronicle.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/050-kento-bento-blueprint.jpg",
+   "size": 398607,
+   "sha256": "7c3bfda8abc30d3e181889db5332a3d619ce26832dbadd0a54d87a7e8f59fe15",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/050-kento-bento-blueprint.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/051-noir-dossier.jpg",
+   "size": 247607,
+   "sha256": "8a56f70f387e8e97c9ec03f1cc22da48c34105362b3bf45003275e181ae57e29",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/051-noir-dossier.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/052-history-3d-campaign.jpg",
+   "size": 507703,
+   "sha256": "73881986202b563e475e197e8285fd27fab441c26b080cb26e251a376558db69",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/052-history-3d-campaign.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/053-mystery-3d-case.jpg",
+   "size": 244446,
+   "sha256": "fa64ecc5245f7c35ed30a43a7cbbdd875d1488c55130247f31c00c58b9f1c9cc",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/053-mystery-3d-case.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/054-3d-globe-network.jpg",
+   "size": 450301,
+   "sha256": "bba3392edfdc8faba96c209b1854c85a0260492be0d44d71c839deb29514990f",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/054-3d-globe-network.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/055-geopolitics-chokepoint.jpg",
+   "size": 518630,
+   "sha256": "492072b06f8dba1501a9346e7e70d824bc862497e67c19bf979ffc3caf950d15",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/055-geopolitics-chokepoint.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/056-wealth-compounding.jpg",
+   "size": 452439,
+   "sha256": "24cb0c6e447c3700615531e9aec1d6fb764c25cba9eeed7dfd5e18e813b1242b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/056-wealth-compounding.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/057-macro-cycle-clock.jpg",
+   "size": 313205,
+   "sha256": "75f9f153c06fd957574a6e77d102c1aa2e98e68ce194d12876615884cdc37cf3",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/057-macro-cycle-clock.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/058-rich-vs-broke-cashflow.jpg",
+   "size": 333358,
+   "sha256": "d6730e48a2dddb1566a42c1702a7dc787042f1d7b78938df168edb05cc63a74e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/058-rich-vs-broke-cashflow.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/059-inflation-basket-shrink.jpg",
+   "size": 328556,
+   "sha256": "b557734b7ebaf1b0da080be2ff3f8210fe9619d7c46728ec57894b40c3724eca",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/059-inflation-basket-shrink.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/060-spotlight-map-flyover.jpg",
+   "size": 503724,
+   "sha256": "c70bed3bd61a0052b78d7300cef4d2cdc1e73b2c50329540815d971e1e8ea07f",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/060-spotlight-map-flyover.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/061-empire-territory-timelapse.jpg",
+   "size": 545684,
+   "sha256": "bb88dec67541a048bacabd28e8c9d1066abd046d36945c4204134440325de0f5",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/061-empire-territory-timelapse.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/062-battle-map-tactics.jpg",
+   "size": 726854,
+   "sha256": "122dc6fa7498966e86bf68ae8ed90e647293162f5b27d288596d607dbf088308",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/062-battle-map-tactics.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/063-billion-dark-cinema.jpg",
+   "size": 300498,
+   "sha256": "9a098ffa19e6295a599d5d2f83033520cd7f7a38a412f0526a7fa58077e078d3",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/063-billion-dark-cinema.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/064-metro-line-growth.jpg",
+   "size": 414797,
+   "sha256": "265153d3354469cb79609809e6e71514cbd4c6ff3e70874cdf706bb1cfa7783e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/064-metro-line-growth.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/065-ops-room-track.jpg",
+   "size": 417353,
+   "sha256": "40fa80e99affbd083217aa74fdc7ad05d38940b7bfde4061e11653835b9fb1e0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/065-ops-room-track.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/066-military-toe-cards.jpg",
+   "size": 391709,
+   "sha256": "4e4130e5d847ee73571fd0d3e971387562c97115a76a44d74c3d133a409eb860",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/066-military-toe-cards.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/067-siege-fortress-diagram.jpg",
+   "size": 711556,
+   "sha256": "01612b37e80a4dace2afcb42d4e1d72ef8ec7553b661baab030c6950df12d67c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/067-siege-fortress-diagram.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/068-naval-convoy-chart.jpg",
+   "size": 320262,
+   "sha256": "2e8a113a66433af3cca2e6b1474a303040dc4ab36628ebaf8997f19540dd749c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/068-naval-convoy-chart.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/069-polity-year-morph.jpg",
+   "size": 693334,
+   "sha256": "1aaa0e8e1b6c5c0f6e35481756270c3f6737e3ae8430c4dd0c3ca0f8a8670929",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/069-polity-year-morph.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/070-empire-rank-timeline.jpg",
+   "size": 459934,
+   "sha256": "598516114ef21d127a7a09e9ffeaf573bf166642de2277fe052c40d284d3008a",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/070-empire-rank-timeline.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/071-border-microcartography.jpg",
+   "size": 553864,
+   "sha256": "4f7b39cff0c4d6e5e718f7622631ec5c3ada421b50d67f4d8b6ea7265eff1de5",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/071-border-microcartography.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/072-geo-puzzle-diagram.jpg",
+   "size": 560657,
+   "sha256": "440b2bcdc4b66a25158f81e1d71a7d89cb3b8d5c5d6f937cffbc94a96b1898c9",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/072-geo-puzzle-diagram.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/073-nation-animated-chronicle.jpg",
+   "size": 472663,
+   "sha256": "298491158fafba5061f532350acad45485aa697f7250f13fc41f3e1252013ffb",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/073-nation-animated-chronicle.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/074-rise-fall-map-essay.jpg",
+   "size": 648644,
+   "sha256": "a577dd596e2132bfe08b00e4fdd0b8f732aa4d4206a0d26bf92019a33aac38f0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/074-rise-fall-map-essay.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/075-ancient-civ-mapboard.jpg",
+   "size": 521395,
+   "sha256": "d6ac58e6706fe5aaf01fa1b1505ef17d83f23104f09c2e24c00a6a9b5c169b10",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/075-ancient-civ-mapboard.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/076-token-senate-diagram.jpg",
+   "size": 393620,
+   "sha256": "4f705460322c30a39515960030b6913bd66a53578e7039f6cad6cb765b32c06e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/076-token-senate-diagram.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/077-flotilla-track-diagram.jpg",
+   "size": 404865,
+   "sha256": "ae08df64082c32187bc6fce92603fbda9e0ea77a13b1f2d8004ace7864113627",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/077-flotilla-track-diagram.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/078-finance-diorama-3d.jpg",
+   "size": 478433,
+   "sha256": "9915e2f2894935f454831586b395fdd31047c791baac7fa7f9c0c7e8f4ed8e6b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/078-finance-diorama-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/079-vector-economics.jpg",
+   "size": 323024,
+   "sha256": "5ef7ef93742947558db9ae22d1779c662404aa2fabe5491d07d5e159fa14b053",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/079-vector-economics.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/080-realdata-3d-columns.jpg",
+   "size": 424383,
+   "sha256": "917c801db9ef0aa7e5e1788ea0bc4965c9673dc763e32641783ae84adb11ebe1",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/080-realdata-3d-columns.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/081-battlefield-war-parchment.jpg",
+   "size": 524516,
+   "sha256": "4fc3bec31ddcf24e15a0ee9dc8906d05daa992b899e3c3c0ca253779914e7492",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/081-battlefield-war-parchment.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/082-frontline-map-story.jpg",
+   "size": 430468,
+   "sha256": "dc0ca16b71563a840393ba8e76bfe91f057fa66c892a747a4dfc086924f41cd1",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/082-frontline-map-story.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/083-history-map-chronicle.jpg",
+   "size": 317703,
+   "sha256": "2407a32965125cb86a2c26db1427bc3f3d3438b3f2cd77cea49f1bf4bda9d310",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/083-history-map-chronicle.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/084-animated-history-stage.jpg",
+   "size": 668944,
+   "sha256": "7a50d0b3bc2892bcb541d9ab8ba2e6476364807539d4a99a0d2af43498ce4a4b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/084-animated-history-stage.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/085-blackhole-glsl.jpg",
+   "size": 262347,
+   "sha256": "6c696e95f289ff491de6811f36f87e0bb2e1c080cfa6ab41756052ae9d05a5e1",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/085-blackhole-glsl.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/086-exploded-3d.jpg",
+   "size": 324665,
+   "sha256": "a9d4c5a2695b20d4ae6327bf947f5de567416298ac357def4e10cc06e09c69d7",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/086-exploded-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/087-flat-vector-cosmos.jpg",
+   "size": 414248,
+   "sha256": "7aa0890b4f99ea5b1cc3ee0c48f2612cfdec2baed33b053cd6c162a1a8ff46e2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/087-flat-vector-cosmos.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/088-bio-cellular-micro.jpg",
+   "size": 357357,
+   "sha256": "9db02bdb2f7f349ff3ecb00ff9322250770bbe54899437b45377cabb05267d0d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/088-bio-cellular-micro.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/089-wealth-scale-skyscraper.jpg",
+   "size": 505707,
+   "sha256": "37ee98cc7c867876333059f57c26fcfa8d005838616aff41b870ea51d5020fae",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/089-wealth-scale-skyscraper.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/090-dopamine-brain-spike.jpg",
+   "size": 304643,
+   "sha256": "cbb5f01f9851d05a3bf7d45c39478e0c48ec7c098feda467a921bd24690b4233",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/090-dopamine-brain-spike.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/091-clean-vector-explainer.jpg",
+   "size": 408903,
+   "sha256": "ba9db0c8fe75574904df2128202dab2141948b70fb0a777b999cd20cf2ae757a",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/091-clean-vector-explainer.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/092-motorsport-crash-replay.jpg",
+   "size": 329490,
+   "sha256": "9d5c0209b14425d119ccb56ea89cc12ab9eaee59cadbabb34265039b6f5e2194",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/092-motorsport-crash-replay.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/093-heritage-architecture-walk.jpg",
+   "size": 517394,
+   "sha256": "d2f5c84c3c00ad221d59bf73d93532a0ebc8b0eeba31ce74b9af153c1a25290e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/093-heritage-architecture-walk.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/094-medical-3d-lab.jpg",
+   "size": 206426,
+   "sha256": "0d57cea5f9a1a8da91509b3822ebba7502810397e7ad1ed9749489630e427834",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/094-medical-3d-lab.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/095-ancient-athens-3d.jpg",
+   "size": 439841,
+   "sha256": "8839a263250e145ce088f0b30de8d9fca873ae512e60db767cc51b8c62f8b153",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/095-ancient-athens-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/096-stellar-space-odyssey.jpg",
+   "size": 188531,
+   "sha256": "9e76adcaca7c3715cdbe268a50f738e4809589a34c6a0071c0d45abc73db3634",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/096-stellar-space-odyssey.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/097-cellular-bio-3d.jpg",
+   "size": 313608,
+   "sha256": "a6f45069be7b4394410dc0ee277ceb523918cd9302d6d7e670a9a647b89a7651",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/097-cellular-bio-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/098-crash-physics-3d.jpg",
+   "size": 324903,
+   "sha256": "b1e3fbd6e1cfcaa179bf1007b660a230d41a8bc1859bef4f9b75a536ade6c349",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/098-crash-physics-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/099-evolution-agent-blobs.jpg",
+   "size": 225590,
+   "sha256": "d6d24abe23f2415d4fffcb67a7327c927a3708077c656682d6c25ef3249f7dba",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/099-evolution-agent-blobs.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/100-hoog-3d-monolith.jpg",
+   "size": 422112,
+   "sha256": "0ede6588064e149aa5bbf223e04e43dbeb20ad4cbbcd1c3fbfff9f755cae0b42",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/100-hoog-3d-monolith.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/101-engineering-systems-3d.jpg",
+   "size": 230054,
+   "sha256": "d6a582cb1686a5af95b8cdf9e9a87e94cf4e639ebdecd971755200bfe5002179",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/101-engineering-systems-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/102-science-scale-journeys.jpg",
+   "size": 368413,
+   "sha256": "36f9d6d1c016330b03f214a2963f4fc59c0ca991035dde45be2aed190adfbe31",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/102-science-scale-journeys.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/103-pharma-moa-whiteboard.jpg",
+   "size": 268458,
+   "sha256": "ba0bad98c61587212281c75a8a1227c699153f5e03744ea21ec2c3f073a27ad2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/103-pharma-moa-whiteboard.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/104-machine-cutaway-3d.jpg",
+   "size": 411474,
+   "sha256": "3e4ab32542949a1694f5d334ad5822859db5f828318d3ae8bf0929f7acb90392",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/104-machine-cutaway-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/105-engineering-force-diagram.jpg",
+   "size": 258643,
+   "sha256": "ba9cc1d820e315c08d8906627b7c83e9024144ce59c5dde7f2c7f0066b473988",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/105-engineering-force-diagram.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/106-civic-infra-exploded.jpg",
+   "size": 338678,
+   "sha256": "7d7b663450075f4ddb84b514d57481b402879a6d3e0e506b378e56010411c9c3",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/106-civic-infra-exploded.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/107-structural-load-sketch.jpg",
+   "size": 479111,
+   "sha256": "e718ff16b343da2b1568b50c1439afe494696040f3b3862f1a778170d1a70c98",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/107-structural-load-sketch.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/108-industrial-flow-cutaway.jpg",
+   "size": 375994,
+   "sha256": "863e28858fe76b1940a9d0a45a1d72035a348151ab70f45678a18df8325358b3",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/108-industrial-flow-cutaway.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/109-nautical-diagram-cutaway.jpg",
+   "size": 514457,
+   "sha256": "d337c29d251978f8096d79a8c7821a00f0769304e3f897362dbe79034bbde2d1",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/109-nautical-diagram-cutaway.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/110-anatomy-orbit-tutorial.jpg",
+   "size": 269007,
+   "sha256": "4d9c75bf69311764102fb038960a0f8376284981e0a1c70f92583723013e2da6",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/110-anatomy-orbit-tutorial.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/111-organ-physiology-anim.jpg",
+   "size": 228277,
+   "sha256": "145657a0db97c2cac75c8a88127f61ea99d9685073eec27b0c41b78c0107522b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/111-organ-physiology-anim.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/112-clinical-procedure-3d.jpg",
+   "size": 250767,
+   "sha256": "658039ba28b361375909f787be3ac89f16dc568f35d4e310f048826a7763dc3d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/112-clinical-procedure-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/113-cosmos-ambient-odyssey.jpg",
+   "size": 473376,
+   "sha256": "111fcc71a1d28a14a896ed52785f986952a3e38d2b930f5287f1086af699615a",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/113-cosmos-ambient-odyssey.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/114-speculative-ship-systems.jpg",
+   "size": 536072,
+   "sha256": "120018af0df2e6a7e6f3d951144af9da251b05516c03ae7db6693aa8cd62e6bc",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/114-speculative-ship-systems.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/115-canon-ship-turntable.jpg",
+   "size": 297926,
+   "sha256": "60f5783956ca1d4ff6accdb5140c3583df167da5835653cb18a42fddeb771db1",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/115-canon-ship-turntable.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/116-globaldata-3d-scale.jpg",
+   "size": 275457,
+   "sha256": "81cfb3d5fc3641062c1733b757ed6027141323b22f3c03a49f953e0f03bba045",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/116-globaldata-3d-scale.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/117-space-cosmos-sim.jpg",
+   "size": 214241,
+   "sha256": "bdbb6185f2a8e2a4b82a6cdb3489b1a911264e5ced67434b0d558e566cf69b92",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/117-space-cosmos-sim.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/118-domino-chain-3d.jpg",
+   "size": 461669,
+   "sha256": "fa9511b24d74fd0decb9c51e9303b232fc6c1d5ef0d663b0a3653eaab7047c6d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/118-domino-chain-3d.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/119-pareto-80-20-lever.jpg",
+   "size": 147129,
+   "sha256": "954477d6bbde5199643d4324ef4d595954f1ec8b851bff319d5df534da0ef18c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/119-pareto-80-20-lever.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/120-desktop-stickman-studio.jpg",
+   "size": 351123,
+   "sha256": "d552ea91ae830e91048dff31545327c2de4fa0c45f75789428212e651ab5c4cb",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/120-desktop-stickman-studio.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/121-mindset-minimal-ink.jpg",
+   "size": 449344,
+   "sha256": "d5f3087bf3868a3a887fcbb10dfa0f535e964b184ce440cb6b01ab2e715bef04",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/121-mindset-minimal-ink.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/122-stick-qa-history.jpg",
+   "size": 709019,
+   "sha256": "04a6174016131631998aaf66144a2cb83c4109e5cc01327c1f841d9388e30fa9",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/122-stick-qa-history.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/123-illustrated-civilization-story.jpg",
+   "size": 466730,
+   "sha256": "c49c09e82e11390db2c5df3878312ac826172bbf17496ee05114d9dd2dae3c56",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/123-illustrated-civilization-story.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/124-domain-knowledge-poster.jpg",
+   "size": 444956,
+   "sha256": "130255421d4ca84c2b7152c9ce048faee4886d49516799c8b01c847cbc02b791",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/124-domain-knowledge-poster.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/125-stick-figure-logic.jpg",
+   "size": 506901,
+   "sha256": "5bf21554886f6658f412230e0fc313f0d6629ec682a12bcbf9bcde1f6374e269",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/125-stick-figure-logic.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/126-philosophy-vintage-collage.jpg",
+   "size": 490344,
+   "sha256": "29f39c5212ee0ade412d98d935dd0d5df51dd512f1a74cc19e2a602d1144b85a",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/126-philosophy-vintage-collage.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/127-quantum-fluid-shader.jpg",
+   "size": 507621,
+   "sha256": "955703300277dee7a50854af0bb17e684de3f470dc355a10f44f4a97d19bf336",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/127-quantum-fluid-shader.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/128-swiss-kinetic.jpg",
+   "size": 278478,
+   "sha256": "712e2e38f25b27979671326b06ff9afa5888b5be03ffed33b9f7bc9bad5bf822",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/128-swiss-kinetic.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/129-cyberpunk-glitch.jpg",
+   "size": 247137,
+   "sha256": "851ffec4428e4f7361422750efcc970dcc1160715766d7da6bb983276c0f34f2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/129-cyberpunk-glitch.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/130-liquid-glass-manifesto.jpg",
+   "size": 220768,
+   "sha256": "8f09717919ec57fa256fa542e73ffa09a1e92fadbabff0b86d56f15a7c311b3f",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/130-liquid-glass-manifesto.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/131-storybook-editorial-cutout.jpg",
+   "size": 466284,
+   "sha256": "de6a086a3ddaff27de72c070d3fb031a77aeaacb4244af818db3b04d0ab8fd41",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/131-storybook-editorial-cutout.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/132-sports-telestrator.jpg",
+   "size": 329305,
+   "sha256": "f5507a2a40a8546ee44e561da5bc5f4ef35bbf2841b288a18f0b279384f9fb6d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/132-sports-telestrator.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/covers/133-glb-3d-showcase.jpg",
+   "size": 185552,
+   "sha256": "ca5b2a5170af4ab52cbb35fe02071e4eef034b8f4afd161f750002fd3e09373b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/covers/133-glb-3d-showcase.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/001.jpg",
+   "size": 33813,
+   "sha256": "900da8cb56e99110b990de256f75b27c7cc3ae0593dccd1766c446a8c5e382e7",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/001.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/002.jpg",
+   "size": 36379,
+   "sha256": "0494f867c6d0ad1a96f410eb177ff3eb5ad1c135d7ef8bc3320137c62c4927a0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/002.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/003.jpg",
+   "size": 31017,
+   "sha256": "1800515f74de8aa032ce42454526813286fd10338d801e886e697b87039636c0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/003.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/004.jpg",
+   "size": 36910,
+   "sha256": "50b6b50637402c5c15114506fc85be89108838cbdd0001281d517ce1f72f876a",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/004.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/005.jpg",
+   "size": 47841,
+   "sha256": "1746860bc7d4fb0ffdb1ca6b9b2ba981061612f43116ee339d380b5308cd7aaa",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/005.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/006.jpg",
+   "size": 37548,
+   "sha256": "2879ef838e5d58b02559d7838f880f8c8c57794931362c3febe9b94638fa05e0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/006.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/007.jpg",
+   "size": 40314,
+   "sha256": "6f47e7a49fd8a98aa58a86c90ecb527dd2ad421494d29e11737727220e027327",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/007.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/008.jpg",
+   "size": 57307,
+   "sha256": "f73d9194492f7544f9e6daa4e5102b0b38359a6824c52b2d2d1af1faa4b39f5a",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/008.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/009.jpg",
+   "size": 36837,
+   "sha256": "22d68194380ee7e6c9fa08af0a2acab657c63585ab410c7ad28bc418fcff31d4",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/009.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/010.jpg",
+   "size": 46006,
+   "sha256": "c9035b6065204cde35065a8471ed91ea89205c2b2c8adc32e12071a5417ffa7e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/010.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/011.jpg",
+   "size": 48123,
+   "sha256": "23d3ff0b99c27cf21e69e87151231703a161b9fa0494de5b1bce412d1e4f57c4",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/011.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/012.jpg",
+   "size": 43091,
+   "sha256": "8a1049e964525ee81324bff232bf304f834923907491ca11aed89421a9e6454b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/012.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/013.jpg",
+   "size": 38261,
+   "sha256": "7bbddce0de4d56aa2a621efae07b831ca6c4de2e0848b21327dcec48acb6b8be",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/013.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/014.jpg",
+   "size": 54893,
+   "sha256": "883a6f879252171873e2d6436472de0f9b4e8b6e841d40c32e5706d8f183c4fb",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/014.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/015.jpg",
+   "size": 33151,
+   "sha256": "048d8ed1817b4a959d994b642f2292b55fb48e22ced537857510d0607beb0495",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/015.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/016.jpg",
+   "size": 49828,
+   "sha256": "542e29d2b8c865a8aa70b2fdf0aea0c31fc1038734d704661acce56fce0b88d9",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/016.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/017.jpg",
+   "size": 44648,
+   "sha256": "8ae16212bd9b557b74adbbd0f2890969e5d790c3a4c836d9b73e6794629c216c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/017.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/018.jpg",
+   "size": 35306,
+   "sha256": "6b55b5a99e6778b641e431dc79fc3e9d9536fc003941c5ca8445e758e531db75",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/018.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/019.jpg",
+   "size": 41958,
+   "sha256": "094a253257b5e0a35622bddcae904ce650643a01350f826a9a32f85068f748f7",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/019.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/020.jpg",
+   "size": 36231,
+   "sha256": "ddeea4e2941751e4320129ccba8a45d7462c488f1bb2a9d524668d07060a2f68",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/020.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/021.jpg",
+   "size": 58942,
+   "sha256": "93d54f7ae7e027127da9f87d858c01da92e6f47c6fc47c61fbcf609452a6f6fa",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/021.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/022.jpg",
+   "size": 50661,
+   "sha256": "1d65be29911d95cd1c5f4dba51680a3dea0d457caf643450dc56a45ae590d181",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/022.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/023.jpg",
+   "size": 34243,
+   "sha256": "d92cc190288d8bf8c5eefb56f93238cb0d92a6e94f74d223c643d86dc8362ad9",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/023.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/024.jpg",
+   "size": 37594,
+   "sha256": "fad49bd8ed1887f653e49c17aacea6814e32c41ef7111691bb1d28f98a02d183",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/024.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/025.jpg",
+   "size": 45365,
+   "sha256": "9136260d277da6577f617d72e8d6d89ea032fa828b52b236d907a09a88cebc35",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/025.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/026.jpg",
+   "size": 34973,
+   "sha256": "f034c5b38ea70abf5f320f8e277c2afc18d7e02d20bc86eb183c2a70fb3ea604",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/026.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/027.jpg",
+   "size": 56337,
+   "sha256": "f6d5a65f7d2914dbcc14fc5c6ca636a078887b8e66cb856cd915f73eb39a8d72",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/027.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/028.jpg",
+   "size": 32687,
+   "sha256": "408105eef34231fd6fb4c8c42391adc5196225c45c141ead012b4ee9d1bb61f6",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/028.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/029.jpg",
+   "size": 43903,
+   "sha256": "43b99d29850de4b8eb3014bc0a00e958ac699a069c12aed30951a8f7049bf661",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/029.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/030.jpg",
+   "size": 45840,
+   "sha256": "943b1a2ee1b0573af3d40607de9d59ac081bad151e402f561302fc3847787946",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/030.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/031.jpg",
+   "size": 49583,
+   "sha256": "fe0c6d45993c8a0c598354827bf361e5d3cdfbbd1b788a818f9e859ce664b168",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/031.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/032.jpg",
+   "size": 43625,
+   "sha256": "a499226b2e00b18189f004b1c00e4d11a23827af8c965a5330fb72a74d9e33b1",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/032.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/033.jpg",
+   "size": 28899,
+   "sha256": "10dfeaf28d0aaf9df7e5adf9e015e6e88e2de27ab2ecd9a0beb21e1af81939dd",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/033.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/034.jpg",
+   "size": 39339,
+   "sha256": "24b5a7b4a1353f5d1a7292a2af0e5f23dc68c134231c1e4854a8290c19332b05",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/034.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/035.jpg",
+   "size": 38486,
+   "sha256": "37473cda2e6e2cc839d74677f96f31cfb55507897e10092e7674f2baebc47b9d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/035.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/036.jpg",
+   "size": 34773,
+   "sha256": "ffb8cde32693a69de8a6e4483f0d1c4bd554dbb249e634b890fdf3728c0b7873",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/036.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/037.jpg",
+   "size": 33750,
+   "sha256": "47e853b006d1b2b6d3d1cb0ebd9a9473cd3e157e54c7be4b9278685d7e244e66",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/037.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/038.jpg",
+   "size": 35397,
+   "sha256": "f7c7651698c2e54b271fa8e3a6dc298f3c0c80409f58d85cd567ba9bd5149722",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/038.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/039.jpg",
+   "size": 43492,
+   "sha256": "0fa335d2b247f9bf830f0d2c4b45d35afe857ddd883f70d515f79e4cbbbdff30",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/039.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/040.jpg",
+   "size": 43369,
+   "sha256": "95241f4e6b8dcec3830a1c48358e65e476e5a32afbc2cb9fba4d57c274ebeb18",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/040.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/041.jpg",
+   "size": 47036,
+   "sha256": "cb8c08726734f9c1451505aabfebea57fdf81d8610fcc0b720579860e19f659b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/041.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/042.jpg",
+   "size": 46474,
+   "sha256": "070e8b9b2ad96b615c32b6cd4a85c682650c212af1c4b456b9be3badcad06361",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/042.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/043.jpg",
+   "size": 48685,
+   "sha256": "5b215ce650a32aae3f0b4544c6f1bb74b6cb8cc09f0f89ab47877d314685246c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/043.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/044.jpg",
+   "size": 49487,
+   "sha256": "405872deaab448f83195e452781536d54d75734a9c87b35297b0e79f68d7f065",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/044.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/045.jpg",
+   "size": 45810,
+   "sha256": "64b6af520d10b8a2449ccf8b8537ff5ec0f9735f1b369525344a53ce28d698dd",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/045.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/046.jpg",
+   "size": 40734,
+   "sha256": "976185a1450e0b932c6c1b9352bf834f080545c6f8543e30a2b7a9eedcbbc754",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/046.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/047.jpg",
+   "size": 46082,
+   "sha256": "39f092b9e8e1ce4602cde7850193b5e1f95fa30de3a34051944bfaac13af8739",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/047.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/048.jpg",
+   "size": 32183,
+   "sha256": "f0b86b97055389655d3e9947d018f80ff36c97635d12981a1fe6da891d4e4346",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/048.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/049.jpg",
+   "size": 45976,
+   "sha256": "c44408e0ecb76bbbfb72b417e833af180131587cf78ab809de4037de6885c6e7",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/049.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/050.jpg",
+   "size": 43853,
+   "sha256": "7260ac3298a80d915aa4687fdeee9c8e4b5d7f7e0e41ba9b3e05ff15fe577590",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/050.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/051.jpg",
+   "size": 27554,
+   "sha256": "342c36d7a9015a5113b04d327db71e67928cdf13a35529499fbc0f5dad6f480e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/051.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/052.jpg",
+   "size": 52048,
+   "sha256": "8638e078a9d46196f23df0e1f47587e2f721be157da404cd954f657b3975be7c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/052.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/053.jpg",
+   "size": 35239,
+   "sha256": "9b89efa4dfad38ebd00d058c12ecdf79328f49fcfb373427ad83d6b1505af9fb",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/053.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/054.jpg",
+   "size": 52053,
+   "sha256": "ba7d603025c763a60d1fe2a3e67536cea31b2ed18ff0a3fd6113383f7cdee4c5",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/054.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/055.jpg",
+   "size": 50299,
+   "sha256": "f1cf25d8027e58660f22cb48cd58ae1475a85fc8a003300f3ddb0634ff13632c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/055.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/056.jpg",
+   "size": 47613,
+   "sha256": "6f7a57325d8e846da22da400b25c2870d8ea4f91b63685c81013c8ecac33b031",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/056.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/057.jpg",
+   "size": 44652,
+   "sha256": "a5b29968d578d5181163d73352a7a19014706dd048a9ed808b04475bcfe33132",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/057.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/058.jpg",
+   "size": 40975,
+   "sha256": "f2e561ff397c241cca2672b07dd31af9c1d6af2ee59327177d67ccf4e3d437f2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/058.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/059.jpg",
+   "size": 46759,
+   "sha256": "c8cc7f8f6cae34f9bf84b7e7d60439620b8c9942781ff4cb875bb979fa5d1de5",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/059.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/060.jpg",
+   "size": 52433,
+   "sha256": "1ab5068e9477f3c4b0961d759158a90661a86e17962168fa6e3f79911bb8f13a",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/060.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/061.jpg",
+   "size": 57206,
+   "sha256": "8a7e5afe3eaa098911f6d10047b2a61bf01d2f05489013a91babf3bdeaa3beff",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/061.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/062.jpg",
+   "size": 68150,
+   "sha256": "e5c7d9f9a2466d4d5fbfd51fe2a30d1ea7e5365f62219da956d227033f1c7311",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/062.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/063.jpg",
+   "size": 34413,
+   "sha256": "6a59b73effe7cfb0849b0079bcc6b5f09e673e918dea8dc2b06ee23a13c733b9",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/063.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/064.jpg",
+   "size": 48198,
+   "sha256": "d0ac819c6cdf51989663460925a5866c7c007fd2bb68379356a57cbf4ba9fab8",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/064.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/065.jpg",
+   "size": 48014,
+   "sha256": "b8b749bafd400622b3ddc3d955bfe3aaa74e68ff2f1e9fa4f75a10125393d489",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/065.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/066.jpg",
+   "size": 42643,
+   "sha256": "65f0a2cc28ed7cfbfdccfa9f80a1d292b9776ca8a45c870d401dc36a36f8ebe8",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/066.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/067.jpg",
+   "size": 62463,
+   "sha256": "fe163dd5874236891aafe201930e3dcb0285c74adfced72585ef29dc97f3c4c4",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/067.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/068.jpg",
+   "size": 37607,
+   "sha256": "f2e9282f18505775c94b8bd96cafa453c62dffa8b6515a73fa1c6ad0c6011178",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/068.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/069.jpg",
+   "size": 52229,
+   "sha256": "e925d3d6be3a1fde682ec89689767afc43e3d9f31ceabf80e368f43f4b6192d6",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/069.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/070.jpg",
+   "size": 50684,
+   "sha256": "d5465ebbe7e88d032573363450df522b0f48881da86cfd4cd56f6393df0439a5",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/070.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/071.jpg",
+   "size": 52051,
+   "sha256": "ed555d409ec4da647c6ef8993d286dfaf6bfe1a82dbe8a83c97fc041a703522c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/071.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/072.jpg",
+   "size": 57240,
+   "sha256": "c20a419ff9a038bd512bfc1ae71f5bb85c9d0dba954b58bd95f328dfd82875c0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/072.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/073.jpg",
+   "size": 53984,
+   "sha256": "f2c32ec669c059427322b716776635e2325e50cef4cd7cec9eddf4f609f02d46",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/073.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/074.jpg",
+   "size": 64876,
+   "sha256": "196144235922a52b5d0131960de9b74303cb414ce36b4e628c506737bfb09c07",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/074.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/075.jpg",
+   "size": 55446,
+   "sha256": "4c16b3dd7a31eeaa22d240a449f6f966e4563f5e1a96b92ec9c616b29be69ce2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/075.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/076.jpg",
+   "size": 52198,
+   "sha256": "3dbb5e9228d88920c39f2184571b2e0b6e41eaf9f7a719557521789198d295b5",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/076.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/077.jpg",
+   "size": 45066,
+   "sha256": "35984990603f6f415b91699d85a40a9a6925ef5278794bb3275c9657c3174eb2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/077.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/078.jpg",
+   "size": 51818,
+   "sha256": "2e2aaa9d83112344880232a63f38ab47119894336db0866bed71b5196ed218b4",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/078.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/079.jpg",
+   "size": 50058,
+   "sha256": "0d36d72ce02f73393262ec37c3f0227a21bb14d66e7a30386f9d2d73b1a2bb1d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/079.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/080.jpg",
+   "size": 50426,
+   "sha256": "91ef8f54bc06e9b47bb3247bc7ea1d9a38520aa90db3a441f8460875f994a396",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/080.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/081.jpg",
+   "size": 60506,
+   "sha256": "1b26053373d8b0358523d0215beebc97cbebc5340368ffa719cb241c62fc4ea4",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/081.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/082.jpg",
+   "size": 43457,
+   "sha256": "7099d18fc35d21172b9670bb2bd108bb8ae5023744b564b06303ef6569d4c3d2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/082.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/083.jpg",
+   "size": 28247,
+   "sha256": "451ce99280bff85b5deaacd9907900c15972f0e4998cbb3a97b2e1a16ec5e265",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/083.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/084.jpg",
+   "size": 77248,
+   "sha256": "01c86453da1ca9670296041ced03d7f1fd91454597ac8e6b49d4040ba9848372",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/084.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/085.jpg",
+   "size": 36358,
+   "sha256": "06f64284b17e84008b8e63e6d9ee51b5cbd29b373d900de50601b96ebc540f25",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/085.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/086.jpg",
+   "size": 42061,
+   "sha256": "14247b02e01f483866da1d39827a8e3685d6cc9e65ddde6c183654c308053f0a",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/086.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/087.jpg",
+   "size": 51535,
+   "sha256": "f38442536d7a75ab3f1ba3c8d96ed4c65b70321be15ae1dbc0b6878e0b35c313",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/087.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/088.jpg",
+   "size": 43685,
+   "sha256": "e2f73d000f63f3bad97405e9736cb5490a182d4ee27af26231a1a002956c0ba3",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/088.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/089.jpg",
+   "size": 57490,
+   "sha256": "4e630addc3df675955b6557a31c0ea228d2a5db4e8b92e43e075a4495c908d25",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/089.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/090.jpg",
+   "size": 43062,
+   "sha256": "425c431f3a7c65c8e0dc5de0e4398517706c879a10ef57915dd574d7f42bf07d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/090.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/091.jpg",
+   "size": 43134,
+   "sha256": "ecc0d5ca1f5382faad852a37e6a1231fe911a643cb8d8dec59a7cb0dd9765232",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/091.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/092.jpg",
+   "size": 38007,
+   "sha256": "7803a6581e3678860263245bb6aeb06aec1cf8dbd7c69a25a81733e21836a54c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/092.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/093.jpg",
+   "size": 50751,
+   "sha256": "0d75e38c03372c27cd3c44187602d00113a6f26de697e42d7c60dda64e8eff4c",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/093.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/094.jpg",
+   "size": 28925,
+   "sha256": "e4495a11399b66fbb0879bb731184a060758408f8b00e11bbc2b0fb20d473cba",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/094.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/095.jpg",
+   "size": 56336,
+   "sha256": "88b428cdaad6c540f9f7639f772f3cd32b8802c5ae35b94abd945ecbd55a6957",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/095.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/096.jpg",
+   "size": 25569,
+   "sha256": "299bd243f63603d988de67bc805dadb66988881e95949ef7d42e7a3972463cc2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/096.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/097.jpg",
+   "size": 47704,
+   "sha256": "19cb00df4d6548573cfd8701861b915787408a9f1ca33e2d7ce559e7e4fe26b1",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/097.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/098.jpg",
+   "size": 43231,
+   "sha256": "3f0ebc4fa5a784e9a3e43a1a5652f9b046953b648360b5d2d1befd0f4414539e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/098.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/099.jpg",
+   "size": 32359,
+   "sha256": "01770c0e471daff949df601471d9609c69ec296885747c210b6d5eb16e3fa8cb",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/099.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/100.jpg",
+   "size": 45857,
+   "sha256": "84667f06fb7a3210cd229012ffcf4e65e9291932e0630099205367e50a15c06d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/100.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/101.jpg",
+   "size": 31175,
+   "sha256": "ddad3cce7e5f60ea0f899c6212c09f7b9c1a7623fd928ffd27525d98aebca988",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/101.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/102.jpg",
+   "size": 37994,
+   "sha256": "f32cba722d3b8d4250ccc7639ba61ca3032801f9ecae2abe2e37a15d6eeb7a38",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/102.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/103.jpg",
+   "size": 39521,
+   "sha256": "27f0083c40b6151991e1a7ae01364d0b79c95dc5a22e0d682afbf79478d4b73b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/103.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/104.jpg",
+   "size": 50435,
+   "sha256": "563ca20c7c1468228fd40198398854f2cf577c13c6679909f988994fe71ed6ed",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/104.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/105.jpg",
+   "size": 35629,
+   "sha256": "b0b3853001e0ede7bc09e1b42b4f1a1c9dd0b729f37a221dd11a9c922d6f8b1a",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/105.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/106.jpg",
+   "size": 38156,
+   "sha256": "2f163ac0042aa760925d98472983ea7779cac74f4741e6eadfe12d3a2e9b8dd7",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/106.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/107.jpg",
+   "size": 46510,
+   "sha256": "449964435e22b7c745f26c1bac1417343cf20842c806fa9e82d59dbd894fecf0",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/107.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/108.jpg",
+   "size": 52097,
+   "sha256": "cc5196df59677a8879c2f37b41298d05082fd834cd92b7616552bfd6a2ca5abf",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/108.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/109.jpg",
+   "size": 54819,
+   "sha256": "96768b0cfa0ebcbf025ac69132fc67b5288967283eb1a8f1144b4f4b091ffff5",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/109.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/110.jpg",
+   "size": 34977,
+   "sha256": "faf8013c5bcafeed41d2f69c674cbf9a308dd397200284a103d650402758efc2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/110.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/111.jpg",
+   "size": 34693,
+   "sha256": "4a2c89060170636612b9fcd4058d0acaa22cdd052d90782ca01786e43999cc4b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/111.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/112.jpg",
+   "size": 33870,
+   "sha256": "2e2b1e3a6a1b75b1af1adb2d2946104a35d6e6601f54384a94c5bccd0999e8a9",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/112.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/113.jpg",
+   "size": 51825,
+   "sha256": "85d7f2f8631ac72b5c62c18ad2863eabf6a13ff5503bfcbf7d86ac8ea288f9f4",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/113.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/114.jpg",
+   "size": 62990,
+   "sha256": "c72a0a1b927b0a3ec02ca430a3d65b509050174cd2c9729d323d562fd7f22640",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/114.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/115.jpg",
+   "size": 45464,
+   "sha256": "36237601aed9414af3e5eaa30f37ded0f2cda25a36573491ba5f9f855d166868",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/115.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/116.jpg",
+   "size": 32917,
+   "sha256": "6abaf97f1f1e13683db8b4088f0199891d542f2cb1d93b3ed997241c3f27b52d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/116.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/117.jpg",
+   "size": 29283,
+   "sha256": "ad76911eee11f504b97bfd09f569af8e1fa743af42d4de84fb3bbe4ed09306ab",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/117.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/118.jpg",
+   "size": 54480,
+   "sha256": "8e9d795ab6e929ac41b0a098b68ab83203e355df0cc12ccc9418d7f964959a5d",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/118.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/119.jpg",
+   "size": 23076,
+   "sha256": "d17697d02955db152703b47ab767f86bbb57cb469aadcfc97b802f78844d0145",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/119.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/120.jpg",
+   "size": 55245,
+   "sha256": "fd8249d33d734a5e96fc81feba40962d91d31f43658b71db29e876b78e470cfb",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/120.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/121.jpg",
+   "size": 51097,
+   "sha256": "373c9f1b18b09fc658830ac80b1cdb18d504ff6dedd8fd080d6a9c39e0cc4556",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/121.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/122.jpg",
+   "size": 61242,
+   "sha256": "1c13d1fa5a68b3af69b3e6ade0871de4c361de89e337e40a0d4b053903a15332",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/122.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/123.jpg",
+   "size": 50870,
+   "sha256": "e4948452152b036cc0d2f0e71cdf01d4aa8a83b1521fc471b503b7264c319241",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/123.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/124.jpg",
+   "size": 52414,
+   "sha256": "4c004cfe0ce9b6c25e4b748d5b56861df2c4695e8f245f63ea7a353d729429b2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/124.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/125.jpg",
+   "size": 70173,
+   "sha256": "5d0544fe63957e96c7c7b9b91c7bf68bbf528e7a73efcdeabf250b843b4ffd16",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/125.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/126.jpg",
+   "size": 40054,
+   "sha256": "30bee69be5281c78a482e50c07b6d103ccdf4895d487013976c3ba6ee304925e",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/126.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/127.jpg",
+   "size": 62086,
+   "sha256": "8698b2c548c2d398c2d823bc6d637cc3b6a4b8bcd0be0ece3ee6a237df4b571f",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/127.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/128.jpg",
+   "size": 29787,
+   "sha256": "0246659b5ec3c3555e7da22f5ea3be980ea98fe0b34df5a9ec3f6e91536df6c6",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/128.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/129.jpg",
+   "size": 28296,
+   "sha256": "e907ea23e00a740780b206b3e3f84be747583a25a432203a1af5238cea089aad",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/129.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/130.jpg",
+   "size": 35769,
+   "sha256": "4cd5a792013548ce2347f53c2c2adaa62584c74d71a86f5bd79c09c6878fdf21",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/130.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/131.jpg",
+   "size": 49783,
+   "sha256": "2560df384414cda80aa02d4143aa0cb34adc0c191fc6610bf8cf93510b6f07fe",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/131.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/132.jpg",
+   "size": 38035,
+   "sha256": "0998db5dc4dbbf87fbb34743be4e9f6561fca916647116a997416dcc6f3dd3d3",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/132.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/proofs/133.jpg",
+   "size": 30245,
+   "sha256": "33f4a522f7019d0dbeeed4ab7acc561eaa3903aadf894bf96d416407419cd7c8",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/proofs/133.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/trailer/launch-trailer-16x9.mp4",
+   "size": 15547352,
+   "sha256": "cbdbb82ca03a3b2450999680b08eb1a2507313bf292ec5b329629676e090a5de",
+   "encoded_parts": [
+    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part001",
+    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part002",
+    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part003"
+   ]
+  },
+  {
+   "path": "docs/vendor/jsm/libs/draco/draco_decoder.wasm",
+   "size": 285747,
+   "sha256": "c55a594e8ffd18426d36b27fea9618af3df5e173640a3e56d46f09d76f0574f2",
+   "encoded_parts": [
+    "assets-encoded/docs/vendor/jsm/libs/draco/draco_decoder.wasm.b64"
+   ]
+  },
+  {
+   "path": "styles/glb-3d-showcase/demo/assets/orbital-relay.glb",
+   "size": 231864,
+   "sha256": "b67c9f0e4c9a592be498d355180ca98b2b7b3148fb8b759e5cd9dbfc123a587e",
+   "encoded_parts": [
+    "assets-encoded/styles/glb-3d-showcase/demo/assets/orbital-relay.glb.b64"
+   ]
+  }
+ ]
+}
