@@ -1,0 +1,9 @@
+{
+  "name": "explainer-video-studio",
+  "displayName": "Explainer Video Studio",
+  "version": "4.0.0",
+  "description": "Explainer Video Studio by Sushil Kumar Sah \u2014 133 deterministic Three.js/Canvas explainer, Shorts and thumbnail templates in pure code, $0 AI generation cost. Developer launches, CLI demos, investigations, maps, science and mindset styles in 16:9 and 9:16.",
+  "skills": [
+    "./skills/explainer-video-studio"
+  ]
+}

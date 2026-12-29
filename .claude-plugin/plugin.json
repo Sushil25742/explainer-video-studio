@@ -1,0 +1,13 @@
+{
+  "name": "explainer-video-studio",
+  "version": "4.0.0",
+  "description": "Explainer Video Studio by Sushil Kumar Sah \u2014 133 deterministic Three.js/Canvas explainer, Shorts and thumbnail templates in pure code, $0 AI generation cost. Developer launches, CLI demos, investigations, maps, science and mindset styles in 16:9 and 9:16.",
+  "author": {
+    "name": "Sushil Kumar Sah",
+    "url": "https://github.com/Sushil25742"
+  },
+  "homepage": "https://sushil25742.github.io/explainer-video-studio/",
+  "repository": "https://github.com/Sushil25742/explainer-video-studio",
+  "license": "MIT",
+  "skills": "./skills/"
+}
