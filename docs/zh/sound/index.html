@@ -59,20 +59,19 @@ ol.steps li{margin:6px 0;line-height:1.55}
 每句用自己的语速/音调/音量单独生成，呼吸停顿、70 毫秒交叉淡化、不切掉任何音调，
 然后混在柔和 CC0 背景上并压低背景，母带 <b>-14 LUFS</b>。
 悲伤→希望弧线：语速 -28%→-2%→-6%，音调 -16Hz→+12Hz→+6Hz，音量 -14%→+14%→+6%，停顿 0.30-0.68 秒，
-决心高点在“我绝不放弃！”一句。免费直接路线：<code>pip install edge-tts</code>，无账号、无额度、无密钥。
+决心高点在“我绝不放弃！”一句。已批准基础：<b>英语 Kokoro 混合 <code>af_heart</code> 0.65 + <code>af_bella</code> 0.35</b>（v4，评价为相当完美）、<b>印地语 Kokoro 混合 <code>hm_omega</code> 0.70 + <code>hf_alpha</code> 0.30</b>（v4）、<b>尼泊尔语 Edge <code>ne-NP-SagarNeural</code> 导演版</b>（F）。Kokoro 本地运行（Apache-2.0，<code>kokoro-onnx</code>）；尼泊尔语免费路线：<code>pip install edge-tts</code>。无账号、无额度、无密钥。印地语和尼泊尔语配音会在制作视频时不时继续微调；英语 v4 为锁定基础。
 完整配方技能：<a href="../../#skills/emotional-voice-direction">Emotional Voice Direction</a>。</p>
 <table><tr><th>语言</th><th>男声</th><th>女声</th><th>视频混音版</th></tr>
 <tr><td><b>尼泊尔语</b></td><td>F · Sagar（已批准最佳）<br><audio controls src="../../assets/audio/voice/F-sagar-ne-directed-v2.mp3"></audio></td>
 <td>E · Hemkala<br><audio controls src="../../assets/audio/voice/E-hemkala-ne-directed-v2.mp3"></audio></td>
 <td>G · Hemkala + 钢琴<br><audio controls src="../../assets/audio/voice/G-hemkala-v2-in-video-mix.mp3"></audio></td></tr>
-<tr><td><b>印地语</b></td><td>H · Madhur<br><audio controls src="../../assets/audio/voice/H-madhur-hi-directed.mp3"></audio></td>
-<td>I · Swara<br><audio controls src="../../assets/audio/voice/I-swara-hi-directed.mp3"></audio></td>
-<td>L · Madhur + 钢琴<br><audio controls src="../../assets/audio/voice/L-madhur-hi-in-video-mix.mp3"></audio></td></tr>
-<tr><td><b>英语</b></td><td>J · Christopher<br><audio controls src="../../assets/audio/voice/J-christopher-en-directed.mp3"></audio></td>
-<td>K · Aria<br><audio controls src="../../assets/audio/voice/K-aria-en-directed.mp3"></audio></td>
-<td>M · Christopher + 钢琴<br><audio controls src="../../assets/audio/voice/M-christopher-en-in-video-mix.mp3"></audio></td></tr></table>
-<p>声音 ID：<code>ne-NP-SagarNeural</code>、<code>ne-NP-HemkalaNeural</code>、<code>hi-IN-MadhurNeural</code>、<code>hi-IN-SwaraNeural</code>、
-<code>en-US-ChristopherNeural</code>、<code>en-US-AriaNeural</code>。混音钢琴背景："Dark Night" by szegvari，CC0
+<tr><td><b>印地语</b></td><td>U · Kokoro 混合 v4（hm_omega 0.70 + hf_alpha 0.30）<br><audio controls src="../../assets/audio/voice/U-kokoro-omega-alpha-hi-v4.mp3"></audio></td>
+<td>制作视频时持续微调</td>
+<td>W · Kokoro 混合 + 钢琴（-14.12 LUFS）<br><audio controls src="../../assets/audio/voice/W-kokoro-hi-in-video-mix-v4.mp3"></audio></td></tr>
+<tr><td><b>英语</b></td><td>T · Kokoro 混合 v4（af_heart 0.65 + af_bella 0.35，相当完美）<br><audio controls src="../../assets/audio/voice/T-kokoro-heart-bella-en-v4.mp3"></audio></td>
+<td>锁定已批准基础</td>
+<td>V · Kokoro 混合 + 钢琴（-14.45 LUFS）<br><audio controls src="../../assets/audio/voice/V-kokoro-en-in-video-mix-v4.mp3"></audio></td></tr></table>
+<p>声音 ID：尼泊尔语 <code>ne-NP-SagarNeural</code> / <code>ne-NP-HemkalaNeural</code>（Edge 导演版）；印地语 Kokoro <code>hm_omega</code> 0.70 + <code>hf_alpha</code> 0.30；英语 Kokoro <code>af_heart</code> 0.65 + <code>af_bella</code> 0.35。混音钢琴背景："Dark Night" by szegvari，CC0
 （<a href="https://freesound.org/people/szegvari/sounds/610640">原始来源</a>）。
 <b>如实限制：</b>Edge 声音没有真正的情绪控制——导演只能弯曲语速/音调/音量/停顿。
 Indic Parler-TTS 有真正的尼泊尔语情绪提示但 Hugging Face 访问受限。Kokoro 支持英语和印地语，<b>不支持尼泊尔语</b>。
@@ -85,7 +84,7 @@ Indic Parler-TTS 有真正的尼泊尔语情绪提示但 Hugging Face 访问受�
 CC BY 署名放进视频简介和这里。</p>
 
 <h2>给你的编程智能体一条提示词</h2>
-<p>粘贴一次包含本网站<b>全部内容</b>——133 种风格、344 个技能、缩略图、工作流、Openverse/real-sound/earshot 声音、情感配音导演（尼泊尔语/印地语/英语）、方块歌曲编辑和 Roblox/故事技能。智能体会<b>先采访你</b>（视频类型、参考、主题、语言、配音+情绪、时长、格式、平台、音乐、字幕、账号），总结计划，你确认后才开始做——或者说“你决定”。完整指南：<a href="../guides/#one-prompt">指南 §08</a>。</p>
+<p>粘贴一次包含本网站<b>全部内容</b>——133 种风格、345 个技能、缩略图、工作流、Openverse/real-sound/earshot 声音、情感配音导演（尼泊尔语/印地语/英语）、方块歌曲编辑和 Roblox/故事技能。智能体会<b>先采访你</b>（视频类型、参考、主题、语言、配音+情绪、时长、格式、平台、音乐、字幕、账号），总结计划，你确认后才开始做——或者说“你决定”。完整指南：<a href="../guides/#one-prompt">指南 §08</a>。</p>
 <details id="master-opencode-zh-box"><summary>OpenCode <span class="badge">免费 · 开源智能体（使用免费/本地模型；流水线 $0）</span> <span class="badge">5378 字</span></summary>
 <ol class="steps"><li>在终端打开你的项目文件夹，运行 `opencode`。</li><li>复制下面的提示词，作为第一条消息粘贴进去。</li><li>把 [主题]、[语言]、[格式] 换成你的内容，按回车，其余交给 OpenCode。</li></ol>
 <p><button class="copy" data-for="master-opencode-zh" data-done="已复制 ✓">复制完整提示词</button></p>
@@ -119,7 +118,7 @@ CC BY 署名放进视频简介和这里。</p>
 
 第 2 步 — 从 Viral Video Studio 拿到全部内容
 1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
-2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 344 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 344 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 345 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 345 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
 3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
 4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
 
@@ -135,8 +134,8 @@ CC BY 署名放进视频简介和这里。</p>
 第 4 步 — 配音：免费、直接、无账号、无额度
 ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是这样做的，你也照做：口语化脚本、短句、用标点控制停顿、逐句生成配音、背景声压在配音下面、字幕与配音同步。
 - 尼泊尔语：`pip install edge-tts`，然后 `edge-tts --voice ne-NP-SagarNeural --rate=-8% --text &quot;[天城文脚本]&quot; --write-media voice.mp3 --write-subtitles voice.vtt`（女声：ne-NP-HemkalaNeural）。无账号、无密钥、直接生成。完全离线替代：Piper ne_NP-google-medium 声音（商用前先查其模型卡许可证）。
-- 印地语：`edge-tts --voice hi-IN-SwaraNeural`（女声）或 `hi-IN-MadhurNeural`（男声）；或本地 Kokoro hf_alpha / hm_omega。
-- 英语：`edge-tts --voice en-US-AriaNeural`；或本地 Kokoro af_heart / am_adam。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
+- 印地语（已批准 v4 基础）：本地 Kokoro 混合 hm_omega 0.70 + hf_alpha 0.30（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语印地语，5 个流畅句子，语速弧线 0.82→1.05，呼吸停顿 0.55-0.70 秒。制作视频时不时继续微调印地语。
+- 英语（已批准 v4 基础，评价相当完美——锁定）：本地 Kokoro 混合 af_heart 0.65 + af_bella 0.35（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语英语，语速弧线 0.82→1.05，音调 0.955→1.045，呼吸停顿 0.55-0.70 秒，温暖 EQ，CC0 背景压低，-14 LUFS。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语；尼泊尔语保持 Edge ne-NP-SagarNeural 导演版，制作视频时不时微调。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
 如果我没给脚本，你根据 [主题] 自己写：前 3 秒有钩子、口语短句、一句一个意思。逐句生成，用 250-400 毫秒停顿拼接，用 .vtt 时间同步烧录字幕。
 声音克隆规则：只能克隆你自己的声音，或有书面同意/授权的声音。绝不未经同意克隆真人的声音。
 
@@ -144,7 +143,7 @@ ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是
 绝不要把整个脚本一遍平淡生成。拆成子句（每句一个意思/一口气，短脚本 6-10 句），每句按情感弧线导演。已批准样本用的悲伤→希望弧线（按我选的情绪调整：有活力=更快更亮，平静=更慢更柔，悬疑=压低声音+更长停顿）：
 第1句 语速 -28% 音调 -16Hz 音量 -14% 停顿 0.38秒 · 2: -24% -14Hz -12% 0.58秒 · 3: -18% -10Hz -8% 0.32秒 · 4: -14% -6Hz -4% 0.36秒 · 5: -10% -2Hz +0% 0.68秒 · 6（决心高点，如“我绝不放弃！”）: -2% +12Hz +14% 0.48秒 · 7: -8% +8Hz +8% 0.30秒 · 8: -6% +6Hz +6%。
 每句用 edge-tts 单独生成（每句自己的语速/音调/音量），只轻轻修剪静音（-52dB 阈值，保留 60 毫秒头尾，不切掉任何音调），用呼吸停顿+70 毫秒交叉淡化拼接，核对每个词都在（词边界），电平匹配，然后混音：配音在柔和 CC0 背景上进入，背景侧链压低，轻微温暖处理（70Hz 高通、低频搁架 +2dB、柔和压缩、微小房间回声），母带 -14 LUFS。
-声音：尼泊尔语 ne-NP-SagarNeural（男声，已批准最佳）/ ne-NP-HemkalaNeural（女声）；印地语 hi-IN-MadhurNeural / hi-IN-SwaraNeural；英语 en-US-ChristopherNeural / en-US-AriaNeural。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E、印地语 H/I、英语 J/K + 视频混音版）。
+声音（已批准基础）：英语 Kokoro af_heart 0.65 + af_bella 0.35（v4，相当完美，锁定）；印地语 Kokoro hm_omega 0.70 + hf_alpha 0.30（v4）；尼泊尔语 Edge ne-NP-SagarNeural 导演版 / ne-NP-HemkalaNeural。制作视频时不时微调印地语和尼泊尔语。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E/G、印地语 U/W、英语 T/V）。
 如实限制：Edge 声音没有真正的情绪控制——导演只能弯曲语速/音调/音量/停顿；要如实说明。Indic Parler-TTS 有真正的尼泊尔语情绪提示但 Hugging Face 访问受限；Kokoro 不支持尼泊尔语。完整技能：从目录获取 emotional-voice-direction。
 方块歌曲编辑（体素歌曲编辑）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹，读 SKILL.md。作者 Sushil Sah——保留署名/许可证。check.py 下载（几百 MB）和最终渲染（CPU 2K60 约 2-3 小时）前先警告。必须有歌曲版权警告 + 非官方 Minecraft 声明。
 Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Faceless 替代）；Roblox Studio 工作在我的 Mac 上通过 Antigravity 本地完成——准备技能/提示词/场景文件，用 ffmpeg 完成剪辑；绝不声称你没运行过的 Studio 渲染。Nafay 3D 风格条目是 nafay3d.com 的署名原作——去那里拿原始提示词，不要再分发。
@@ -186,7 +185,7 @@ Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Fa
 
 第 2 步 — 从 Viral Video Studio 拿到全部内容
 1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
-2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 344 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 344 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 345 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 345 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
 3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
 4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
 
@@ -202,8 +201,8 @@ Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Fa
 第 4 步 — 配音：免费、直接、无账号、无额度
 ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是这样做的，你也照做：口语化脚本、短句、用标点控制停顿、逐句生成配音、背景声压在配音下面、字幕与配音同步。
 - 尼泊尔语：`pip install edge-tts`，然后 `edge-tts --voice ne-NP-SagarNeural --rate=-8% --text &quot;[天城文脚本]&quot; --write-media voice.mp3 --write-subtitles voice.vtt`（女声：ne-NP-HemkalaNeural）。无账号、无密钥、直接生成。完全离线替代：Piper ne_NP-google-medium 声音（商用前先查其模型卡许可证）。
-- 印地语：`edge-tts --voice hi-IN-SwaraNeural`（女声）或 `hi-IN-MadhurNeural`（男声）；或本地 Kokoro hf_alpha / hm_omega。
-- 英语：`edge-tts --voice en-US-AriaNeural`；或本地 Kokoro af_heart / am_adam。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
+- 印地语（已批准 v4 基础）：本地 Kokoro 混合 hm_omega 0.70 + hf_alpha 0.30（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语印地语，5 个流畅句子，语速弧线 0.82→1.05，呼吸停顿 0.55-0.70 秒。制作视频时不时继续微调印地语。
+- 英语（已批准 v4 基础，评价相当完美——锁定）：本地 Kokoro 混合 af_heart 0.65 + af_bella 0.35（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语英语，语速弧线 0.82→1.05，音调 0.955→1.045，呼吸停顿 0.55-0.70 秒，温暖 EQ，CC0 背景压低，-14 LUFS。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语；尼泊尔语保持 Edge ne-NP-SagarNeural 导演版，制作视频时不时微调。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
 如果我没给脚本，你根据 [主题] 自己写：前 3 秒有钩子、口语短句、一句一个意思。逐句生成，用 250-400 毫秒停顿拼接，用 .vtt 时间同步烧录字幕。
 声音克隆规则：只能克隆你自己的声音，或有书面同意/授权的声音。绝不未经同意克隆真人的声音。
 
@@ -211,7 +210,7 @@ ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是
 绝不要把整个脚本一遍平淡生成。拆成子句（每句一个意思/一口气，短脚本 6-10 句），每句按情感弧线导演。已批准样本用的悲伤→希望弧线（按我选的情绪调整：有活力=更快更亮，平静=更慢更柔，悬疑=压低声音+更长停顿）：
 第1句 语速 -28% 音调 -16Hz 音量 -14% 停顿 0.38秒 · 2: -24% -14Hz -12% 0.58秒 · 3: -18% -10Hz -8% 0.32秒 · 4: -14% -6Hz -4% 0.36秒 · 5: -10% -2Hz +0% 0.68秒 · 6（决心高点，如“我绝不放弃！”）: -2% +12Hz +14% 0.48秒 · 7: -8% +8Hz +8% 0.30秒 · 8: -6% +6Hz +6%。
 每句用 edge-tts 单独生成（每句自己的语速/音调/音量），只轻轻修剪静音（-52dB 阈值，保留 60 毫秒头尾，不切掉任何音调），用呼吸停顿+70 毫秒交叉淡化拼接，核对每个词都在（词边界），电平匹配，然后混音：配音在柔和 CC0 背景上进入，背景侧链压低，轻微温暖处理（70Hz 高通、低频搁架 +2dB、柔和压缩、微小房间回声），母带 -14 LUFS。
-声音：尼泊尔语 ne-NP-SagarNeural（男声，已批准最佳）/ ne-NP-HemkalaNeural（女声）；印地语 hi-IN-MadhurNeural / hi-IN-SwaraNeural；英语 en-US-ChristopherNeural / en-US-AriaNeural。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E、印地语 H/I、英语 J/K + 视频混音版）。
+声音（已批准基础）：英语 Kokoro af_heart 0.65 + af_bella 0.35（v4，相当完美，锁定）；印地语 Kokoro hm_omega 0.70 + hf_alpha 0.30（v4）；尼泊尔语 Edge ne-NP-SagarNeural 导演版 / ne-NP-HemkalaNeural。制作视频时不时微调印地语和尼泊尔语。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E/G、印地语 U/W、英语 T/V）。
 如实限制：Edge 声音没有真正的情绪控制——导演只能弯曲语速/音调/音量/停顿；要如实说明。Indic Parler-TTS 有真正的尼泊尔语情绪提示但 Hugging Face 访问受限；Kokoro 不支持尼泊尔语。完整技能：从目录获取 emotional-voice-direction。
 方块歌曲编辑（体素歌曲编辑）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹，读 SKILL.md。作者 Sushil Sah——保留署名/许可证。check.py 下载（几百 MB）和最终渲染（CPU 2K60 约 2-3 小时）前先警告。必须有歌曲版权警告 + 非官方 Minecraft 声明。
 Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Faceless 替代）；Roblox Studio 工作在我的 Mac 上通过 Antigravity 本地完成——准备技能/提示词/场景文件，用 ffmpeg 完成剪辑；绝不声称你没运行过的 Studio 渲染。Nafay 3D 风格条目是 nafay3d.com 的署名原作——去那里拿原始提示词，不要再分发。
@@ -253,7 +252,7 @@ Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Fa
 
 第 2 步 — 从 Viral Video Studio 拿到全部内容
 1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
-2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 344 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 344 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 345 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 345 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
 3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
 4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
 
@@ -269,8 +268,8 @@ Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Fa
 第 4 步 — 配音：免费、直接、无账号、无额度
 ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是这样做的，你也照做：口语化脚本、短句、用标点控制停顿、逐句生成配音、背景声压在配音下面、字幕与配音同步。
 - 尼泊尔语：`pip install edge-tts`，然后 `edge-tts --voice ne-NP-SagarNeural --rate=-8% --text &quot;[天城文脚本]&quot; --write-media voice.mp3 --write-subtitles voice.vtt`（女声：ne-NP-HemkalaNeural）。无账号、无密钥、直接生成。完全离线替代：Piper ne_NP-google-medium 声音（商用前先查其模型卡许可证）。
-- 印地语：`edge-tts --voice hi-IN-SwaraNeural`（女声）或 `hi-IN-MadhurNeural`（男声）；或本地 Kokoro hf_alpha / hm_omega。
-- 英语：`edge-tts --voice en-US-AriaNeural`；或本地 Kokoro af_heart / am_adam。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
+- 印地语（已批准 v4 基础）：本地 Kokoro 混合 hm_omega 0.70 + hf_alpha 0.30（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语印地语，5 个流畅句子，语速弧线 0.82→1.05，呼吸停顿 0.55-0.70 秒。制作视频时不时继续微调印地语。
+- 英语（已批准 v4 基础，评价相当完美——锁定）：本地 Kokoro 混合 af_heart 0.65 + af_bella 0.35（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语英语，语速弧线 0.82→1.05，音调 0.955→1.045，呼吸停顿 0.55-0.70 秒，温暖 EQ，CC0 背景压低，-14 LUFS。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语；尼泊尔语保持 Edge ne-NP-SagarNeural 导演版，制作视频时不时微调。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
 如果我没给脚本，你根据 [主题] 自己写：前 3 秒有钩子、口语短句、一句一个意思。逐句生成，用 250-400 毫秒停顿拼接，用 .vtt 时间同步烧录字幕。
 声音克隆规则：只能克隆你自己的声音，或有书面同意/授权的声音。绝不未经同意克隆真人的声音。
 
@@ -278,7 +277,7 @@ ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是
 绝不要把整个脚本一遍平淡生成。拆成子句（每句一个意思/一口气，短脚本 6-10 句），每句按情感弧线导演。已批准样本用的悲伤→希望弧线（按我选的情绪调整：有活力=更快更亮，平静=更慢更柔，悬疑=压低声音+更长停顿）：
 第1句 语速 -28% 音调 -16Hz 音量 -14% 停顿 0.38秒 · 2: -24% -14Hz -12% 0.58秒 · 3: -18% -10Hz -8% 0.32秒 · 4: -14% -6Hz -4% 0.36秒 · 5: -10% -2Hz +0% 0.68秒 · 6（决心高点，如“我绝不放弃！”）: -2% +12Hz +14% 0.48秒 · 7: -8% +8Hz +8% 0.30秒 · 8: -6% +6Hz +6%。
 每句用 edge-tts 单独生成（每句自己的语速/音调/音量），只轻轻修剪静音（-52dB 阈值，保留 60 毫秒头尾，不切掉任何音调），用呼吸停顿+70 毫秒交叉淡化拼接，核对每个词都在（词边界），电平匹配，然后混音：配音在柔和 CC0 背景上进入，背景侧链压低，轻微温暖处理（70Hz 高通、低频搁架 +2dB、柔和压缩、微小房间回声），母带 -14 LUFS。
-声音：尼泊尔语 ne-NP-SagarNeural（男声，已批准最佳）/ ne-NP-HemkalaNeural（女声）；印地语 hi-IN-MadhurNeural / hi-IN-SwaraNeural；英语 en-US-ChristopherNeural / en-US-AriaNeural。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E、印地语 H/I、英语 J/K + 视频混音版）。
+声音（已批准基础）：英语 Kokoro af_heart 0.65 + af_bella 0.35（v4，相当完美，锁定）；印地语 Kokoro hm_omega 0.70 + hf_alpha 0.30（v4）；尼泊尔语 Edge ne-NP-SagarNeural 导演版 / ne-NP-HemkalaNeural。制作视频时不时微调印地语和尼泊尔语。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E/G、印地语 U/W、英语 T/V）。
 如实限制：Edge 声音没有真正的情绪控制——导演只能弯曲语速/音调/音量/停顿；要如实说明。Indic Parler-TTS 有真正的尼泊尔语情绪提示但 Hugging Face 访问受限；Kokoro 不支持尼泊尔语。完整技能：从目录获取 emotional-voice-direction。
 方块歌曲编辑（体素歌曲编辑）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹，读 SKILL.md。作者 Sushil Sah——保留署名/许可证。check.py 下载（几百 MB）和最终渲染（CPU 2K60 约 2-3 小时）前先警告。必须有歌曲版权警告 + 非官方 Minecraft 声明。
 Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Faceless 替代）；Roblox Studio 工作在我的 Mac 上通过 Antigravity 本地完成——准备技能/提示词/场景文件，用 ffmpeg 完成剪辑；绝不声称你没运行过的 Studio 渲染。Nafay 3D 风格条目是 nafay3d.com 的署名原作——去那里拿原始提示词，不要再分发。
@@ -320,7 +319,7 @@ Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Fa
 
 第 2 步 — 从 Viral Video Studio 拿到全部内容
 1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
-2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 344 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 344 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 345 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 345 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
 3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
 4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
 
@@ -336,8 +335,8 @@ Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Fa
 第 4 步 — 配音：免费、直接、无账号、无额度
 ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是这样做的，你也照做：口语化脚本、短句、用标点控制停顿、逐句生成配音、背景声压在配音下面、字幕与配音同步。
 - 尼泊尔语：`pip install edge-tts`，然后 `edge-tts --voice ne-NP-SagarNeural --rate=-8% --text &quot;[天城文脚本]&quot; --write-media voice.mp3 --write-subtitles voice.vtt`（女声：ne-NP-HemkalaNeural）。无账号、无密钥、直接生成。完全离线替代：Piper ne_NP-google-medium 声音（商用前先查其模型卡许可证）。
-- 印地语：`edge-tts --voice hi-IN-SwaraNeural`（女声）或 `hi-IN-MadhurNeural`（男声）；或本地 Kokoro hf_alpha / hm_omega。
-- 英语：`edge-tts --voice en-US-AriaNeural`；或本地 Kokoro af_heart / am_adam。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
+- 印地语（已批准 v4 基础）：本地 Kokoro 混合 hm_omega 0.70 + hf_alpha 0.30（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语印地语，5 个流畅句子，语速弧线 0.82→1.05，呼吸停顿 0.55-0.70 秒。制作视频时不时继续微调印地语。
+- 英语（已批准 v4 基础，评价相当完美——锁定）：本地 Kokoro 混合 af_heart 0.65 + af_bella 0.35（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语英语，语速弧线 0.82→1.05，音调 0.955→1.045，呼吸停顿 0.55-0.70 秒，温暖 EQ，CC0 背景压低，-14 LUFS。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语；尼泊尔语保持 Edge ne-NP-SagarNeural 导演版，制作视频时不时微调。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
 如果我没给脚本，你根据 [主题] 自己写：前 3 秒有钩子、口语短句、一句一个意思。逐句生成，用 250-400 毫秒停顿拼接，用 .vtt 时间同步烧录字幕。
 声音克隆规则：只能克隆你自己的声音，或有书面同意/授权的声音。绝不未经同意克隆真人的声音。
 
@@ -345,7 +344,7 @@ ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是
 绝不要把整个脚本一遍平淡生成。拆成子句（每句一个意思/一口气，短脚本 6-10 句），每句按情感弧线导演。已批准样本用的悲伤→希望弧线（按我选的情绪调整：有活力=更快更亮，平静=更慢更柔，悬疑=压低声音+更长停顿）：
 第1句 语速 -28% 音调 -16Hz 音量 -14% 停顿 0.38秒 · 2: -24% -14Hz -12% 0.58秒 · 3: -18% -10Hz -8% 0.32秒 · 4: -14% -6Hz -4% 0.36秒 · 5: -10% -2Hz +0% 0.68秒 · 6（决心高点，如“我绝不放弃！”）: -2% +12Hz +14% 0.48秒 · 7: -8% +8Hz +8% 0.30秒 · 8: -6% +6Hz +6%。
 每句用 edge-tts 单独生成（每句自己的语速/音调/音量），只轻轻修剪静音（-52dB 阈值，保留 60 毫秒头尾，不切掉任何音调），用呼吸停顿+70 毫秒交叉淡化拼接，核对每个词都在（词边界），电平匹配，然后混音：配音在柔和 CC0 背景上进入，背景侧链压低，轻微温暖处理（70Hz 高通、低频搁架 +2dB、柔和压缩、微小房间回声），母带 -14 LUFS。
-声音：尼泊尔语 ne-NP-SagarNeural（男声，已批准最佳）/ ne-NP-HemkalaNeural（女声）；印地语 hi-IN-MadhurNeural / hi-IN-SwaraNeural；英语 en-US-ChristopherNeural / en-US-AriaNeural。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E、印地语 H/I、英语 J/K + 视频混音版）。
+声音（已批准基础）：英语 Kokoro af_heart 0.65 + af_bella 0.35（v4，相当完美，锁定）；印地语 Kokoro hm_omega 0.70 + hf_alpha 0.30（v4）；尼泊尔语 Edge ne-NP-SagarNeural 导演版 / ne-NP-HemkalaNeural。制作视频时不时微调印地语和尼泊尔语。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E/G、印地语 U/W、英语 T/V）。
 如实限制：Edge 声音没有真正的情绪控制——导演只能弯曲语速/音调/音量/停顿；要如实说明。Indic Parler-TTS 有真正的尼泊尔语情绪提示但 Hugging Face 访问受限；Kokoro 不支持尼泊尔语。完整技能：从目录获取 emotional-voice-direction。
 方块歌曲编辑（体素歌曲编辑）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹，读 SKILL.md。作者 Sushil Sah——保留署名/许可证。check.py 下载（几百 MB）和最终渲染（CPU 2K60 约 2-3 小时）前先警告。必须有歌曲版权警告 + 非官方 Minecraft 声明。
 Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Faceless 替代）；Roblox Studio 工作在我的 Mac 上通过 Antigravity 本地完成——准备技能/提示词/场景文件，用 ffmpeg 完成剪辑；绝不声称你没运行过的 Studio 渲染。Nafay 3D 风格条目是 nafay3d.com 的署名原作——去那里拿原始提示词，不要再分发。
@@ -387,7 +386,7 @@ Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Fa
 
 第 2 步 — 从 Viral Video Studio 拿到全部内容
 1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
-2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 344 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 344 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 345 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 345 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
 3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
 4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
 
@@ -403,8 +402,8 @@ Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Fa
 第 4 步 — 配音：免费、直接、无账号、无额度
 ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是这样做的，你也照做：口语化脚本、短句、用标点控制停顿、逐句生成配音、背景声压在配音下面、字幕与配音同步。
 - 尼泊尔语：`pip install edge-tts`，然后 `edge-tts --voice ne-NP-SagarNeural --rate=-8% --text &quot;[天城文脚本]&quot; --write-media voice.mp3 --write-subtitles voice.vtt`（女声：ne-NP-HemkalaNeural）。无账号、无密钥、直接生成。完全离线替代：Piper ne_NP-google-medium 声音（商用前先查其模型卡许可证）。
-- 印地语：`edge-tts --voice hi-IN-SwaraNeural`（女声）或 `hi-IN-MadhurNeural`（男声）；或本地 Kokoro hf_alpha / hm_omega。
-- 英语：`edge-tts --voice en-US-AriaNeural`；或本地 Kokoro af_heart / am_adam。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
+- 印地语（已批准 v4 基础）：本地 Kokoro 混合 hm_omega 0.70 + hf_alpha 0.30（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语印地语，5 个流畅句子，语速弧线 0.82→1.05，呼吸停顿 0.55-0.70 秒。制作视频时不时继续微调印地语。
+- 英语（已批准 v4 基础，评价相当完美——锁定）：本地 Kokoro 混合 af_heart 0.65 + af_bella 0.35（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语英语，语速弧线 0.82→1.05，音调 0.955→1.045，呼吸停顿 0.55-0.70 秒，温暖 EQ，CC0 背景压低，-14 LUFS。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语；尼泊尔语保持 Edge ne-NP-SagarNeural 导演版，制作视频时不时微调。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
 如果我没给脚本，你根据 [主题] 自己写：前 3 秒有钩子、口语短句、一句一个意思。逐句生成，用 250-400 毫秒停顿拼接，用 .vtt 时间同步烧录字幕。
 声音克隆规则：只能克隆你自己的声音，或有书面同意/授权的声音。绝不未经同意克隆真人的声音。
 
@@ -412,7 +411,7 @@ ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是
 绝不要把整个脚本一遍平淡生成。拆成子句（每句一个意思/一口气，短脚本 6-10 句），每句按情感弧线导演。已批准样本用的悲伤→希望弧线（按我选的情绪调整：有活力=更快更亮，平静=更慢更柔，悬疑=压低声音+更长停顿）：
 第1句 语速 -28% 音调 -16Hz 音量 -14% 停顿 0.38秒 · 2: -24% -14Hz -12% 0.58秒 · 3: -18% -10Hz -8% 0.32秒 · 4: -14% -6Hz -4% 0.36秒 · 5: -10% -2Hz +0% 0.68秒 · 6（决心高点，如“我绝不放弃！”）: -2% +12Hz +14% 0.48秒 · 7: -8% +8Hz +8% 0.30秒 · 8: -6% +6Hz +6%。
 每句用 edge-tts 单独生成（每句自己的语速/音调/音量），只轻轻修剪静音（-52dB 阈值，保留 60 毫秒头尾，不切掉任何音调），用呼吸停顿+70 毫秒交叉淡化拼接，核对每个词都在（词边界），电平匹配，然后混音：配音在柔和 CC0 背景上进入，背景侧链压低，轻微温暖处理（70Hz 高通、低频搁架 +2dB、柔和压缩、微小房间回声），母带 -14 LUFS。
-声音：尼泊尔语 ne-NP-SagarNeural（男声，已批准最佳）/ ne-NP-HemkalaNeural（女声）；印地语 hi-IN-MadhurNeural / hi-IN-SwaraNeural；英语 en-US-ChristopherNeural / en-US-AriaNeural。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E、印地语 H/I、英语 J/K + 视频混音版）。
+声音（已批准基础）：英语 Kokoro af_heart 0.65 + af_bella 0.35（v4，相当完美，锁定）；印地语 Kokoro hm_omega 0.70 + hf_alpha 0.30（v4）；尼泊尔语 Edge ne-NP-SagarNeural 导演版 / ne-NP-HemkalaNeural。制作视频时不时微调印地语和尼泊尔语。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E/G、印地语 U/W、英语 T/V）。
 如实限制：Edge 声音没有真正的情绪控制——导演只能弯曲语速/音调/音量/停顿；要如实说明。Indic Parler-TTS 有真正的尼泊尔语情绪提示但 Hugging Face 访问受限；Kokoro 不支持尼泊尔语。完整技能：从目录获取 emotional-voice-direction。
 方块歌曲编辑（体素歌曲编辑）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹，读 SKILL.md。作者 Sushil Sah——保留署名/许可证。check.py 下载（几百 MB）和最终渲染（CPU 2K60 约 2-3 小时）前先警告。必须有歌曲版权警告 + 非官方 Minecraft 声明。
 Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Faceless 替代）；Roblox Studio 工作在我的 Mac 上通过 Antigravity 本地完成——准备技能/提示词/场景文件，用 ffmpeg 完成剪辑；绝不声称你没运行过的 Studio 渲染。Nafay 3D 风格条目是 nafay3d.com 的署名原作——去那里拿原始提示词，不要再分发。
@@ -454,7 +453,7 @@ Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Fa
 
 第 2 步 — 从 Viral Video Studio 拿到全部内容
 1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
-2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 344 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 344 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 345 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 345 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
 3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
 4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
 
@@ -470,8 +469,8 @@ Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Fa
 第 4 步 — 配音：免费、直接、无账号、无额度
 ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是这样做的，你也照做：口语化脚本、短句、用标点控制停顿、逐句生成配音、背景声压在配音下面、字幕与配音同步。
 - 尼泊尔语：`pip install edge-tts`，然后 `edge-tts --voice ne-NP-SagarNeural --rate=-8% --text &quot;[天城文脚本]&quot; --write-media voice.mp3 --write-subtitles voice.vtt`（女声：ne-NP-HemkalaNeural）。无账号、无密钥、直接生成。完全离线替代：Piper ne_NP-google-medium 声音（商用前先查其模型卡许可证）。
-- 印地语：`edge-tts --voice hi-IN-SwaraNeural`（女声）或 `hi-IN-MadhurNeural`（男声）；或本地 Kokoro hf_alpha / hm_omega。
-- 英语：`edge-tts --voice en-US-AriaNeural`；或本地 Kokoro af_heart / am_adam。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
+- 印地语（已批准 v4 基础）：本地 Kokoro 混合 hm_omega 0.70 + hf_alpha 0.30（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语印地语，5 个流畅句子，语速弧线 0.82→1.05，呼吸停顿 0.55-0.70 秒。制作视频时不时继续微调印地语。
+- 英语（已批准 v4 基础，评价相当完美——锁定）：本地 Kokoro 混合 af_heart 0.65 + af_bella 0.35（kokoro-onnx，Apache-2.0，CPU，无账号/密钥）；自然口语英语，语速弧线 0.82→1.05，音调 0.955→1.045，呼吸停顿 0.55-0.70 秒，温暖 EQ，CC0 背景压低，-14 LUFS。Kokoro 支持英语和印地语，不支持尼泊尔语——绝不要声称 Kokoro 能说尼泊尔语；尼泊尔语保持 Edge ne-NP-SagarNeural 导演版，制作视频时不时微调。商用跳过 facebook/mms-tts-npl（CC BY-NC）。
 如果我没给脚本，你根据 [主题] 自己写：前 3 秒有钩子、口语短句、一句一个意思。逐句生成，用 250-400 毫秒停顿拼接，用 .vtt 时间同步烧录字幕。
 声音克隆规则：只能克隆你自己的声音，或有书面同意/授权的声音。绝不未经同意克隆真人的声音。
 
@@ -479,7 +478,7 @@ ElevenLabs 有额度限制，绝不用它。热门尼泊尔语配音视频就是
 绝不要把整个脚本一遍平淡生成。拆成子句（每句一个意思/一口气，短脚本 6-10 句），每句按情感弧线导演。已批准样本用的悲伤→希望弧线（按我选的情绪调整：有活力=更快更亮，平静=更慢更柔，悬疑=压低声音+更长停顿）：
 第1句 语速 -28% 音调 -16Hz 音量 -14% 停顿 0.38秒 · 2: -24% -14Hz -12% 0.58秒 · 3: -18% -10Hz -8% 0.32秒 · 4: -14% -6Hz -4% 0.36秒 · 5: -10% -2Hz +0% 0.68秒 · 6（决心高点，如“我绝不放弃！”）: -2% +12Hz +14% 0.48秒 · 7: -8% +8Hz +8% 0.30秒 · 8: -6% +6Hz +6%。
 每句用 edge-tts 单独生成（每句自己的语速/音调/音量），只轻轻修剪静音（-52dB 阈值，保留 60 毫秒头尾，不切掉任何音调），用呼吸停顿+70 毫秒交叉淡化拼接，核对每个词都在（词边界），电平匹配，然后混音：配音在柔和 CC0 背景上进入，背景侧链压低，轻微温暖处理（70Hz 高通、低频搁架 +2dB、柔和压缩、微小房间回声），母带 -14 LUFS。
-声音：尼泊尔语 ne-NP-SagarNeural（男声，已批准最佳）/ ne-NP-HemkalaNeural（女声）；印地语 hi-IN-MadhurNeural / hi-IN-SwaraNeural；英语 en-US-ChristopherNeural / en-US-AriaNeural。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E、印地语 H/I、英语 J/K + 视频混音版）。
+声音（已批准基础）：英语 Kokoro af_heart 0.65 + af_bella 0.35（v4，相当完美，锁定）；印地语 Kokoro hm_omega 0.70 + hf_alpha 0.30（v4）；尼泊尔语 Edge ne-NP-SagarNeural 导演版 / ne-NP-HemkalaNeural。制作视频时不时微调印地语和尼泊尔语。听已批准样本：https://sushil-viral-video-studio.pages.dev/zh/sound/（尼泊尔语 F/E/G、印地语 U/W、英语 T/V）。
 如实限制：Edge 声音没有真正的情绪控制——导演只能弯曲语速/音调/音量/停顿；要如实说明。Indic Parler-TTS 有真正的尼泊尔语情绪提示但 Hugging Face 访问受限；Kokoro 不支持尼泊尔语。完整技能：从目录获取 emotional-voice-direction。
 方块歌曲编辑（体素歌曲编辑）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹，读 SKILL.md。作者 Sushil Sah——保留署名/许可证。check.py 下载（几百 MB）和最终渲染（CPU 2K60 约 2-3 小时）前先警告。必须有歌曲版权警告 + 非官方 Minecraft 声明。
 Roblox / 故事短片：用目录里的 roblox-story-shorts（及 Blender/PS2/Faceless 替代）；Roblox Studio 工作在我的 Mac 上通过 Antigravity 本地完成——准备技能/提示词/场景文件，用 ffmpeg 完成剪辑；绝不声称你没运行过的 Studio 渲染。Nafay 3D 风格条目是 nafay3d.com 的署名原作——去那里拿原始提示词，不要再分发。
