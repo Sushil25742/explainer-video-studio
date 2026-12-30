@@ -1,11 +1,11 @@
 {
   "name": "explainer-video-studio",
-  "displayName": "Explainer Video Studio",
+  "displayName": "Viral Video Studio",
   "version": "4.0.0",
-  "description": "Explainer Video Studio by Sushil Kumar Sah \u2014 133 deterministic Three.js/Canvas explainer, Shorts and thumbnail templates in pure code, $0 AI generation cost. Developer launches, CLI demos, investigations, maps, science and mindset styles in 16:9 and 9:16.",
+  "description": "Viral Video Studio by Sushil Kumar Sah \u2014 133 deterministic Three.js/Canvas explainer, Shorts and thumbnail templates in pure code, $0 AI generation cost. Developer launches, CLI demos, investigations, maps, science and mindset styles in 16:9 and 9:16.",
   "logo": "docs/logo.svg",
   "suggestedPrompts": [
-    "Open Explainer Video Studio and help me pick a template",
+    "Open Viral Video Studio and help me pick a template",
     "Make a 20-second Three.js 3D laptop launch video (laptop-3d-showcase) for my tool",
     "Create a 9:16 investigative documentary explainer video with voiceover"
   ],

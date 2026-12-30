@@ -8,7 +8,7 @@ description: >-
   Render 1080p MP4 in 16:9 or 9:16 with neural TTS, captions, Foley, -14 LUFS mastering and automated dual-aspect readcheck QA.
 ---
 
-# Explainer Video Studio (`explainer-video-studio`)
+# Viral Video Studio (`explainer-video-studio`)
 
 Turn any topic, article, codebase, or voiceover into a broadcast-grade **1080p H.264 MP4 explainer video** drawn 100% in deterministic code (`HTML5 + HiDPI Canvas + SVG + Three.js`) with **$0 image/video generation API cost**.
 
@@ -32,7 +32,7 @@ npm --prefix "$HOME/.cache/Sushil25742/explainer-video-studio" install
 ```
 
      Then set `EXPLAINER_ROOT="$HOME/.cache/Sushil25742/explainer-video-studio"`.
-2. Read [references/style-catalog.md](references/style-catalog.md) or `$EXPLAINER_ROOT/styles/INDEX.md` (or call `open_explainer_studio` / `list_explainer_styles` in Google Antigravity to open the interactive **Explainer Studio** side pane).
+2. Read [references/style-catalog.md](references/style-catalog.md) or `$EXPLAINER_ROOT/styles/INDEX.md` (or call `open_explainer_studio` / `list_explainer_styles` in Google Antigravity to open the interactive **Viral Studio** side pane).
 3. Use the requested style or match the topic to one of **133 templates across 8 categories**. Choose from **100+ YouTube 3D & animation styles** and **33 developer launch, CLI and Shorts templates**. Read `$EXPLAINER_ROOT/styles/<style-id>/STYLE.md` and inspect `$EXPLAINER_ROOT/styles/<style-id>/demo/index.html` as your visual quality bar. If a requested style is outside the pure-code catalog (e.g., realistic live-action footage or human presenters), offer the closest free pure-code template first and note the optional external partner listed below only if the user asks for an AI video generator.
 4. Confirm target aspect ratio:
    - **`16:9`** (`1920×1080`, default for YouTube explainers, product launches, lectures).

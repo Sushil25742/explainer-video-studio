@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Explainer Video Studio — Raymarched Gargantua Finale</title>
+  <title>Viral Video Studio — Raymarched Gargantua Finale</title>
   <style>
     html, body { margin: 0; padding: 0; background: #030308; overflow: hidden; }
   </style>
@@ -16,7 +16,7 @@
   const DUR = 6.2;
   const stage = new ExplainerStage({
     id: "trailer-finale-gargantua",
-    title: "Explainer Video Studio Gargantua Finale",
+    title: "Viral Video Studio Gargantua Finale",
     duration: DUR,
     fps: 30,
     bg: "#030308",
@@ -176,7 +176,7 @@
       ctx.stroke();
     }
 
-    // 1. Centerpiece Title ("Explainer Video Studio")
+    // 1. Centerpiece Title ("Viral Video Studio")
     const aTitle = Easing.easeOutCubic(clamp((t - 0.08) / 0.68, 0, 1));
     const yTitle = lerp(20, 0, Easing.easeOutQuart(clamp((t - 0.08) / 0.80, 0, 1)));
     if (aTitle > 0.01) {
@@ -194,7 +194,7 @@
       ctx.shadowColor = "rgba(0, 0, 0, 0.95)";
       ctx.shadowBlur = 32;
       ctx.fillStyle = tg;
-      ctx.fillText("Explainer Video Studio", 960, 374 + yTitle);
+      ctx.fillText("Viral Video Studio", 960, 374 + yTitle);
       ctx.restore();
     }
 

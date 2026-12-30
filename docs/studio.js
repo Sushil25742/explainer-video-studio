@@ -14,7 +14,7 @@
  const openDetail=(item,hash)=>{
    currentPrompt=item.prompt||'';
    dlg.querySelector('#pd-title').textContent=item.name;
-   dlg.querySelector('#pd-cat').textContent=item.category||'Explainer Video Studio';
+   dlg.querySelector('#pd-cat').textContent=item.category||'Viral Video Studio';
    const cost=dlg.querySelector('#pd-cost');cost.textContent=item.cost||'Free · local';
    cost.className='tag '+(/paid|key|gpu|engine/i.test(item.cost||'')?'cost-paid':'cost-free');
    dlg.querySelector('#pd-what').textContent=item.what||'';
@@ -50,7 +50,7 @@
   const strip=document.getElementById('make-strip');
   if(strip)strip.innerHTML=routes.map((r,i)=>`<div class="make-card"><b>${esc(r.name)}</b><p>${esc(r.what)}</p><div class="combo">${esc(r.combo)}</div><button class="copy-btn view-btn" data-i="${i}">View detailed prompt</button></div>`).join('');
   strip&&strip.querySelectorAll('.view-btn').forEach(b=>b.onclick=()=>{const r=routes[+b.dataset.i];
-    openDetail({name:r.name,category:'Explainer Video Workflows',cost:'Free routes first',what:r.what,requires:r.requires,prompt:r.prompt},'#routes/'+r.slug)});
+    openDetail({name:r.name,category:'Viral Video Workflows',cost:'Free routes first',what:r.what,requires:r.requires,prompt:r.prompt},'#routes/'+r.slug)});
  }catch(e){}
  // ---- skills library ----
  try{
@@ -78,7 +78,7 @@
   const deep=()=>{
     const m=location.hash.match(/^#(skills|routes|thumbnails)\/(.+)$/);if(!m)return;
     if(m[1]==='skills'&&bySlug[m[2]])openDetail(bySlug[m[2]]);
-    if(m[1]==='routes'){const r=routes.find(x=>x.slug===m[2]);if(r)openDetail({name:r.name,category:'Explainer Video Workflows',cost:'Free routes first',what:r.what,requires:r.requires,prompt:r.prompt})}
+    if(m[1]==='routes'){const r=routes.find(x=>x.slug===m[2]);if(r)openDetail({name:r.name,category:'Viral Video Workflows',cost:'Free routes first',what:r.what,requires:r.requires,prompt:r.prompt})}
     if(m[1]==='thumbnails'){const x=thumbs.find(t=>t.file.replace(/\.[^.]+$/,'')===m[2]);if(x)openDetail({name:x.name+' Thumbnail',category:'Studio Thumbnail Library',cost:'Free · local',what:x.format+' · hook “'+x.hook+'”',requires:x.requires,prompt:x.prompt})}
   };
   deep();addEventListener('hashchange',deep);

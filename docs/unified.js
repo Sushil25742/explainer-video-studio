@@ -1,4 +1,4 @@
-/* Explainer Video Studio by Sushil Kumar Sah — one header/footer/theme on every page. */
+/* Viral Video Studio by Sushil Kumar Sah — one header/footer/theme on every page. */
 (() => {
   const root = document.documentElement;
   const KEY = "evs-theme";
@@ -35,9 +35,9 @@
 
   const headerHTML = (active, langHref, langLabel) => `
   <div class="topbar-wrap"><header class="topbar">
-    <a class="brand" href="${rel("")}${zh ? "?lang=zh-CN" : ""}" aria-label="Explainer Video Studio">
+    <a class="brand" href="${rel("")}${zh ? "?lang=zh-CN" : ""}" aria-label="Viral Video Studio">
       <span class="brand-mark"><svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4.5 2.8a1 1 0 0 1 1.52-.85l8 5.2a1 1 0 0 1 0 1.7l-8 5.2A1 1 0 0 1 4.5 13.2V2.8Z"/></svg></span>
-      <span>Explainer Video Studio</span><span class="brand-tag">${L.tag}</span>
+      <span>Viral Video Studio</span><span class="brand-tag">${L.tag}</span>
     </a>
     <nav id="media-tabs">
       <a class="media-tab${active === "videos" ? " active" : ""}" data-sec="videos" href="${rel("")}#videos">${ico.videos}<span>${L.videos}</span></a>
@@ -97,7 +97,7 @@
 
   // one footer everywhere
   const foot = document.querySelector("footer.footer, footer.g-foot, body > footer");
-  const footHTML = `<span>Explainer Video Studio by Sushil Kumar Sah · 133 styles · Skills library · $0 core cost</span>
+  const footHTML = `<span>Viral Video Studio by Sushil Kumar Sah · 133 styles · Skills library · $0 core cost</span>
     <div class="u-foot-links">
       <a href="${rel("")}#videos">${L.videos}</a><a href="${rel("")}#skills">${L.skills}</a>
       <a href="${guidesHref}">${L.guides}</a><a href="${rel("resources/")}">Resources</a>

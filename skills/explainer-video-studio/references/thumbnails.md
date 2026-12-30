@@ -1,4 +1,4 @@
-# Thumbnails for Explainer Video Studio
+# Thumbnails for Viral Video Studio
 
 Find the full checkout at `../../..` from this file or at `$HOME/.cache/Sushil25742/explainer-video-studio`. Use the **same checkout** for `docs/thumbnails/` and the script. If neither contains the gallery assets, provide a brief and five headline options and explain that rendering requires the full project. Do not bootstrap the video engine, run TTS, or install services for cover-only work.
 
