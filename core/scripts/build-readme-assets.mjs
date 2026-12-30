@@ -230,8 +230,8 @@ async function renderHeroCovers(browser, baseUrl, styles) {
           : "OPEN-SOURCE AGENT SKILL  ·  MIT LICENSE";
       const h1Html =
         lang === "zh"
-          ? `Explainer Video Studio<br/><span style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:${secondary};font-size:44px;">动态影像，由代码书写。</span>`
-          : `Explainer Video Studio<br/><span style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:${secondary};font-size:46px;">Motion graphics, written in code.</span>`;
+          ? `Viral Video Studio<br/><span style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:${secondary};font-size:44px;">动态影像，由代码书写。</span>`
+          : `Viral Video Studio<br/><span style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;color:${secondary};font-size:46px;">Motion graphics, written in code.</span>`;
       const lead =
         lang === "zh"
           ? `用纯代码复刻 100+ 爆款 YouTube 3D 与动画频道画风，涵盖 纪录片、科学 与 犯罪 等。含开发者 3D 发布模板在内，共 ${styles.length} 款确定性模板，AI 生图与视频生成费用为 $0。`

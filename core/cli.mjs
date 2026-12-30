@@ -86,7 +86,7 @@ function sanitizeSlug(str) {
 async function runList() {
   const styles = loadAllStyles();
   const groups = groupByStation(styles);
-  console.log(`\n  ◆ Explainer Video Studio Catalog — ${styles.length} Deterministic Templates across ${groups.length} Categories`);
+  console.log(`\n  ◆ Viral Video Studio Catalog — ${styles.length} Deterministic Templates across ${groups.length} Categories`);
   console.log("    100+ YouTube 3D & animation styles + developer 3D launches, CLI demos and Shorts\n");
   for (const g of groups) {
     console.log(`  [${g.id.slice(0, 2)}] ${g.titleEn} (${g.styles.length})`);
@@ -104,10 +104,10 @@ async function runStudio(args) {
   if (path.resolve(process.cwd()) !== path.resolve(REPO_ROOT) && docsExists) {
     await srv.close();
     const repoSrv = await startStaticServer({ rootDir: REPO_ROOT, port });
-    console.log(`\n  ◆ Explainer Video Studio live at: ${repoSrv.baseUrl}/docs/index.html\n  Press Ctrl+C to stop.\n`);
+    console.log(`\n  ◆ Viral Video Studio live at: ${repoSrv.baseUrl}/docs/index.html\n  Press Ctrl+C to stop.\n`);
     return;
   }
-  console.log(`\n  ◆ Explainer Video Studio live at: ${srv.baseUrl}/docs/index.html\n  Press Ctrl+C to stop.\n`);
+  console.log(`\n  ◆ Viral Video Studio live at: ${srv.baseUrl}/docs/index.html\n  Press Ctrl+C to stop.\n`);
 }
 
 async function renderTargetWithOptions(targetSpec, { aspect, fps, duration, outMp4, outWebp, withVoice, silent }) {

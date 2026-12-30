@@ -150,7 +150,7 @@ if (isDirectCliRun(import.meta.url)) {
   const portIdx = args.indexOf("--port");
   const port = portIdx >= 0 ? Number(args[portIdx + 1]) : 4173;
   startStaticServer({ port }).then(({ baseUrl }) => {
-    console.log(`Explainer Video Studio dev server running at ${baseUrl}`);
+    console.log(`Viral Video Studio dev server running at ${baseUrl}`);
     console.log(`Live Gallery: ${baseUrl}/docs/index.html`);
   });
 }

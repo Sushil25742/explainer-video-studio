@@ -59,7 +59,7 @@ function syncInstructions() {
     const {style,story} = block.dataset;
     const brief = topic ? pick('Use my topic or script below. Keep all supplied wording and figures intact. If it runs long, ask me to pick an excerpt.','请用以下主题或脚本，保留我提供的原文和数字。放不下时先让我选片段。')+'\n'+topic : story;
     block.querySelector('pre').textContent = [
-      pick('Use the Explainer Video Studio '+style+' template for a '+format+' preview. ', '用 Explainer Video Studio 的 '+style+' 模板做 '+format+' 预览。')+length,
+      pick('Use the Viral Video Studio '+style+' template for a '+format+' preview. ', '用 Viral Video Studio 的 '+style+' 模板做 '+format+' 预览。')+length,
       brief,
       voice,
       (vertical ? pick('Recompose for portrait without cropping. ','原生竖屏重排，别裁切横版。') : '')+pick('Create a separate project. Show me the shot list, a playable preview and three stills from the start, middle and end. Wait for approval before export.','另建工程，给我分镜表、可播放的预览和首中尾三张图，等我确认再导出。')

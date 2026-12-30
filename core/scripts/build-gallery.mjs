@@ -205,7 +205,7 @@ export function buildGallerySite() {
 }
 
 function buildGalleryHtml(styleCount) {
-  const title = "100+ YouTube 3D & Animation Styles in Pure Code | Explainer Video Studio";
+  const title = "100+ YouTube 3D & Animation Styles in Pure Code | Viral Video Studio";
   const description = "Create 100+ YouTube 3D & animation styles. Create 3D launches in pure code at $0 API cost.";
   const hreflangs = LOCALES.map((l) => {
     const url = l.code === "en" ? SITE_URL : `${SITE_URL}?lang=${l.code}`;
@@ -215,7 +215,7 @@ function buildGalleryHtml(styleCount) {
   const jsonLd = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "Explainer Video Studio",
+    name: "Viral Video Studio",
     applicationCategory: "MultimediaApplication",
     operatingSystem: "macOS, Linux, Windows",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -243,7 +243,7 @@ ${hreflangs}
   <meta name="description" content="${description}" />
   <meta name="keywords" content="YouTube animation, 3D explainer, Three.js, Canvas, 3D product launch, Claude Code skill, Codex skill" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Explainer Video Studio" />
+  <meta property="og:site_name" content="Viral Video Studio" />
   <meta property="og:title" content="${title}" />
   <meta property="og:description" content="${description}" />
   <meta property="og:url" content="${SITE_URL}" />
@@ -1292,11 +1292,11 @@ ${hreflangs}
 <body>
   <div class="topbar-wrap">
     <header class="topbar">
-      <a class="brand" href="./index.html" aria-label="Explainer Video Studio">
+      <a class="brand" href="./index.html" aria-label="Viral Video Studio">
         <span class="brand-mark">
           <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4.5 2.8a1 1 0 0 1 1.52-.85l8 5.2a1 1 0 0 1 0 1.7l-8 5.2A1 1 0 0 1 4.5 13.2V2.8Z"/></svg>
         </span>
-        <span>Explainer Video Studio</span>
+        <span>Viral Video Studio</span>
         <span class="brand-tag">MIT · ${styleCount}</span>
       </a>
       <nav id="media-tabs">
@@ -1405,13 +1405,13 @@ ${hreflangs}
   </div>
 
   <footer class="footer">
-    <span>Explainer Video Studio · MIT Open Source · $0 API Cost</span>
+    <span>Viral Video Studio · MIT Open Source · $0 API Cost</span>
     <div style="display:flex;gap:18px;">
       <a id="guides" style="color:var(--fg-secondary)" href="guides/">Guides</a>
       <a href="https://github.com/Sushil25742/explainer-video-studio" target="_blank" rel="noopener">X Guide ↗</a>
       <a href="https://github.com/Sushil25742/explainer-video-studio" target="_blank" rel="noopener">@Sushil25742 on X ↗</a>
       <a href="https://github.com/Sushil25742/explainer-video-studio" target="_blank" rel="noopener">Telegram Community ↗</a>
-      <a href="https://github.com/Sushil25742/explainer-video-studio" target="_blank" rel="noopener">Explainer Video Studio ↗</a>
+      <a href="https://github.com/Sushil25742/explainer-video-studio" target="_blank" rel="noopener">Viral Video Studio ↗</a>
       <a href="https://github.com/Sushil25742/explainer-video-studio" target="_blank" rel="noopener">github.com/Sushil25742/explainer-video-studio ↗</a>
     </div>
   </footer>

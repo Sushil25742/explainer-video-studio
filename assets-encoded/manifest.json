@@ -1084,40 +1084,40 @@
   },
   {
    "path": "docs/og-cover.png",
-   "size": 390254,
-   "sha256": "bce27fe94b0c7f2e906afa044a6b24bf92aa74eea335e8ab29b6d00860c2fd6f",
+   "size": 374788,
+   "sha256": "6a12a3e6bf20461325dfb247b95e48472f32025ade45a3d7f7d0b12e371f5f48",
    "encoded_parts": [
     "assets-encoded/docs/og-cover.png.b64"
    ]
   },
   {
    "path": "docs/readme/cover-en-dark.webp",
-   "size": 146660,
-   "sha256": "cfcc3442d172e15753b825978a98cf1b09c4d3fb68cd616ac9590a6d13a8941e",
+   "size": 123694,
+   "sha256": "5e19041ca08bc29a0c52559e4f25b3b70c7291f2cfa01c1155c45399f901f567",
    "encoded_parts": [
     "assets-encoded/docs/readme/cover-en-dark.webp.b64"
    ]
   },
   {
    "path": "docs/readme/cover-en-light.webp",
-   "size": 147652,
-   "sha256": "fa3515006bc7b95d818484855e7f4865a1f104774659f8a8fbe6cdd5ebc049ff",
+   "size": 127382,
+   "sha256": "2a4b956ec9982265a73e78462c3f4037c8e209a6429c89bb9bd821b766a4ea74",
    "encoded_parts": [
     "assets-encoded/docs/readme/cover-en-light.webp.b64"
    ]
   },
   {
    "path": "docs/readme/cover-zh-dark.webp",
-   "size": 144814,
-   "sha256": "b807b30b0ec4bc9be7420dc6523aedf5747462eabe4145faf884bea171af8733",
+   "size": 122314,
+   "sha256": "6e9da6995df4030ca25040b480211a71da6434ca8ba63aa682336ce8f4c823f5",
    "encoded_parts": [
     "assets-encoded/docs/readme/cover-zh-dark.webp.b64"
    ]
   },
   {
    "path": "docs/readme/cover-zh-light.webp",
-   "size": 145910,
-   "sha256": "d5414bee44c44587393fba0990130745675d1fb2ddba86399aa9d94c9050112e",
+   "size": 127064,
+   "sha256": "e80ef34bbb81614977b7624dd74fadddbfc82fcf3f44182f280ccbdfc36b51e3",
    "encoded_parts": [
     "assets-encoded/docs/readme/cover-zh-light.webp.b64"
    ]

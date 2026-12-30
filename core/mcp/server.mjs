@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * explainer-video · mcp/server.mjs
- * Zero-dependency MCP Server + Antigravity MCP App ("Explainer Studio" side-pane UI).
+ * Zero-dependency MCP Server + Antigravity MCP App ("Viral Studio" side-pane UI).
  * Implements MCP JSON-RPC 2.0 over stdio + SEP-1865 `ui://` resource & `aux_pane` entrypoint.
  */
 
@@ -42,9 +42,9 @@ function loadAppHtml() {
 const TOOLS = [
   {
     name: "open_explainer_studio",
-    title: "Open Explainer Studio",
+    title: "Open Viral Studio",
     description:
-      "Browse 100+ YouTube 3D & animation styles and developer 3D launches in Explainer Video Studio. Search 133 deterministic templates, preview palettes, choose 16:9 or 9:16 and start a video prompt.",
+      "Browse 100+ YouTube 3D & animation styles and developer 3D launches in Viral Video Studio. Search 133 deterministic templates, preview palettes, choose 16:9 or 9:16 and start a video prompt.",
     inputSchema: {
       type: "object",
       properties: {
@@ -70,15 +70,15 @@ const TOOLS = [
       },
       "com.google.antigravity/ui": {
         entrypoints: [
-          { type: "aux_pane", title: "Explainer Studio" },
-          { type: "global", title: "Explainer Studio" },
+          { type: "aux_pane", title: "Viral Studio" },
+          { type: "global", title: "Viral Studio" },
         ],
       },
     },
   },
   {
     name: "list_explainer_styles",
-    title: "List Explainer Video Studio Styles",
+    title: "List Viral Video Studio Styles",
     description: "Find 100+ YouTube 3D & animation styles and developer launch templates by channel name, @handle, keyword or category.",
     inputSchema: {
       type: "object",
@@ -170,7 +170,7 @@ function handleRequest(msg) {
         resources: [
           {
             uri: APP_URI,
-            name: "Explainer Video Studio",
+            name: "Viral Video Studio",
             description: "Explore 100+ YouTube 3D & animation styles and developer launches in pure code at $0 API cost.",
             mimeType: "text/html;profile=mcp-app",
             _meta: { ui: { prefersBorder: false } },

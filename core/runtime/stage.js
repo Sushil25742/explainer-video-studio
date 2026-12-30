@@ -29,7 +29,7 @@ export class ExplainerStage {
 
     this.meta = {
       id: options.id || "explainer-demo",
-      title: options.title || "Explainer Video Studio",
+      title: options.title || "Viral Video Studio",
       duration: options.duration || 15,
       fps: options.fps || 30,
       chapters: options.chapters || [],

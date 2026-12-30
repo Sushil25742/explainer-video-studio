@@ -152,7 +152,7 @@ function buildLocaleReadme(locale, styles, stations) {
 
 ${buildLangBar(locale)}
 
-# Explainer Video Studio
+# Viral Video Studio
 
 **${pack.studioLead}**
 
@@ -171,7 +171,7 @@ ${pack.studioSub}
 <br/>
 
 <a href="${galleryUrl}">
-  <img src="${PAGES_ASSET_BASE}/readme/trailer-hero.webp" width="100%" alt="Explainer Video Studio — Official Launch Trailer" />
+  <img src="${PAGES_ASSET_BASE}/readme/trailer-hero.webp" width="100%" alt="Viral Video Studio — Official Launch Trailer" />
 </a>
 
 </div>
@@ -230,7 +230,7 @@ git clone https://github.com/Sushil25742/explainer-video-studio.git
 cd explainer-video
 npm install
 
-# Google Antigravity (loads Skill + Explainer Studio side-pane + director agent)
+# Google Antigravity (loads Skill + Viral Studio side-pane + director agent)
 agy plugin install .
 
 # Claude Code

@@ -197,7 +197,7 @@ async function testMcpServer() {
       method: "resources/read",
       params: { uri: "ui://explainer-video/studio.html" },
     });
-    assert.ok(resRead.result.contents[0].text.includes("Explainer Video Studio"));
+    assert.ok(resRead.result.contents[0].text.includes("Viral Video Studio"));
 
     const toolCall = await sendAndRecv({
       jsonrpc: "2.0",

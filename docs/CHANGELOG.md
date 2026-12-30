@@ -25,6 +25,6 @@
   - Station 07 · SaaS, Product & UI Motion (`saas-camera-tour`, `cli-hacker-demo`, `chat-story-thread`, `funnel-conversion`)
   - Station 08 · High-Tempo Rankings & Simulations (`tier-list-ranking`, `bar-chart-race`, `crowd-simulation`, `kinetic-manifesto`)
 - **Google Antigravity Native Plugin + Cross-Agent Packaging**:
-  - `.antigravity-plugin/plugin.json`, `plugin.json`, `mcp_config.json`, and self-contained **Explainer Studio MCP App** (`mcp/server.mjs` + `mcp/studio-app.html`) with `aux_pane` side-panel integration.
+  - `.antigravity-plugin/plugin.json`, `plugin.json`, `mcp_config.json`, and self-contained **Viral Studio MCP App** (`mcp/server.mjs` + `mcp/studio-app.html`) with `aux_pane` side-panel integration.
   - Open Agent Skills standard (`skills/explainer-video-studio/SKILL.md`), `.claude-plugin/`, and `.cursor-plugin/` manifests.
 - **Interactive 60fps GitHub Pages Gallery (`docs/`)** & Light/Dark adaptive bilingual READMEs (`README.md`, `README.zh-CN.md`).
