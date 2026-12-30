@@ -1,6 +1,6 @@
 {
  "format": "base64-parts-v1",
- "count": 459,
+ "count": 487,
  "files": [
   {
    "path": "core/tests/fixtures/orbital-relay-draco.glb",
@@ -3677,6 +3677,230 @@
    "sha256": "b67c9f0e4c9a592be498d355180ca98b2b7b3148fb8b759e5cd9dbfc123a587e",
    "encoded_parts": [
     "assets-encoded/styles/glb-3d-showcase/demo/assets/orbital-relay.glb.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/01-news-report.jpg",
+   "size": 287874,
+   "sha256": "3f1f6d5f7d4011495e79f672f88e167abca946f5aadb07bebec612010e0be79b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/01-news-report.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/02-magazine-cover.jpg",
+   "size": 411521,
+   "sha256": "1a6b9983513dac5bdbc438927adb6d332a582a6a0ace0b799715101621b1e248",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/02-magazine-cover.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/03-giant-number.jpg",
+   "size": 228920,
+   "sha256": "c263fc292d211d95f1f6c372c9f411cb74cd1496852a686fb2bc4e45f8022814",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/03-giant-number.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/04-diagonal-split.jpg",
+   "size": 308669,
+   "sha256": "385531883d82788f3071c3a68372a572b8dc4ef9c3bf206dc8eabb8593dbb76f",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/04-diagonal-split.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/05-dark-cinematic.jpg",
+   "size": 353702,
+   "sha256": "af51ad9365da82717d4ffc7f7dc236ec07d4eb30931362098a14943a24335847",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/05-dark-cinematic.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/06-cream-editorial.jpg",
+   "size": 340218,
+   "sha256": "94041c8af737fd376c78df1c4bfa07f9dc9ee58f434ddc1a7f7c0abd852ddd5f",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/06-cream-editorial.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/07-red-breaking-banner.jpg",
+   "size": 356361,
+   "sha256": "a24baa819ca55ee91a6dda4c65ae5a1749152d7257ea2c602fd0a3c6f8afd681",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/07-red-breaking-banner.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/08-yellow-poster.jpg",
+   "size": 519293,
+   "sha256": "ab775b70995eb5a3585c2cc560f290000a16a9f48345cef6150e17ae95099210",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/08-yellow-poster.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/09-before-after-split.jpg",
+   "size": 246303,
+   "sha256": "bcc610f47ac021bec5469a5de3739655ecb2704c085be6527d9ab836eb7539d2",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/09-before-after-split.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/10-face-topic-object.jpg",
+   "size": 274224,
+   "sha256": "425d19356dae5dee3de96310556b8fd8e13f79a21d46303d3366f4c5322c68a7",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/10-face-topic-object.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/11-newspaper-halftone.jpg",
+   "size": 592916,
+   "sha256": "19566676b6debdc78612afacebef3fa859be585035cec0df62ed17b9d80073a1",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/11-newspaper-halftone.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/12-neon-night.jpg",
+   "size": 333100,
+   "sha256": "2b7022eca14957dee0cf6818e5d28495f29d5f92c8a6a72b50fcae8d83c0b7ca",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/12-neon-night.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/13-minimal-white.jpg",
+   "size": 236367,
+   "sha256": "0c1796d35c8b1c6c8ab5521faa99a0ae6715ca2b1cf72c03687d1d18e89d5fca",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/13-minimal-white.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/14-torn-paper-collage.jpg",
+   "size": 430867,
+   "sha256": "92b56ceacee1c81ebe75e2760434d0fe8f81c806773b7271fe2cbfebcda33b8f",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/14-torn-paper-collage.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/15-polaroid-stack.jpg",
+   "size": 407925,
+   "sha256": "f57fcaec61a4f7f42a0d121909304161e60413201948cd36783772253cde1521",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/15-polaroid-stack.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/16-map-pin-travel.jpg",
+   "size": 221512,
+   "sha256": "b1fc902a86360f7cfadd07d4fb5cb655789b40808b2b58fbd7a2bea6105c6c05",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/16-map-pin-travel.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/17-chalkboard-lesson.jpg",
+   "size": 404524,
+   "sha256": "a8ed533d683e4e684081fd3d13bd26d51eaf9bd6bd4e56376627234e0c6ec64b",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/17-chalkboard-lesson.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/18-product-spotlight.jpg",
+   "size": 266726,
+   "sha256": "76304e9c693a33fc6f0729c03dcfb02bb7fc9074c88c6c28ed42dd82b7237ead",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/18-product-spotlight.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/19-podcast-mic-close.jpg",
+   "size": 209191,
+   "sha256": "c2c3481013aac24a75f34c1978e655dfc2a7c2d92ec25e2f2d73511295f5977f",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/19-podcast-mic-close.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/20-mountain-sunrise.jpg",
+   "size": 224118,
+   "sha256": "25b57ea049bcfc69e6f8ba922ce4a9a37b0da102bc551925a5efa3ae0d269652",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/20-mountain-sunrise.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/21-money-chart.jpg",
+   "size": 377471,
+   "sha256": "3f59630c0fb6f61f38abebb6c6aa95b8a5ab9fa899b457fe1a7bf86719f90acd",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/21-money-chart.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/22-mystery-dossier.jpg",
+   "size": 295081,
+   "sha256": "4b3f61e2f4ec8815aff5a4136ad0389a63d9a41f89205a65ca91e58a235ea4ff",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/22-mystery-dossier.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/23-kids-rhyme-bright.jpg",
+   "size": 217504,
+   "sha256": "3f2af85de42327888abf98d77d837f47ca6365e87fc89b1abc8e6ce9d439544a",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/23-kids-rhyme-bright.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/24-song-stage-lights.jpg",
+   "size": 352485,
+   "sha256": "8886c4ce45edbd3dc122589ddaf53829b9859f0ea0520dee69ae920ce93752be",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/24-song-stage-lights.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/25-tutorial-screen-arrow.jpg",
+   "size": 200483,
+   "sha256": "3c7f7d1c228e97af01c497c714685026a6f9274814e34e4376c46172583bf3af",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/25-tutorial-screen-arrow.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/26-documentary-landscape.jpg",
+   "size": 393650,
+   "sha256": "615b40c510b237bc6c7dde4c735781fe3d7b778b2a72ac60672685705db9fa75",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/26-documentary-landscape.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/27-sports-energy.jpg",
+   "size": 362914,
+   "sha256": "95a41b1643d6ce28613f4706aca3c2d230f9449ae0e7f2784b1ceae4c81d7995",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/27-sports-energy.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/thumbnails/studio/28-finance-newspaper.jpg",
+   "size": 270712,
+   "sha256": "a95dcfff4ba231d93bca50e78da5fb7d1ff8c53e625454c1dec987ddb913bb80",
+   "encoded_parts": [
+    "assets-encoded/docs/thumbnails/studio/28-finance-newspaper.jpg.b64"
    ]
   }
  ]
