@@ -1,0 +1,16 @@
+/* Guides crisp theme — matches studio v3 */
+html.g-dark{color-scheme:dark;--paper:#0b0f19;--text:#ffffff;--muted:#cbd8ec;--pop:#ffb020;--edge:#2b3a57;--tile:#131c30;--action:#ffb020;--contrast:#141000;--tint:#131c30}
+html.g-light{color-scheme:light;--paper:#ffffff;--text:#0f172a;--muted:#334155;--pop:#c81e3a;--edge:#c3cede;--tile:#f8fafc;--action:#c81e3a;--contrast:#ffffff;--tint:#f1f5f9}
+body.g-page{background:var(--paper);color:var(--text)}
+.g-nav{border-bottom:2px solid var(--edge)}
+.g-box,.g-card{border:1.5px solid var(--edge)}
+.g-picture img{filter:none}
+:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+.studio-guide{max-width:1180px;margin:0 auto;padding:8px 0 48px}
+.studio-guide h2{font-size:28px;margin:28px 0 8px;color:var(--text)}
+.studio-guide p{color:var(--muted);line-height:1.65;max-width:78ch}
+.studio-guide .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.studio-guide .card{background:var(--tile);border:1.5px solid var(--edge);border-top:4px solid #ffb020;border-radius:14px;padding:18px}
+.studio-guide .card b{display:block;font-size:17px;color:var(--text);margin-bottom:6px}
+.studio-guide .card p{font-size:14px;margin:0}
+.studio-guide a.go{display:inline-block;margin-top:12px;font-weight:700;color:var(--pop)}
