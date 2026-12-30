@@ -1,0 +1,128 @@
+/* Explainer Video Studio by Sushil Kumar Sah — ONE design system for every page.
+   Loaded last on homepage, guides (EN/zh), resources and MCP so switching
+   Videos / Thumbnails / Studio Thumbs / Skills / Guides never changes UI. */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ---- tokens: same values mapped onto every legacy variable system ---- */
+:root[data-theme="dark"],html.g-dark,html.ev{
+  color-scheme:dark;
+  --bg:#0b0f19;--bg-subtle:#0f1626;--card:#131c30;--card-hover:#18243d;
+  --seg-bg:#131c30;--seg-active:#ffb020;--border:#2b3a57;--border-hover:#ffb020;
+  --ring:rgba(255,176,32,.25);--fg:#ffffff;--fg-secondary:#d7e0f0;--fg-muted:#a8b6cc;
+  --primary-bg:#ffb020;--primary-fg:#141000;--dot:#ffb020;--hero-glow:none;
+  --paper:#0b0f19;--text:#ffffff;--muted:#cbd8ec;--pop:#ffb020;--edge:#2b3a57;
+  --tile:#131c30;--action:#ffb020;--contrast:#141000;--tint:#0f1626;
+  --ink:#ffffff;--soft:#cbd8ec;--line:#2b3a57;--brand:#ffb020;--wash:#131c30;--cta:#141000;--tag:#18243d;
+  --accent:#ffb020;--accent-2:#c81e3a;--accent-fg:#141000;
+}
+:root[data-theme="light"],html.g-light,html:not(.ev):not(.g-dark):not([data-theme="dark"]){
+  color-scheme:light;
+  --bg:#ffffff;--bg-subtle:#f1f5f9;--card:#ffffff;--card-hover:#f8fafc;
+  --seg-bg:#e8eef7;--seg-active:#c81e3a;--border:#c3cede;--border-hover:#c81e3a;
+  --ring:rgba(200,30,58,.18);--fg:#0f172a;--fg-secondary:#26344d;--fg-muted:#47597a;
+  --primary-bg:#c81e3a;--primary-fg:#ffffff;--dot:#c81e3a;--hero-glow:none;
+  --paper:#ffffff;--text:#0f172a;--muted:#334155;--pop:#c81e3a;--edge:#c3cede;
+  --tile:#f8fafc;--action:#c81e3a;--contrast:#ffffff;--tint:#f1f5f9;
+  --ink:#0f172a;--soft:#334155;--line:#c3cede;--brand:#c81e3a;--wash:#f1f5f9;--cta:#ffffff;--tag:#e8eef7;
+  --accent:#c81e3a;--accent-2:#c81e3a;--accent-fg:#ffffff;
+}
+/* guides/mcp pages carry no data-theme until unified.js runs; the inline
+   head snippet sets classes before paint, so no flash of another theme. */
+
+html{scroll-padding-top:84px}
+body,body.g-page{font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif!important;background:var(--bg);color:var(--fg)}
+h1,h2,h3,h4,.content-title,.g-title,.brand,.g-brand,.logo{font-family:"Space Grotesk",system-ui,sans-serif!important;letter-spacing:-.02em}
+button,input,select,textarea{font-family:inherit}
+code,pre,.g-code,.cli-code{font-family:"JetBrains Mono",ui-monospace,Consolas,monospace}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---- ONE header, identical markup/classes on every page ---- */
+.topbar-wrap{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:2px solid var(--border);backdrop-filter:none;-webkit-backdrop-filter:none}
+.topbar{max-width:1320px;margin:0 auto;height:62px;padding:0 28px;display:flex;align-items:center;gap:clamp(18px,3vw,44px)}
+.brand{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:700;color:var(--fg);text-decoration:none;white-space:nowrap}
+.brand-mark{width:28px;height:28px;flex:none;display:inline-flex;align-items:center;justify-content:center;background:#c81e3a!important;color:#fff!important;border-radius:9px!important;transform:none}
+.brand-tag{background:#ffb020;color:#141000;border-radius:999px;padding:2px 9px;font-weight:700;font-size:12px;white-space:nowrap}
+#media-tabs{display:flex;align-items:stretch;gap:clamp(12px,2vw,26px);height:100%;margin-right:auto;background:none;border:0;padding:0;border-radius:0}
+.media-tab{position:relative;display:inline-flex;align-items:center;gap:7px;border:0;background:none;padding:0 3px;cursor:pointer;color:var(--fg-muted);font-size:14px;font-weight:600;white-space:nowrap;text-decoration:none;min-height:42px}
+.media-tab svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round}
+.media-tab:hover,.media-tab.active{color:var(--fg)}
+.media-tab.active::after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;border-radius:4px 4px 0 0;background:var(--accent)}
+.nav-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.lang-select,.lang-link{height:38px;border:1.5px solid var(--border);border-radius:999px;background:var(--card);color:var(--fg);font-size:13px;font-weight:600;padding:0 12px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.icon-btn{width:38px;height:38px;border:1.5px solid var(--border);border-radius:999px;background:var(--card);color:var(--fg);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.gh-btn{height:38px;border:1.5px solid var(--border);border-radius:999px;background:var(--card);color:var(--fg);display:inline-flex;align-items:center;gap:7px;padding:0 14px;font-size:13px;font-weight:700;text-decoration:none}
+.lang-link:hover,.icon-btn:hover,.gh-btn:hover{border-color:var(--accent);color:var(--fg)}
+
+/* ---- one container width everywhere ---- */
+.hero,.workspace,.studio-sec,.ev-manual,.g-wrap,.g-article,.g-foot{max-width:1320px}
+body.g-page{padding:0}
+.g-wrap,.g-article,.ev-manual{padding-left:28px;padding-right:28px;margin-left:auto;margin-right:auto}
+main,footer{max-width:1320px}
+.ev-manual aside{top:86px}
+.ev-manual section{scroll-margin-top:84px}
+section[id]{scroll-margin-top:84px}
+
+/* ---- headings / kickers ---- */
+.studio-kicker,.g-eyebrow,.eyebrow{color:var(--accent)!important;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+.studio-sec h2,.content-title{font-size:clamp(28px,3.6vw,42px);color:var(--fg)}
+#hero-h1{font-weight:700}
+#hero-h1 em{color:var(--accent);font-style:normal;font-family:inherit}
+
+/* ---- cards, buttons, chips, search: one shape language ---- */
+.grid>*,.thumb-card,.skill-card,.make-card,.quick-card,.hero-stage-card,
+.g-box,.g-card .g-picture,.sg-card,.studio-guide .card,aside,.screen,table{
+  border-radius:16px!important;border:1.5px solid var(--border)!important;background:var(--card)}
+.make-card,.sg-card,.studio-guide .card{border-top:4px solid #ffb020!important}
+.grid>*:hover,.thumb-card:hover,.skill-card:hover{border-color:var(--accent)!important}
+.copy-btn,.g-clip button,.button,.g-cta{border-radius:999px!important;background:var(--accent-2)!important;color:#fff!important;font-weight:700;min-height:42px;border:0;cursor:pointer}
+:root[data-theme="dark"] .copy-btn,html.g-dark .copy-btn,html.ev .copy-btn{background:#c81e3a!important}
+.chip,.tag,.status-pill{border-radius:999px!important;border:1.5px solid var(--border)}
+.chip.on{background:#ffb020;color:#141000;border-color:#ffb020}
+.search-input,.skill-tools input{border-radius:12px!important;border:1.5px solid var(--border)!important;background:var(--card)!important;color:var(--fg)!important;min-height:46px}
+.g-picture,.scenes img{border-radius:16px}
+img{filter:none!important}
+
+/* ---- one footer ---- */
+.footer,.g-foot,body>footer{border-top:2px solid var(--border);background:var(--bg-subtle);color:var(--fg-secondary);
+  max-width:none;padding:26px 28px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;font-size:14px}
+.footer a,.g-foot a,body>footer a{color:var(--fg-secondary);text-decoration:none;font-weight:600}
+.footer a:hover,.g-foot a:hover,body>footer a:hover{color:var(--accent)}
+.u-foot-links{display:flex;flex-wrap:wrap;gap:18px}
+
+/* legacy guide/mcp bits brought into the same system */
+.g-nav{display:none!important} /* replaced by unified header via unified.js */
+.m-tabs a[aria-current]{color:var(--fg)}
+.ev-manual a:hover,.ev-manual a[aria-current],.ev-manual h2 span,.ev-manual nav span{color:var(--accent)}
+.methods :checked+span{color:var(--accent);border-color:currentColor}
+.scenes :checked+span img{border-color:var(--accent)}
+.scenes :checked+span:after{background:var(--accent);color:var(--accent-fg)}
+a{color:inherit}
+.g-link,.ev-manual .covers,.sg-card a.go,.studio-guide a.go{color:var(--accent)!important;font-weight:700}
+th,td{border-top:1px solid var(--border)}
+thead th{background:var(--bg-subtle);color:var(--fg-secondary)}
+
+@media(max-width:1100px){.brand-tag{display:none}}
+@media(max-width:900px){.brand>span:nth-child(2){display:none}}
+@media(max-width:740px){
+  html{scroll-padding-top:124px}
+  .topbar{flex-wrap:wrap;height:auto;padding:10px 16px 0;row-gap:0;gap:10px}
+  .brand>span:nth-child(2){display:inline;font-size:14px}
+  #media-tabs{order:3;width:100%;height:44px;justify-content:space-between;gap:4px;margin-right:0}
+  .media-tab{font-size:13px;min-height:44px}
+  .media-tab svg{display:none}
+  .gh-btn span{display:none}.gh-btn{padding:0 11px}
+  .g-wrap,.g-article,.ev-manual{padding-left:16px;padding-right:16px}
+  .studio-sec{padding-left:16px;padding-right:16px}
+}
+
+/* v5 fixes from screenshot QA */
+.ev-manual aside{background:none!important;border:0!important;padding:0!important;border-radius:0!important}
+.icon-btn{padding:0!important}
+.icon-btn svg{flex:none;width:15px;height:15px}
+.gh-btn span{display:inline}
+@media(max-width:740px){.gh-btn span{display:none}}
+
+.nav-actions .gh-btn{width:auto!important;height:38px!important;padding:0 14px!important;gap:7px!important;color:var(--fg)!important;background:var(--card)!important}
+.gh-btn span{position:static!important;visibility:visible!important;pointer-events:auto!important;background:none!important;color:inherit!important;padding:0!important;font-size:13px!important}
+.gh-btn svg{width:14px;height:14px}
+@media(max-width:740px){.nav-actions .gh-btn{padding:0 11px!important}.gh-btn span{display:none!important}}
