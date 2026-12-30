@@ -3,9 +3,9 @@
 ![AI Video Editor proof](images/ai-video-editor-proof.jpg)
 
 **Website:** https://sushil-viral-video-studio.pages.dev/#skills/ai-video-editor
-**Tested proof:** 1280×720, 49.0s, -13.96 LUFS, cut 57.6s → 49.0s
-(retake + silence + dead air removed), graphics illustrating words.
-Stock + directed TTS, no lip-sync, 720p proof.
+**Tested proof v2 (approved):** 1920×1080, 43.5s, -13.98 LUFS, Kokoro
+Heart+Bella warm teacher, cut 49.84s → 43.5s (retake + silence + dead
+air removed), graphics illustrating words. Stock + directed TTS, no lip-sync.
 
 ## Layout spec (1920×1080 or 1280×720)
 

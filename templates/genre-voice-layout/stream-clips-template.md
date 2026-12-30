@@ -3,8 +3,10 @@
 ![Stream Clips proof](images/stream-clips-proof.jpg)
 
 **Website:** https://sushil-viral-video-studio.pages.dev/#skills/stream-clips
-**Tested proof:** 1080×1920, 34.1s, -13.73 LUFS, real facecam + gameplay,
-seam headline/captions, hook in first 2s. Stock + directed TTS, no lip-sync.
+**Tested proof v2 (approved):** 1080×1920, 32.3s, -14.02 LUFS, Kokoro
+Fenrir+Puck energetic male streamer arc, real facecam + gameplay, seam
+headline/captions, hook in first 2s. Stock + directed TTS, no lip-sync.
+Fine-tune carried: level=false, cap shout +4.5dB, rotate blend next series.
 
 ## Layout spec (1080×1920)
 
