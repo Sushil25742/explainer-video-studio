@@ -2,7 +2,7 @@
 
 **🇺🇸 EN** · [🇨🇳 简中](docs/i18n/README.zh-CN.md) · [🇯🇵 日本語](docs/i18n/README.ja.md) · [🇰🇷 한국어](docs/i18n/README.ko.md) · [🇫🇷 FR](docs/i18n/README.fr.md) · [🇧🇷 PT-BR](docs/i18n/README.pt-BR.md) · [🇹🇷 TR](docs/i18n/README.tr.md) · [🇮🇩 ID](docs/i18n/README.id.md) · [🇪🇸 ES](docs/i18n/README.es.md)
 
-# Explainer Video Studio
+# Viral Video Studio
 
 <p align="center"><b>By Sushil Kumar Sah</b></p>
 
@@ -27,20 +27,20 @@
 <br/>
 
 <a href="https://sushil-explainer-video-studio.pages.dev/">
-  <img src="https://sushil-explainer-video-studio.pages.dev/readme/trailer-hero.webp" width="100%" alt="Explainer Video Studio — Official Launch Trailer" />
+  <img src="https://sushil-explainer-video-studio.pages.dev/readme/trailer-hero.webp" width="100%" alt="Viral Video Studio — Official Launch Trailer" />
 </a>
 
 </div>
 
 ---
 
-## Why Explainer Video Studio?
+## Why Viral Video Studio?
 
 | Approach | Text & Data Accuracy | Cost per Video | Effort & Style Library |
 | :--- | :--- | :--- | :--- |
 | **AI Video Models** (Sora / Runway / Kling) | Garbled text, hallucinated numbers & charts | $5 – $30 / video (gacha retries) | Unpredictable look; changing 1 word means re-rolling |
 | **Coding from Scratch** (Remotion / Manim) | Crisp programmatic text | $0 | Hours of manual scene & camera scaffolding |
-| **Explainer Video Studio (This Skill)** | **Crisp 1080p 3D & Canvas + auto overlap QA** | **$0 API bills** | **1 prompt picks from 100+ battle-tested YouTube channel styles** |
+| **Viral Video Studio (This Skill)** | **Crisp 1080p 3D & Canvas + auto overlap QA** | **$0 API bills** | **1 prompt picks from 100+ battle-tested YouTube channel styles** |
 
 ---
 
@@ -174,7 +174,7 @@ git clone https://github.com/Sushil25742/explainer-video-studio.git
 cd explainer-video-studio
 npm install
 
-# Google Antigravity (loads Skill + Explainer Studio side-pane + director agent)
+# Google Antigravity (loads Skill + Viral Studio side-pane + director agent)
 agy plugin install .
 
 # Claude Code

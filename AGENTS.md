@@ -1,6 +1,6 @@
-# Explainer Video Studio (`Sushil25742/explainer-video-studio`) — Agent Guide
+# Viral Video Studio (`Sushil25742/explainer-video-studio`) — Agent Guide
 
-Welcome! This repository is an open-source (MIT) pure-code motion graphics & YouTube explainer video studio for AI coding agents (**Google Antigravity**, **Claude Code**, **OpenAI Codex**, **Cursor**, and **Gemini CLI**).
+Welcome! This repository is an open-source (MIT) pure-code motion graphics & YouTube viral video studio for AI coding agents (**Google Antigravity**, **Claude Code**, **OpenAI Codex**, **Cursor**, and **Gemini CLI**).
 
 ## Key Entry Points
 - **Main Skill Workflow**: [`skills/explainer-video-studio/SKILL.md`](skills/explainer-video-studio/SKILL.md)
