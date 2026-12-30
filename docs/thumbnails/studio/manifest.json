@@ -1,0 +1,198 @@
+[
+  {
+    "file": "01-news-report.jpg",
+    "name": "News Report Lower-Third",
+    "format": "9:16",
+    "hook": "THE STRAIT IS CLOSING",
+    "recipe": "Vertical 9:16 news thumbnail: full-bleed real photo of a cargo ship in a narrow strait at golden hour, red LIVE tag top-left, huge white/black-outline hook 'THE STRAIT IS CLOSING' with the last line in yellow, dark navy lower-third bar with a red edge stripe carrying a white sub-headline and pale-blue question line. Keep the bottom 12% free of text."
+  },
+  {
+    "file": "02-magazine-cover.jpg",
+    "name": "Magazine Cover",
+    "format": "9:16",
+    "hook": "ROME, REBUILT IN MINUTES",
+    "recipe": "Vertical 9:16 magazine cover: real photo of a marble temple on a hill filling the frame, big serif masthead 'EXPLAINED' across the top with a thin white rule, small yellow HISTORY tag, cover line 'ROME, REBUILT IN MINUTES' bottom-left in white/yellow, one-line contents strip above the bottom safe zone. No channel logos."
+  },
+  {
+    "file": "03-giant-number.jpg",
+    "name": "Giant Number",
+    "format": "16:9",
+    "hook": "5CM TOPPLES ALL OF IT",
+    "recipe": "Horizontal 16:9: real photo of giant red domino towers toppling under a blue sky, one enormous yellow condensed numeral '5' dominating the left third with black outline, hook 'CM TOPPLES ALL OF IT' beneath it, small tilted red sticker top-right. Photo stays dominant; number reads at tiny size."
+  },
+  {
+    "file": "04-diagonal-split.jpg",
+    "name": "Diagonal Split",
+    "format": "9:16",
+    "hook": "SPEED VS CONTROL",
+    "recipe": "Vertical 9:16 diagonal split: real F1 cars photo on top, real football pitch photo below, separated by a bold white/yellow diagonal slash. Hook 'SPEED VS CONTROL' top-left (second line cyan), red 'WHO WINS?' pill near the bottom above the safe zone."
+  },
+  {
+    "file": "05-dark-cinematic.jpg",
+    "name": "Dark Cinematic",
+    "format": "16:9",
+    "hook": "GRAVITY, UP CLOSE",
+    "recipe": "Horizontal 16:9 dark cinematic frame: real black-hole accretion-disc photo filling the frame, black letterbox bars top and bottom, elegant cream serif hook 'GRAVITY, UP CLOSE' left of centre, thin orange rule and letter-spaced subtitle. No bright banners; mood over shouting."
+  },
+  {
+    "file": "06-cream-editorial.jpg",
+    "name": "Cream Editorial",
+    "format": "9:16",
+    "hook": "A LETTER TO TOMORROW",
+    "recipe": "Vertical 9:16 cream editorial: real photo of an aged journal page with a fern leaf filling the top two-thirds, warm cream panel below with small letter-spaced kicker, dark serif hook 'A LETTER TO TOMORROW' and a short terracotta rule. Calm, print-magazine feel; bottom 12% clear."
+  },
+  {
+    "file": "07-red-breaking-banner.jpg",
+    "name": "Red Breaking Banner",
+    "format": "9:16",
+    "hook": "PLANE VANISHES FROM RADAR",
+    "recipe": "Vertical 9:16 breaking-news style: real photo of a jet above clouds, solid red BREAKING banner across the very top, huge hook 'PLANE VANISHES FROM RADAR' lower third in white/yellow over a dark gradient, small navy time-stamp tag beneath. Bottom 12% kept clear."
+  },
+  {
+    "file": "08-yellow-poster.jpg",
+    "name": "Yellow Poster",
+    "format": "9:16",
+    "hook": "PRESS IT. SEE MAGIC.",
+    "recipe": "Vertical 9:16 yellow poster: bold comic-style real artwork of a finger pressing a giant red key, thick yellow frame border, hook 'PRESS IT. SEE MAGIC.' top-left in white/yellow with heavy black outline, tilted black 'ONE KEY' sticker lower right. Loud, simple, readable at a glance."
+  },
+  {
+    "file": "09-before-after-split.jpg",
+    "name": "Before / After Split",
+    "format": "16:9",
+    "hook": "THE PORT THAT MOVED INLAND",
+    "recipe": "Horizontal 16:9 before/after: real satellite-style map photos of the same coastline then and now, split down the middle with a white divider and round slider handle, BEFORE/AFTER tags in opposite corners, hook 'THE PORT THAT MOVED INLAND' bottom-left."
+  },
+  {
+    "file": "10-face-topic-object.jpg",
+    "name": "Face + Topic Object",
+    "format": "9:16",
+    "hook": "ONE BET. TOTAL RUIN.",
+    "recipe": "Vertical 9:16 face-led thumbnail: large expressive face filling the right side of a real illustrated photo, hook 'ONE BET. TOTAL RUIN.' top-left in white/red, circular yellow-ringed inset of stacked coins as the topic object lower right, red tag bottom-left. Bottom 12% clear."
+  },
+  {
+    "file": "11-newspaper-halftone.jpg",
+    "name": "Newspaper Halftone",
+    "format": "16:9",
+    "hook": "THE CITY THAT GREW UP",
+    "recipe": "Horizontal 16:9 newspaper style: real city-tower photo converted to warm halftone newsprint with visible dot screen, cream masthead band 'THE DAILY EXPLAINER' in serif with double rules, cream headline box bottom-left with serif hook 'THE CITY THAT GREW UP' and a small standfirst."
+  },
+  {
+    "file": "12-neon-night.jpg",
+    "name": "Neon Night",
+    "format": "9:16",
+    "hook": "THE CITY NEVER SLEEPS",
+    "recipe": "Vertical 9:16 neon night: real night-city photo with glowing cyan/magenta light trails, hook 'THE CITY NEVER SLEEPS' in white with cyan/magenta neon glow, small dark time tag '2:47 AM'. Dark photo dominates; bottom 12% clear."
+  },
+  {
+    "file": "13-minimal-white.jpg",
+    "name": "Minimal White",
+    "format": "16:9",
+    "hook": "ONE LAPTOP. INFINITE FILMS.",
+    "recipe": "Horizontal 16:9 minimal white: real product photo of a slim laptop on a clean off-white background, lots of negative space, plain black hook 'ONE LAPTOP. INFINITE FILMS.' top-left, one blue rule and a quiet grey sub-line. No banners, no glow."
+  },
+  {
+    "file": "14-torn-paper-collage.jpg",
+    "name": "Torn-Paper Collage",
+    "format": "9:16",
+    "hook": "HISTORY, TORN APART",
+    "recipe": "Vertical 9:16 torn-paper collage: real vintage map photo as the base, two tilted paper-bordered photo scraps (aged journal, mask still-life) pasted over it with soft shadows, torn cream paper strip across the top carrying serif hook 'HISTORY, TORN APART'. Bottom 12% clear."
+  },
+  {
+    "file": "15-polaroid-stack.jpg",
+    "name": "Polaroid Stack",
+    "format": "9:16",
+    "hook": "THREE PHOTOS. ONE LIE.",
+    "recipe": "Vertical 9:16 polaroid stack: three white-bordered instant-photo prints (temple, cargo ship, mask) tilted and overlapping on a blurred real corkboard photo, hook 'THREE PHOTOS. ONE LIE.' top-left in white/yellow. Bottom 12% clear."
+  },
+  {
+    "file": "16-map-pin-travel.jpg",
+    "name": "Map-Pin Travel",
+    "format": "9:16",
+    "hook": "PINNED: THE HIDDEN BORDER",
+    "recipe": "Vertical 9:16 map-pin travel: real world-map photo filling the frame, big red location pin upper right, white dashed route curving up to it, hook 'PINNED: THE HIDDEN BORDER' top-left, navy 'YOU ARE HERE' pill low-left above the safe zone."
+  },
+  {
+    "file": "17-chalkboard-lesson.jpg",
+    "name": "Chalkboard Lesson",
+    "format": "16:9",
+    "hook": "GRAVITY IN ONE LESSON",
+    "recipe": "Horizontal 16:9 chalkboard lesson: dark green chalkboard texture with chalk dust and a wooden frame line, chalk-white hook 'GRAVITY IN ONE LESSON', hand-written formulas and chalk arrow/circle doodles, one real apple-and-grid photo pinned on the right."
+  },
+  {
+    "file": "18-product-spotlight.jpg",
+    "name": "Product Spotlight",
+    "format": "9:16",
+    "hook": "IT FLOATS OFF SCREEN",
+    "recipe": "Vertical 9:16 product spotlight: real phone product photo under a soft spotlight cone with dark vignette, hook 'IT FLOATS OFF SCREEN' top-left in white/orange, orange NEW badge lower right, navy tag bottom-left. Bottom 12% clear."
+  },
+  {
+    "file": "19-podcast-mic-close.jpg",
+    "name": "Podcast Mic Close-Up",
+    "format": "9:16",
+    "hook": "TWO VOICES. NO SCRIPT.",
+    "recipe": "Vertical 9:16 podcast close-up: oversized studio microphone with grille lines and shock-mount arc on the right over a blurred real night-city photo, cyan sound-wave bars lower left, hook 'TWO VOICES. NO SCRIPT.' top-left, red episode tag. Bottom 12% clear."
+  },
+  {
+    "file": "20-mountain-sunrise.jpg",
+    "name": "Mountain Sunrise Motivational",
+    "format": "9:16",
+    "hook": "CLIMB BEFORE THE SUN",
+    "recipe": "Vertical 9:16 motivational: real aerial mountain-and-water photo warmed with sunrise orange and a soft sun glow, hook 'CLIMB BEFORE THE SUN' lower third in white/gold over a dark gradient, one quiet sub-line beneath. Bottom 12% clear."
+  },
+  {
+    "file": "21-money-chart.jpg",
+    "name": "Money Chart",
+    "format": "16:9",
+    "hook": "COINS THAT COMPOUND",
+    "recipe": "Horizontal 16:9 money chart: real photo of rising coin stacks, bold green growth line with white nodes and arrow drawn across the stacks, hook 'COINS THAT COMPOUND' top-left, tilted green '+212%' tag top-right."
+  },
+  {
+    "file": "22-mystery-dossier.jpg",
+    "name": "Mystery Dossier",
+    "format": "16:9",
+    "hook": "75 MINUTES UNSEEN",
+    "recipe": "Horizontal 16:9 mystery dossier: real moody photo of a dark townhouse on the right, tan case-file folder panel on the left with CASE FILE tab, serif hook '75 MINUTES UNSEEN', redacted text bars, tilted red 'DO NOT OPEN' stamp and a red question-mark badge."
+  },
+  {
+    "file": "23-kids-rhyme-bright.jpg",
+    "name": "Kids Rhyme Bright",
+    "format": "9:16",
+    "hook": "ABC, SING WITH ME!",
+    "recipe": "Vertical 9:16 kids rhyme: rainbow bunting triangles across the top, real photo of giant colourful ABC toy blocks filling the middle band, sunny yellow panel below with bubbly multicolour hook 'ABC, SING WITH ME!' in white outlines. Bright and friendly; bottom 12% clear."
+  },
+  {
+    "file": "24-song-stage-lights.jpg",
+    "name": "Song-Video Stage Lights",
+    "format": "9:16",
+    "hook": "ONE SONG. FULL STADIUM.",
+    "recipe": "Vertical 9:16 song-video stage: real vinyl-record photo with rainbow sheen, three coloured stage-light beams and sparkle bokeh over it, hook 'ONE SONG. FULL STADIUM.' lower third in white/pink, red LIVE pill. Bottom 12% clear."
+  },
+  {
+    "file": "25-tutorial-screen-arrow.jpg",
+    "name": "Tutorial Screen + Arrow",
+    "format": "16:9",
+    "hook": "CLICK HERE. IT WORKS.",
+    "recipe": "Horizontal 16:9 tutorial: real screen-capture photo of an animation app filling the right side, big red circle around the key control with a thick red arrow pointing to it, yellow STEP 1 tag, hook 'CLICK HERE. IT WORKS.' bottom-left."
+  },
+  {
+    "file": "26-documentary-landscape.jpg",
+    "name": "Documentary Landscape Title",
+    "format": "16:9",
+    "hook": "THE LAST WILD COAST",
+    "recipe": "Horizontal 16:9 documentary title card: real aerial coast-and-ship photo with gentle vignette, small letter-spaced 'A DOCUMENTARY' kicker, centred cream serif title 'THE LAST WILD COAST' and a thin gold rule beneath. Quiet and cinematic."
+  },
+  {
+    "file": "27-sports-energy.jpg",
+    "name": "Sports Energy",
+    "format": "16:9",
+    "hook": "0.2 SECONDS FROM GLORY",
+    "recipe": "Horizontal 16:9 sports energy: real F1 cars photo at speed, white speed lines streaking across the top right, checkered-flag strip along the bottom, hook '0.2 SECONDS FROM GLORY' top-left in white/yellow."
+  },
+  {
+    "file": "28-finance-newspaper.jpg",
+    "name": "Finance Newspaper",
+    "format": "16:9",
+    "hook": "FOLLOW THE MONEY",
+    "recipe": "Horizontal 16:9 finance newspaper front page: cream newsprint, small section kicker, big dark-green serif headline 'FOLLOW THE MONEY' with a rule beneath, real banknote-eyes photo as the front-page picture, three grey text columns below and a tilted green market tag."
+  }
+]

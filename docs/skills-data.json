@@ -1,0 +1,354 @@
+[
+  {
+    "slug": "explainer-video",
+    "name": "Explainer Video",
+    "category": "Explainer",
+    "what": "Faceless explainer videos, vertical Shorts and thumbnail/cover designs from 133 deterministic Three.js/Canvas templates that reframe for 16:9 and 9:16 in pure code.",
+    "cost": "Free · local",
+    "prompt": "Use the Explainer Video skill to make a 45-second faceless 9:16 explainer about how compound interest works, with a bold portrait-led cover and big readable captions."
+  },
+  {
+    "slug": "hyperframes",
+    "name": "HyperFrames",
+    "category": "Explainer",
+    "what": "MP4/WebM videos rendered frame-by-frame from HTML compositions with CSS styling and GSAP timeline animation.",
+    "cost": "Free · local",
+    "prompt": "Use the HyperFrames skill to make a 30-second product explainer video from an HTML composition, with a defined visual identity and scene-by-scene GSAP animation."
+  },
+  {
+    "slug": "history-documentary",
+    "name": "History Documentary",
+    "category": "Explainer",
+    "what": "Long-form history documentary episodes in 10+10+10 minute parts with real evidence images, exact word-to-visual sync, animated maps and a proof segment first.",
+    "cost": "Free",
+    "prompt": "Use the History Documentary skill to make a 1-minute proof cut of a History of Nepal episode with real evidence images, an animated map and word-synced narration."
+  },
+  {
+    "slug": "open-montage",
+    "name": "OpenMontage",
+    "category": "Explainer",
+    "what": "Script-to-video production plans and pipelines for animated explainers, avatars, documentaries, clips and localisation.",
+    "cost": "Free planning · providers may cost",
+    "prompt": "Use the OpenMontage skill to make a full production plan for a 3-minute animated explainer, with script, shot list, pipeline choice and a cost check before any provider is used."
+  },
+  {
+    "slug": "video_thumbnail_batch_testing",
+    "name": "Video Thumbnail Batch Testing",
+    "category": "Thumbnails",
+    "what": "A whole batch of distinct thumbnails at once, each with a different composition family, layout, face scale and hook so no two share a silhouette.",
+    "cost": "Free",
+    "prompt": "Use the Video Thumbnail Batch Testing skill to make seven distinct thumbnails for my next seven Shorts, each with a different layout, topic image, complete face and a few bold hook words."
+  },
+  {
+    "slug": "acestep-thumbnail",
+    "name": "ACE-Step Thumbnail",
+    "category": "Thumbnails",
+    "what": "Song cover and music-video thumbnail/background images generated with the Gemini image API.",
+    "cost": "API key needed",
+    "prompt": "Use the ACE-Step Thumbnail skill to make a square song cover and a 16:9 music-video background for a Nepali pop track about a mountain sunrise."
+  },
+  {
+    "slug": "ffmpeg-skill",
+    "name": "FFmpeg",
+    "category": "Editing & Captions",
+    "what": "One-command video and audio edits — cut, join, crossfade, face-following 9:16 reframe, captions, loudness, noise removal, GIFs and thumbnails — that check their own result.",
+    "cost": "Free · local",
+    "prompt": "Use the FFmpeg skill to make a vertical 9:16 short from my talking-head clip, following my face, with burned captions and loudness set to -14 LUFS."
+  },
+  {
+    "slug": "video-edit",
+    "name": "Video Edit",
+    "category": "Editing & Captions",
+    "what": "Local FFmpeg edits: trim, concatenate, resize for social platforms, change speed, overlay, extract or replace audio, compress and convert formats.",
+    "cost": "Free · local",
+    "prompt": "Use the Video Edit skill to make one joined, compressed 1080x1920 MP4 from my three clips, trimmed to the best 40 seconds with the original audio kept."
+  },
+  {
+    "slug": "viral-clip-finder",
+    "name": "Viral Clip Finder",
+    "category": "Editing & Captions",
+    "what": "A scored shortlist of the top five standalone 30–45 second vertical-short moments from a long video, ranked on hook, emotion, shareability and completeness.",
+    "cost": "Free · local",
+    "prompt": "Use the Viral Clip Finder skill to make a scored top-five shortlist of 30–45 second clip windows from this podcast episode, rejecting flat moments with no emotional payoff."
+  },
+  {
+    "slug": "remotion-captions",
+    "name": "Remotion Captions",
+    "category": "Editing & Captions",
+    "what": "Styled, timed captions inside Remotion videos, processed as caption JSON and previewed in Remotion Studio.",
+    "cost": "Free · local",
+    "prompt": "Use the Remotion Captions skill to make word-timed, styled captions for my Remotion Short, with the active word highlighted and safe margins for vertical video."
+  },
+  {
+    "slug": "video-use",
+    "name": "Video Use",
+    "category": "Editing & Captions",
+    "what": "Conversational edits of talking heads, tutorials, travel and interviews — transcribe, cut on word boundaries, colour grade, add overlay animation and burn subtitles.",
+    "cost": "API key needed",
+    "prompt": "Use the Video Use skill to make a tight 3-minute tutorial cut from my raw recording: transcribe it first, show me the cut plan, then grade it and burn in subtitles."
+  },
+  {
+    "slug": "remotion",
+    "name": "Remotion",
+    "category": "Motion & Remotion",
+    "what": "Programmatic videos built as React compositions, routed to the right Remotion sub-skill for creating, markup, elements and rendering.",
+    "cost": "Free · local",
+    "prompt": "Use the Remotion skill to make a 20-second animated chart video in React, with bars growing in sequence and a clean title and end card."
+  },
+  {
+    "slug": "remotion-maps",
+    "name": "Remotion Maps",
+    "category": "Motion & Remotion",
+    "what": "Animated map videos in Remotion that need no API key.",
+    "cost": "Free · local",
+    "prompt": "Use the Remotion Maps skill to make a 15-second animated route map from Kathmandu to Pokhara with a moving marker and place labels."
+  },
+  {
+    "slug": "acestep-simplemv",
+    "name": "ACE-Step SimpleMV",
+    "category": "Motion & Remotion",
+    "what": "Music videos rendered in Remotion from an audio file plus LRC/JSON lyrics, with waveform visualisation and synced lyric display.",
+    "cost": "Free · local",
+    "prompt": "Use the ACE-Step SimpleMV skill to make an MP4 music video from my song file and timed lyrics, with a waveform and lyrics synced line by line."
+  },
+  {
+    "slug": "slack-gif-creator",
+    "name": "Slack GIF Creator",
+    "category": "Motion & Remotion",
+    "what": "Animated GIFs optimised for Slack, sized for emoji (128x128) or messages (480x480) with validated frame rate, colours and file size.",
+    "cost": "Free · local",
+    "prompt": "Use the Slack GIF Creator skill to make a looping 128x128 emoji GIF of a bouncing coffee cup, under 3 seconds and optimised for Slack."
+  },
+  {
+    "slug": "ai-film-studio",
+    "name": "AI Film Studio",
+    "category": "Motion & Remotion",
+    "what": "AI film and anime work from 29 local tools: HTML-to-video, Manim math animation, 3D, editing, transcription, lip-sync, upscale, frame interpolation and photo-to-anime.",
+    "cost": "Free · local · GPU optional",
+    "prompt": "Use the AI Film Studio skill to make a 30-second Manim animation explaining the Pythagorean theorem, then verify the exported file before calling it done."
+  },
+  {
+    "slug": "ai-video-models-guide",
+    "name": "AI Video Models Guide",
+    "category": "AI Video Prompts",
+    "what": "A spec and pricing comparison for choosing between Muse Video 2, Kling, Seedance and other AI video models and estimating generation cost.",
+    "cost": "Free",
+    "prompt": "Use the AI Video Models Guide skill to make a side-by-side comparison of Muse Video 2, Kling and Seedance for a 10-second product clip, with estimated cost per model."
+  },
+  {
+    "slug": "muse-video-prompt-skill",
+    "name": "Muse Video Prompt",
+    "category": "AI Video Prompts",
+    "what": "Muse Video 2 prompts built on six-part single-take templates, with stitching and frame verification.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the Muse Video Prompt skill to make a six-part single-take Muse Video 2 prompt for a barista pouring latte art, with camera, sound and dialogue specified."
+  },
+  {
+    "slug": "muse-video-prompts-hub",
+    "name": "Muse Video Prompts Hub",
+    "category": "AI Video Prompts",
+    "what": "Muse Video 2.0 and 1.0 prompts adapted from a searchable, multilingual gallery of 137 prompts with example clips.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the Muse Video Prompts Hub skill to make three Muse Video 2 prompt options for a travel reel, adapted from gallery patterns in the travel category."
+  },
+  {
+    "slug": "muse-video-2-movie-engine",
+    "name": "Muse Video 2 Movie Engine",
+    "category": "AI Video Prompts",
+    "what": "Realistic, film-style Muse Video 2 prompts drawn from a 1,468-prompt database with realism pattern analysis.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the Muse Video 2 Movie Engine skill to make a realistic cinematic Muse Video 2 prompt for a night-market scene, using its realism patterns for light and camera movement."
+  },
+  {
+    "slug": "awesome-muse-video-2",
+    "name": "Awesome Muse Video 2",
+    "category": "AI Video Prompts",
+    "what": "Muse Video 2 prompts adapted from a community gallery covering UGC, acting, short films and continuations.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the Awesome Muse Video 2 skill to make a UGC-style Muse Video 2 prompt for an unboxing video, adapted from a community template in my own wording."
+  },
+  {
+    "slug": "awesome-muse-video-2-demos",
+    "name": "Awesome Muse Video 2 Demos",
+    "category": "AI Video Prompts",
+    "what": "Muse Video 2 prompts based on a demo gallery of 874 examples and 48 full prompts across 12 scenes in 11 languages.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the Awesome Muse Video 2 Demos skill to make a Muse Video 2 prompt for a cooking scene, following the structure of a full demo prompt from the gallery."
+  },
+  {
+    "slug": "awesome-muse-video-2-videos",
+    "name": "Awesome Muse Video 2 Videos",
+    "category": "AI Video Prompts",
+    "what": "Music-video, one-take and reference-to-video Muse Video 2 prompts adapted from a creator-video and prompt collection.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the Awesome Muse Video 2 Videos skill to make a one-take music-video prompt for Muse Video 2, with the camera move and beat cues written out."
+  },
+  {
+    "slug": "muse-realism-studio",
+    "name": "Muse Realism Studio",
+    "category": "AI Video Prompts",
+    "what": "Photorealistic, phone-shot Muse Video 2 prompts with a real-person, everyday-light look instead of studio polish, for UGC and testimonials.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the Muse Realism Studio skill to make a photorealistic phone-shot Muse Video 2 prompt of a shopkeeper giving a testimonial in natural daylight."
+  },
+  {
+    "slug": "muse-tiktok-skill",
+    "name": "Muse TikTok Skill",
+    "category": "AI Video Prompts",
+    "what": "TikTok Shop and Douyin e-commerce Muse Video 2 prompts built from a product photo and listing, with platform and ad-law compliance.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the Muse TikTok Skill skill to make a TikTok Shop product-selling prompt from my product photo and listing, with compliant claims and a clear call to action."
+  },
+  {
+    "slug": "ai-short-drama-prompts-benchmark",
+    "name": "AI Short Drama Prompts Benchmark",
+    "category": "AI Video Prompts",
+    "what": "Short-drama storyboard prompts plus AI video/image model benchmark and pricing data for planning episodes and comparing model costs.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the AI Short Drama Prompts Benchmark skill to make a storyboard prompt set for a 60-second short-drama episode and estimate its generation cost per model."
+  },
+  {
+    "slug": "apimodels-muse-video-2-prompts",
+    "name": "APIMODELS Muse Video 2 Prompts",
+    "category": "AI Video Prompts",
+    "what": "Muse Video 2 prompts adapted from 339 prompt cases with a capability benchmark against Kling and Seedance.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the APIMODELS Muse Video 2 Prompts skill to make a Muse Video 2 prompt for a drone-style city flyover, adapted from a matching case in the collection."
+  },
+  {
+    "slug": "axelulu-muse-video-2-prompts",
+    "name": "Axelulu Muse Video 2 Prompts",
+    "category": "AI Video Prompts",
+    "what": "Short Muse Video 2 clips with spoken dialogue, sound and camera direction, from 16 copy-ready prompts and 7 tested examples.",
+    "cost": "Free prompts · paid render",
+    "prompt": "Use the Axelulu Muse Video 2 Prompts skill to make a 10-second Muse Video 2 prompt with a spoken line, sound design and camera direction for a comedy skit."
+  },
+  {
+    "slug": "audio-design",
+    "name": "Audio Design",
+    "category": "Audio & Voice",
+    "what": "A clean video/game mix: bus layout, loudness and decibel levels, music ducked under dialogue, adaptive music and varied sound effects.",
+    "cost": "Free",
+    "prompt": "Use the Audio Design skill to make a mix plan for my explainer video, with music ducked under the voice, loudness targets and no clipping or pumping."
+  },
+  {
+    "slug": "video_audio_quality_check",
+    "name": "Video Audio Quality Check",
+    "category": "Audio & Voice",
+    "what": "A measured quality check of the exported file itself — audio stream present for the full duration, levels checked and silent stretches flagged as failed renders.",
+    "cost": "Free · local",
+    "prompt": "Use the Video Audio Quality Check skill to make a pass/fail audio report on my exported MP4, measuring loudness and flagging any silent stretches."
+  },
+  {
+    "slug": "acestep-acestep",
+    "name": "ACE-Step",
+    "category": "Audio & Voice",
+    "what": "Generated, edited and remixed songs via the ACE-Step music API: text-to-music, lyrics generation, audio continuation and repainting.",
+    "cost": "API key needed",
+    "prompt": "Use the ACE-Step skill to make a 60-second upbeat pop song from my lyrics, with duration, BPM and key set, ready to pair with a lyric video."
+  },
+  {
+    "slug": "comfyui-muse-video-2",
+    "name": "ComfyUI Muse Video 2",
+    "category": "Workflows",
+    "what": "ComfyUI workflows that call Muse Video 2 and Muse Image 2 through a paid API instead of running the model locally.",
+    "cost": "Paid API key",
+    "prompt": "Use the ComfyUI Muse Video 2 skill to make a ComfyUI workflow plan for text-to-video generation, with node layout, inputs and per-second cost estimated first."
+  },
+  {
+    "slug": "genmagic-comfyui-video-workflows",
+    "name": "GenMagic ComfyUI Video Workflows",
+    "category": "Workflows",
+    "what": "ComfyUI AI-video workflows for Muse Video 2 and other video models, ready to plan or import.",
+    "cost": "Paid API key",
+    "prompt": "Use the GenMagic ComfyUI Video Workflows skill to make an import-ready ComfyUI workflow plan for batch product videos, with the paid generation steps marked."
+  },
+  {
+    "slug": "genmagic-dify-video-workflows",
+    "name": "GenMagic Dify Video Workflows",
+    "category": "Workflows",
+    "what": "Dify workflow templates and an OpenAPI spec for Muse Video 2 and other video/image models, for batch generation automation.",
+    "cost": "Paid API key",
+    "prompt": "Use the GenMagic Dify Video Workflows skill to make a Dify batch-generation workflow design that turns a list of prompts into finished clips."
+  },
+  {
+    "slug": "genmagic-make-video-blueprints",
+    "name": "GenMagic Make Video Blueprints",
+    "category": "Workflows",
+    "what": "Make.com blueprints for Muse Video 2 batch video automation across connected apps.",
+    "cost": "Paid API key",
+    "prompt": "Use the GenMagic Make Video Blueprints skill to make a Make.com blueprint plan that generates a video whenever a new row is added to my content sheet."
+  },
+  {
+    "slug": "genmagic-n8n-video-workflows",
+    "name": "GenMagic n8n Video Workflows",
+    "category": "Workflows",
+    "what": "Nine n8n AI-video workflow templates, including Muse Video 2 batch UGC reels, with async polling and cost logging.",
+    "cost": "Paid API key",
+    "prompt": "Use the GenMagic n8n Video Workflows skill to make an n8n workflow design for batch UGC reels, with polling for finished renders and a cost log."
+  },
+  {
+    "slug": "open-video-ads",
+    "name": "Open Video Ads",
+    "category": "Workflows",
+    "what": "A studio and CLI flow that turns a product URL into a native-audio Muse Video 2 or Seedance video ad, with storyboard steps.",
+    "cost": "Paid API key · demo free",
+    "prompt": "Use the Open Video Ads skill to make a product-ad storyboard and render plan from my product page, starting with the zero-key demo mode."
+  },
+  {
+    "slug": "beatapi-muse-video-2-api",
+    "name": "BeatAPI Muse Video 2 API",
+    "category": "Workflows",
+    "what": "Python, Node and cURL integration code for Muse Video 2 and Muse Image 2 generation through a paid API.",
+    "cost": "Paid API key",
+    "prompt": "Use the BeatAPI Muse Video 2 API skill to make a Python script that submits a text-to-video job, polls for the result and logs the cost."
+  },
+  {
+    "slug": "brioi-skills",
+    "name": "Brioi",
+    "category": "Workflows",
+    "what": "Generation workflows and prompts across Muse Video/Image 2.0, Seedance, Kling and Nano Banana, from a set of 16 agent skills plus a CLI reference.",
+    "cost": "Paid API key",
+    "prompt": "Use the Brioi skill to make a generation workflow that drafts the prompt in one model and renders the final clip in another, with costs compared."
+  },
+  {
+    "slug": "loopling-ai-muse-video-2-api",
+    "name": "Loopling AI Muse Video 2 API",
+    "category": "Workflows",
+    "what": "REST API integration for Muse Video 2 text, image and reference-to-video with sound, with per-clip price checking.",
+    "cost": "Paid API key",
+    "prompt": "Use the Loopling AI Muse Video 2 API skill to make a reference-to-video request example with sound, plus a per-clip cost estimate before I commit."
+  },
+  {
+    "slug": "poyoapi-muse-video-2-api",
+    "name": "PoYo Muse Video 2 API",
+    "category": "Workflows",
+    "what": "cURL, Node and Python payloads for Muse Video 2 text, image, reference and video-to-video generation through a reseller API.",
+    "cost": "Paid API key",
+    "prompt": "Use the PoYo Muse Video 2 API skill to make a video-to-video payload example that restyles my existing clip, with all required fields filled in."
+  },
+  {
+    "slug": "muse-video-api",
+    "name": "Muse Video API",
+    "category": "Workflows",
+    "what": "Muse Video 2 API examples in Python, JavaScript and curl for text, image and reference-to-video, plus edit and extend, via a reseller.",
+    "cost": "Paid API key",
+    "prompt": "Use the Muse Video API skill to make an image-to-video example that animates my product photo, then extends the clip by a few seconds."
+  },
+  {
+    "slug": "comfyui-loopling-video",
+    "name": "ComfyUI Loopling Video",
+    "category": "Workflows",
+    "what": "ComfyUI nodes for Muse Video 2 and other video models through one paid API key, covering text, frame and reference-to-video, edit and extend.",
+    "cost": "Paid API key",
+    "prompt": "Use the ComfyUI Loopling Video skill to make a ComfyUI node plan for frame-to-video generation with an edit-and-extend step."
+  },
+  {
+    "slug": "muse-video-2-mcp",
+    "name": "Muse Video 2 MCP",
+    "category": "Workflows",
+    "what": "An MCP server setup for Muse Video 2 and Image 2 with offline cost estimation, request validation and async polling.",
+    "cost": "Paid API key",
+    "prompt": "Use the Muse Video 2 MCP skill to make an MCP-based generation plan that validates my request and estimates the cost before anything is rendered."
+  }
+]
