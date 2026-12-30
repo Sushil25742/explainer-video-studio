@@ -1,0 +1,283 @@
+<!doctype html><html lang="zh-CN"><head><script>try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('evs-theme')||'dark';var r=document.documentElement;r.dataset.theme=t;r.classList.toggle('g-dark',t==='dark');r.classList.toggle('g-light',t==='light');r.classList.toggle('ev',t==='dark')}catch(e){}</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>声音与署名 | Viral Video Studio</title><meta name="description" content="Openverse 真实背景声、real-sound 方法、earshot 拟音与听觉 QA、每支视频署名。只走免费路线，$0。">
+<link rel="canonical" href="https://sushil-viral-video-studio.pages.dev/zh/sound/"><link rel="icon" href="../../logo.svg">
+<link rel="stylesheet" href="../../unified.css?v=2"><style>
+body{font-family:'Space Grotesk',system-ui,sans-serif;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+.kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;opacity:.75}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.05;margin:10px 0}
+.lede{font-size:18px;line-height:1.6;max-width:820px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:24px 0}
+.card{border:1px solid var(--border,#33415533);border-radius:16px;padding:18px;background:var(--surface,transparent)}
+.card h3{margin:0 0 8px}.card p{line-height:1.55}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th,td{border:1px solid var(--border,#33415533);padding:10px;text-align:left;vertical-align:top;line-height:1.45}
+code{font-family:'JetBrains Mono',monospace;font-size:.92em;word-break:break-word}
+pre{white-space:pre-wrap;word-break:break-word;border:1px solid var(--border,#33415533);border-radius:12px;padding:16px;max-height:420px;overflow:auto;font-size:13.5px;line-height:1.55}
+button.copy{cursor:pointer;border:0;border-radius:999px;padding:10px 18px;font-weight:700;background:#f59e0b;color:#111}
+video{width:100%;border-radius:16px;background:#000}
+.badge{display:inline-block;border:1px solid currentColor;border-radius:999px;padding:2px 10px;font-size:12px;margin-right:6px}
+details{margin:14px 0}summary{cursor:pointer;font-weight:700;font-size:18px;padding:8px 0}
+ol.steps li{margin:6px 0;line-height:1.55}
+</style></head><body>
+
+<main class="wrap">
+<p class="kicker">Viral Video Studio · 声音流水线</p>
+<h1>声音与署名</h1>
+<p class="lede"><b>只走免费路线——开源/本地、$0、Openverse CC0/CC BY、earshot/real-sound、免费技能。</b>
+从这条流水线发布的每支视频都带 Openverse 真实背景声、需要时刻的 earshot 拟音、earshot 听觉 QA、
+-14 LUFS 母带和保存好的署名文件。无付费 API、无额度、无密钥。</p>
+
+<h2>先看证明：听一听</h2>
+<p>24 秒证明视频，100% 免费路线制作（$0）：Openverse 真实雨声 + 电影氛围 + 真实钟声，实测母带 <b>-14.15 LUFS</b>，真峰值 -1.27 dBTP。配音版本等待 Sushil 批准。这是待批准的证明——整个目录还没有重做。</p>
+<video controls preload="metadata" src="../../sound-proof/viral-sound-proof-24s.mp4"></video>
+
+<p><b>如实说明限制：</b>earshot 代码已检查（MIT，github.com/leonxlnx/earshot），但这个证明没有运行它——
+安全检查标记了该仓库内容，需要 Sushil 明确同意后才能运行，且其听觉模型约 1.1 GB 下载。
+所以本证明用 Openverse 真实钟声录音做拟音，只做响度测量 QA。不声称任何 earshot 读数。</p>
+
+<div class="grid">
+<div class="card"><h3>1 · Openverse 背景声</h3><p>背景声、氛围和音乐的第一来源。
+按氛围/场景搜索——悬疑、战争、悲伤、崇敬、胜利、惊奇、自然、人群、寺庙、雨、风——
+许可证只选 <b>CC0 / 公共领域 / CC BY</b>。在原始来源页面核对许可证；商用绝不用 NC/ND/不明许可证。
+只从 Openverse 给出的原始来源链接下载，验证可播放，干净地剪切/淡入淡出/循环。
+技能：<a href="../../#skills/openverse-sound">Openverse Sound</a>。</p></div>
+<div class="card"><h3>2 · Real Sound 方法</h3><p>只用<b>真实授权录音</b>做配乐：
+先写声音清单（什么声音、第几秒、为什么），许可证审计，确定性混音，压在配音下面，
+母带 <b>-14 LUFS</b>，署名文件。有真实录音时绝不用假的合成音乐垫底。
+技能：<a href="../../#skills/real-sound">Real Sound</a>（github.com/leonxlnx/earshot，skills/real-sound）。</p></div>
+<div class="card"><h3>3 · Earshot 拟音 + 听觉</h3><p>用代码做拟音/氛围/音效——脚步、寺庙钟声、门、水、金属、雨、风、人群、街道、战斗、UI——
+并在<b>交付前先听</b>：真实还是合成、是否同步、响度、最干净的时刻、A/B 对比，如实引用。
+限制：不做完整音乐、不做语音/歌唱。技能：<a href="../../#skills/earshot">Earshot</a>
+（Python 包从 GitHub 装进自己的 venv，绝不从 PyPI 装）。</p></div>
+</div>
+
+<h2>配音</h2><p>配音路线正在先与 Sushil 验证，批准后发布在这里。</p>
+<h2>每支视频署名</h2>
+<p>文件放在 <code>assets/audio/openverse/</code>、<code>assets/audio/earshot/</code>、<code>assets/audio/credits/</code>
+（每支视频一个署名文件）。证明视频署名：</p>
+<table><tr><th>曲目</th><th>创作者</th><th>许可证</th><th>来源</th></tr><tr><td><b>Rain Sound and Rainforest.mp3</b></td><td>INNORECORDS</td><td>CC0 1.0</td><td><a href="https://freesound.org/people/INNORECORDS/sounds/457447">原始来源</a><br><a href="https://openverse.org/audio/9df463a7-c243-4e7d-9251-20ca3b8f8cce">Openverse</a></td></tr><tr><td><b>Rainy Mansion Wind Fire Dark Thunder Cinematic Atmo.wav</b></td><td>szegvari</td><td>CC0 1.0</td><td><a href="https://freesound.org/people/szegvari/sounds/617594">原始来源</a><br><a href="https://openverse.org/audio/b79e6bd0-b3d4-4860-bfee-996b3d48e766">Openverse</a></td></tr><tr><td><b>5. Bell Ring</b></td><td>Lsoundaccount</td><td>CC0 1.0</td><td><a href="https://freesound.org/people/Lsoundaccount/sounds/753220">原始来源</a><br><a href="https://openverse.org/audio/ea400b3f-0fce-45e6-8707-bf7361e3c1b5">Openverse</a></td></tr></table>
+<p>完整署名文件：<a href="../../assets/audio/credits/viral-sound-proof-24s.md">viral-sound-proof-24s.md</a>。
+CC BY 署名放进视频简介和这里。</p>
+
+<h2>给你的编程智能体一条提示词</h2>
+<p>粘贴一次就包含本网站全部内容——133 种风格、274 个技能、缩略图、声音和配音。
+带步骤的完整指南：<a href="../guides/#one-prompt">指南 §08</a>。</p>
+<details id="master-opencode-zh-box"><summary>OpenCode <span class="badge">免费 · 开源智能体（使用免费/本地模型；流水线 $0）</span> <span class="badge">3089 字</span></summary>
+<ol class="steps"><li>在终端打开你的项目文件夹，运行 `opencode`。</li><li>复制下面的提示词，作为第一条消息粘贴进去。</li><li>把 [主题]、[语言]、[格式] 换成你的内容，按回车，其余交给 OpenCode。</li></ol>
+<p><button class="copy" data-for="master-opencode-zh" data-done="已复制 ✓">复制完整提示词</button></p>
+<pre id="master-opencode-zh">Viral Video Studio — 给 OpenCode 的一条提示词（只走免费路线，$0）
+你运行在 OpenCode 中。项目规则写进 AGENTS.md，技能放在 .opencode/skills/（或 ~/.config/opencode/skills/），直接使用终端和文件工具，并把运行的命令展示给我。优先使用免费或本地模型，让整个任务保持 $0。
+
+我的视频
+- 主题：[主题]
+- 配音和字幕语言：[语言：尼泊尔语 / 印地语 / 英语]
+- 格式：[格式：9:16 竖屏 1080x1920 / 16:9 横屏 1920x1080]，时长 [时长，默认 45 秒]
+- 氛围：[氛围：悬疑 / 战争 / 悲伤 / 崇敬 / 胜利 / 惊奇 / 自然 / 人群 / 寺庙 / 雨 / 风]
+如果我没填，就用这些默认值并告诉我：尼泊尔语配音、9:16、45 秒、崇敬+雨。不要停下来问问题，直接做。
+
+第 1 步 — 从 Viral Video Studio 拿到全部内容
+1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 274 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 274 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
+4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
+
+第 2 步 — 声音：真实录音优先（Openverse + real-sound + earshot）
+1. 先写声音清单：每个声音、在第几秒、为什么。找素材之前先保存清单。
+2. 背景声/音乐/氛围先从 Openverse 找（openverse.org）：按 [氛围] 搜索，许可证只选 CC0 / 公共领域 / CC BY。打开原始来源页面亲自核对许可证。商业用途绝不用 NC、ND、SA 或许可证不明的音频。只从 Openverse 给出的原始来源链接下载，存到 assets/audio/openverse/。
+3. 免费安装声音技能：`npx skills add leonxlnx/earshot --skill real-sound` 和 `npx skills add leonxlnx/earshot --skill earshot`。earshot 的 Python 包从 GitHub 装进它自己的 venv，绝不从 PyPI 装（那个名字是另一个项目）：`python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`。运行其中任何东西之前先检查仓库。
+4. 需要拟音的时刻用 earshot（脚步、寺庙钟声、门、水、金属、雨、风、人群、UI）：`earshot make &quot;[用平常话描述的声音]&quot; -o assets/audio/earshot/[cue].wav`。earshot 不做完整音乐、不做语音——音乐/氛围保持 Openverse 真实录音，配音走第 3 步。有真实录音时绝不用假的合成音乐垫底。
+5. 确定性混音：配音在最上面，背景声在配音下压低约 -18 dB，拟音对准画面秒数。母带做到 -14 LUFS 综合响度、真峰值 -1.5 dBTP，并报告实测数字。
+6. 交付前听觉 QA：用 earshot 听（真实还是合成、是否同步、响度、最干净的时刻、A/B 对比混音），并引用它的真实读数。如果没装 earshot 听觉功能，就如实说明，只报告测量 QA——绝不编造读数。
+7. 署名：assets/audio/credits/[视频名].md，每首曲目写标题、创作者、许可证、来源链接；CC BY 署名还要放进视频简介。完整方法：https://sushil-viral-video-studio.pages.dev/zh/sound/
+
+第 3 步 — 配音：等待 Sushil 批准（已先把验证样本发给他；他批准路线前不要加配音）。
+
+Block Song Edit 技能（当视频是体素/方块歌曲剪辑时）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹（.claude/skills、.agents/skills、.opencode/skills、.agent/skills 或 .cursor/skills），阅读其 SKILL.md 并遵循。作者 @letsdecode.shivam——保留署名/许可证原样。运行 check.py 下载前（几百 MB）和最终渲染前（CPU 2K60 约 2-3 小时）先提醒我。必须说明歌曲版权警告 + 非官方 Minecraft/Mojang 声明。
+
+第 4 步 — 交付并如实报告
+交付：成品 MP4、3 张缩略图封面、署名文件、声音清单、带字幕时间的脚本。
+交付前 QA：前 3 秒有钩子、画面完整、字幕同步且手机上可读、配音在压低的背景声上清晰、实测 -14 LUFS、无削波/咔哒声、每个许可证都核对过、署名已保存。
+报告：用的风格+技能、曲目及许可证和来源链接、配音路线和声音 ID、实测响度、文件大小、做不到的事及原因。流水线总成本必须是 $0：无付费 API、无额度、任何地方都没有密钥。</pre></details>
+<details id="master-antigravity-zh-box"><summary>Antigravity <span class="badge">Google 提供免费额度（流水线 $0）</span> <span class="badge">3063 字</span></summary>
+<ol class="steps"><li>打开 Antigravity，把你的项目文件夹打开为工作区。</li><li>复制下面的提示词，粘贴到 Agent 面板。</li><li>把 [主题]、[语言]、[格式] 换成你的内容后发送；需要运行终端命令时点批准。</li></ol>
+<p><button class="copy" data-for="master-antigravity-zh" data-done="已复制 ✓">复制完整提示词</button></p>
+<pre id="master-antigravity-zh">Viral Video Studio — 给 Antigravity 的一条提示词（只走免费路线，$0）
+你运行在 Google Antigravity 中。项目规则写进 GEMINI.md / AGENTS.md，技能放在 .agent/skills/，在打开的工作区里工作，用集成终端渲染；下载大文件前先问我。
+
+我的视频
+- 主题：[主题]
+- 配音和字幕语言：[语言：尼泊尔语 / 印地语 / 英语]
+- 格式：[格式：9:16 竖屏 1080x1920 / 16:9 横屏 1920x1080]，时长 [时长，默认 45 秒]
+- 氛围：[氛围：悬疑 / 战争 / 悲伤 / 崇敬 / 胜利 / 惊奇 / 自然 / 人群 / 寺庙 / 雨 / 风]
+如果我没填，就用这些默认值并告诉我：尼泊尔语配音、9:16、45 秒、崇敬+雨。不要停下来问问题，直接做。
+
+第 1 步 — 从 Viral Video Studio 拿到全部内容
+1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 274 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 274 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
+4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
+
+第 2 步 — 声音：真实录音优先（Openverse + real-sound + earshot）
+1. 先写声音清单：每个声音、在第几秒、为什么。找素材之前先保存清单。
+2. 背景声/音乐/氛围先从 Openverse 找（openverse.org）：按 [氛围] 搜索，许可证只选 CC0 / 公共领域 / CC BY。打开原始来源页面亲自核对许可证。商业用途绝不用 NC、ND、SA 或许可证不明的音频。只从 Openverse 给出的原始来源链接下载，存到 assets/audio/openverse/。
+3. 免费安装声音技能：`npx skills add leonxlnx/earshot --skill real-sound` 和 `npx skills add leonxlnx/earshot --skill earshot`。earshot 的 Python 包从 GitHub 装进它自己的 venv，绝不从 PyPI 装（那个名字是另一个项目）：`python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`。运行其中任何东西之前先检查仓库。
+4. 需要拟音的时刻用 earshot（脚步、寺庙钟声、门、水、金属、雨、风、人群、UI）：`earshot make &quot;[用平常话描述的声音]&quot; -o assets/audio/earshot/[cue].wav`。earshot 不做完整音乐、不做语音——音乐/氛围保持 Openverse 真实录音，配音走第 3 步。有真实录音时绝不用假的合成音乐垫底。
+5. 确定性混音：配音在最上面，背景声在配音下压低约 -18 dB，拟音对准画面秒数。母带做到 -14 LUFS 综合响度、真峰值 -1.5 dBTP，并报告实测数字。
+6. 交付前听觉 QA：用 earshot 听（真实还是合成、是否同步、响度、最干净的时刻、A/B 对比混音），并引用它的真实读数。如果没装 earshot 听觉功能，就如实说明，只报告测量 QA——绝不编造读数。
+7. 署名：assets/audio/credits/[视频名].md，每首曲目写标题、创作者、许可证、来源链接；CC BY 署名还要放进视频简介。完整方法：https://sushil-viral-video-studio.pages.dev/zh/sound/
+
+第 3 步 — 配音：等待 Sushil 批准（已先把验证样本发给他；他批准路线前不要加配音）。
+
+Block Song Edit 技能（当视频是体素/方块歌曲剪辑时）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹（.claude/skills、.agents/skills、.opencode/skills、.agent/skills 或 .cursor/skills），阅读其 SKILL.md 并遵循。作者 @letsdecode.shivam——保留署名/许可证原样。运行 check.py 下载前（几百 MB）和最终渲染前（CPU 2K60 约 2-3 小时）先提醒我。必须说明歌曲版权警告 + 非官方 Minecraft/Mojang 声明。
+
+第 4 步 — 交付并如实报告
+交付：成品 MP4、3 张缩略图封面、署名文件、声音清单、带字幕时间的脚本。
+交付前 QA：前 3 秒有钩子、画面完整、字幕同步且手机上可读、配音在压低的背景声上清晰、实测 -14 LUFS、无削波/咔哒声、每个许可证都核对过、署名已保存。
+报告：用的风格+技能、曲目及许可证和来源链接、配音路线和声音 ID、实测响度、文件大小、做不到的事及原因。流水线总成本必须是 $0：无付费 API、无额度、任何地方都没有密钥。</pre></details>
+<details id="master-claude-code-zh-box"><summary>Muse <span class="badge">智能体本身需要其套餐；流水线本身 $0，无付费 API</span> <span class="badge">3053 字</span></summary>
+<ol class="steps"><li>在终端打开项目文件夹，运行 `claude`。</li><li>复制下面的提示词，作为第一条消息粘贴进去。</li><li>把 [主题]、[语言]、[格式] 换成你的内容，按回车。</li></ol>
+<p><button class="copy" data-for="master-claude-code-zh" data-done="已复制 ✓">复制完整提示词</button></p>
+<pre id="master-claude-code-zh">Viral Video Studio — 给 Muse 的一条提示词（只走免费路线，$0）
+你运行在 Muse 中。项目规则写进 CLAUDE.md，技能放在 .claude/skills/，需要时用子智能体并行找素材和做 QA，在终端渲染。不要把任何密钥写进 CLAUDE.md 或交付代码。
+
+我的视频
+- 主题：[主题]
+- 配音和字幕语言：[语言：尼泊尔语 / 印地语 / 英语]
+- 格式：[格式：9:16 竖屏 1080x1920 / 16:9 横屏 1920x1080]，时长 [时长，默认 45 秒]
+- 氛围：[氛围：悬疑 / 战争 / 悲伤 / 崇敬 / 胜利 / 惊奇 / 自然 / 人群 / 寺庙 / 雨 / 风]
+如果我没填，就用这些默认值并告诉我：尼泊尔语配音、9:16、45 秒、崇敬+雨。不要停下来问问题，直接做。
+
+第 1 步 — 从 Viral Video Studio 拿到全部内容
+1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 274 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 274 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
+4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
+
+第 2 步 — 声音：真实录音优先（Openverse + real-sound + earshot）
+1. 先写声音清单：每个声音、在第几秒、为什么。找素材之前先保存清单。
+2. 背景声/音乐/氛围先从 Openverse 找（openverse.org）：按 [氛围] 搜索，许可证只选 CC0 / 公共领域 / CC BY。打开原始来源页面亲自核对许可证。商业用途绝不用 NC、ND、SA 或许可证不明的音频。只从 Openverse 给出的原始来源链接下载，存到 assets/audio/openverse/。
+3. 免费安装声音技能：`npx skills add leonxlnx/earshot --skill real-sound` 和 `npx skills add leonxlnx/earshot --skill earshot`。earshot 的 Python 包从 GitHub 装进它自己的 venv，绝不从 PyPI 装（那个名字是另一个项目）：`python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`。运行其中任何东西之前先检查仓库。
+4. 需要拟音的时刻用 earshot（脚步、寺庙钟声、门、水、金属、雨、风、人群、UI）：`earshot make &quot;[用平常话描述的声音]&quot; -o assets/audio/earshot/[cue].wav`。earshot 不做完整音乐、不做语音——音乐/氛围保持 Openverse 真实录音，配音走第 3 步。有真实录音时绝不用假的合成音乐垫底。
+5. 确定性混音：配音在最上面，背景声在配音下压低约 -18 dB，拟音对准画面秒数。母带做到 -14 LUFS 综合响度、真峰值 -1.5 dBTP，并报告实测数字。
+6. 交付前听觉 QA：用 earshot 听（真实还是合成、是否同步、响度、最干净的时刻、A/B 对比混音），并引用它的真实读数。如果没装 earshot 听觉功能，就如实说明，只报告测量 QA——绝不编造读数。
+7. 署名：assets/audio/credits/[视频名].md，每首曲目写标题、创作者、许可证、来源链接；CC BY 署名还要放进视频简介。完整方法：https://sushil-viral-video-studio.pages.dev/zh/sound/
+
+第 3 步 — 配音：等待 Sushil 批准（已先把验证样本发给他；他批准路线前不要加配音）。
+
+Block Song Edit 技能（当视频是体素/方块歌曲剪辑时）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹（.claude/skills、.agents/skills、.opencode/skills、.agent/skills 或 .cursor/skills），阅读其 SKILL.md 并遵循。作者 @letsdecode.shivam——保留署名/许可证原样。运行 check.py 下载前（几百 MB）和最终渲染前（CPU 2K60 约 2-3 小时）先提醒我。必须说明歌曲版权警告 + 非官方 Minecraft/Mojang 声明。
+
+第 4 步 — 交付并如实报告
+交付：成品 MP4、3 张缩略图封面、署名文件、声音清单、带字幕时间的脚本。
+交付前 QA：前 3 秒有钩子、画面完整、字幕同步且手机上可读、配音在压低的背景声上清晰、实测 -14 LUFS、无削波/咔哒声、每个许可证都核对过、署名已保存。
+报告：用的风格+技能、曲目及许可证和来源链接、配音路线和声音 ID、实测响度、文件大小、做不到的事及原因。流水线总成本必须是 $0：无付费 API、无额度、任何地方都没有密钥。</pre></details>
+<details id="master-codex-zh-box"><summary>Codex (CLI) <span class="badge">智能体本身需要其套餐；流水线本身 $0，无付费 API</span> <span class="badge">3059 字</span></summary>
+<ol class="steps"><li>在终端打开项目文件夹，运行 `codex`。</li><li>复制下面的提示词，作为第一条消息粘贴进去。</li><li>把 [主题]、[语言]、[格式] 换成你的内容，按回车。</li></ol>
+<p><button class="copy" data-for="master-codex-zh" data-done="已复制 ✓">复制完整提示词</button></p>
+<pre id="master-codex-zh">Viral Video Studio — 给 Codex (CLI) 的一条提示词（只走免费路线，$0）
+你运行在 Muse 中。项目规则写进 AGENTS.md，技能放在 .codex/skills/（或 ~/.codex/skills/），遵守沙箱审批模式，在终端用 ffmpeg/Node 本地渲染。
+
+我的视频
+- 主题：[主题]
+- 配音和字幕语言：[语言：尼泊尔语 / 印地语 / 英语]
+- 格式：[格式：9:16 竖屏 1080x1920 / 16:9 横屏 1920x1080]，时长 [时长，默认 45 秒]
+- 氛围：[氛围：悬疑 / 战争 / 悲伤 / 崇敬 / 胜利 / 惊奇 / 自然 / 人群 / 寺庙 / 雨 / 风]
+如果我没填，就用这些默认值并告诉我：尼泊尔语配音、9:16、45 秒、崇敬+雨。不要停下来问问题，直接做。
+
+第 1 步 — 从 Viral Video Studio 拿到全部内容
+1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 274 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 274 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
+4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
+
+第 2 步 — 声音：真实录音优先（Openverse + real-sound + earshot）
+1. 先写声音清单：每个声音、在第几秒、为什么。找素材之前先保存清单。
+2. 背景声/音乐/氛围先从 Openverse 找（openverse.org）：按 [氛围] 搜索，许可证只选 CC0 / 公共领域 / CC BY。打开原始来源页面亲自核对许可证。商业用途绝不用 NC、ND、SA 或许可证不明的音频。只从 Openverse 给出的原始来源链接下载，存到 assets/audio/openverse/。
+3. 免费安装声音技能：`npx skills add leonxlnx/earshot --skill real-sound` 和 `npx skills add leonxlnx/earshot --skill earshot`。earshot 的 Python 包从 GitHub 装进它自己的 venv，绝不从 PyPI 装（那个名字是另一个项目）：`python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`。运行其中任何东西之前先检查仓库。
+4. 需要拟音的时刻用 earshot（脚步、寺庙钟声、门、水、金属、雨、风、人群、UI）：`earshot make &quot;[用平常话描述的声音]&quot; -o assets/audio/earshot/[cue].wav`。earshot 不做完整音乐、不做语音——音乐/氛围保持 Openverse 真实录音，配音走第 3 步。有真实录音时绝不用假的合成音乐垫底。
+5. 确定性混音：配音在最上面，背景声在配音下压低约 -18 dB，拟音对准画面秒数。母带做到 -14 LUFS 综合响度、真峰值 -1.5 dBTP，并报告实测数字。
+6. 交付前听觉 QA：用 earshot 听（真实还是合成、是否同步、响度、最干净的时刻、A/B 对比混音），并引用它的真实读数。如果没装 earshot 听觉功能，就如实说明，只报告测量 QA——绝不编造读数。
+7. 署名：assets/audio/credits/[视频名].md，每首曲目写标题、创作者、许可证、来源链接；CC BY 署名还要放进视频简介。完整方法：https://sushil-viral-video-studio.pages.dev/zh/sound/
+
+第 3 步 — 配音：等待 Sushil 批准（已先把验证样本发给他；他批准路线前不要加配音）。
+
+Block Song Edit 技能（当视频是体素/方块歌曲剪辑时）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹（.claude/skills、.agents/skills、.opencode/skills、.agent/skills 或 .cursor/skills），阅读其 SKILL.md 并遵循。作者 @letsdecode.shivam——保留署名/许可证原样。运行 check.py 下载前（几百 MB）和最终渲染前（CPU 2K60 约 2-3 小时）先提醒我。必须说明歌曲版权警告 + 非官方 Minecraft/Mojang 声明。
+
+第 4 步 — 交付并如实报告
+交付：成品 MP4、3 张缩略图封面、署名文件、声音清单、带字幕时间的脚本。
+交付前 QA：前 3 秒有钩子、画面完整、字幕同步且手机上可读、配音在压低的背景声上清晰、实测 -14 LUFS、无削波/咔哒声、每个许可证都核对过、署名已保存。
+报告：用的风格+技能、曲目及许可证和来源链接、配音路线和声音 ID、实测响度、文件大小、做不到的事及原因。流水线总成本必须是 $0：无付费 API、无额度、任何地方都没有密钥。</pre></details>
+<details id="master-codex-cloud-zh-box"><summary>Codex Cloud / cloud coding agents <span class="badge">智能体本身需要其套餐；流水线本身 $0，无付费 API</span> <span class="badge">3126 字</span></summary>
+<ol class="steps"><li>打开 Codex Cloud（或你的云端编程智能体），连接 GitHub 仓库 Sushil25742/explainer-video-studio。</li><li>复制下面的提示词，作为任务粘贴进去。</li><li>把 [主题]、[语言]、[格式] 换成你的内容后启动任务；从结果中下载 MP4、缩略图和署名文件。</li></ol>
+<p><button class="copy" data-for="master-codex-cloud-zh" data-done="已复制 ✓">复制完整提示词</button></p>
+<pre id="master-codex-cloud-zh">Viral Video Studio — 给 Codex Cloud / cloud coding agents 的一条提示词（只走免费路线，$0）
+你运行在云端沙箱（Codex Cloud 或类似环境）。没有本地 GPU，网络可能受限：先获取技能目录 JSON 和 Openverse 音频，下载被挡时如实报告；只用 CPU 渲染（ffmpeg、无头 Chromium）；把成果提交或作为任务附件交付；规则写进仓库的 AGENTS.md。
+
+我的视频
+- 主题：[主题]
+- 配音和字幕语言：[语言：尼泊尔语 / 印地语 / 英语]
+- 格式：[格式：9:16 竖屏 1080x1920 / 16:9 横屏 1920x1080]，时长 [时长，默认 45 秒]
+- 氛围：[氛围：悬疑 / 战争 / 悲伤 / 崇敬 / 胜利 / 惊奇 / 自然 / 人群 / 寺庙 / 雨 / 风]
+如果我没填，就用这些默认值并告诉我：尼泊尔语配音、9:16、45 秒、崇敬+雨。不要停下来问问题，直接做。
+
+第 1 步 — 从 Viral Video Studio 拿到全部内容
+1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 274 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 274 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
+4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
+
+第 2 步 — 声音：真实录音优先（Openverse + real-sound + earshot）
+1. 先写声音清单：每个声音、在第几秒、为什么。找素材之前先保存清单。
+2. 背景声/音乐/氛围先从 Openverse 找（openverse.org）：按 [氛围] 搜索，许可证只选 CC0 / 公共领域 / CC BY。打开原始来源页面亲自核对许可证。商业用途绝不用 NC、ND、SA 或许可证不明的音频。只从 Openverse 给出的原始来源链接下载，存到 assets/audio/openverse/。
+3. 免费安装声音技能：`npx skills add leonxlnx/earshot --skill real-sound` 和 `npx skills add leonxlnx/earshot --skill earshot`。earshot 的 Python 包从 GitHub 装进它自己的 venv，绝不从 PyPI 装（那个名字是另一个项目）：`python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`。运行其中任何东西之前先检查仓库。
+4. 需要拟音的时刻用 earshot（脚步、寺庙钟声、门、水、金属、雨、风、人群、UI）：`earshot make &quot;[用平常话描述的声音]&quot; -o assets/audio/earshot/[cue].wav`。earshot 不做完整音乐、不做语音——音乐/氛围保持 Openverse 真实录音，配音走第 3 步。有真实录音时绝不用假的合成音乐垫底。
+5. 确定性混音：配音在最上面，背景声在配音下压低约 -18 dB，拟音对准画面秒数。母带做到 -14 LUFS 综合响度、真峰值 -1.5 dBTP，并报告实测数字。
+6. 交付前听觉 QA：用 earshot 听（真实还是合成、是否同步、响度、最干净的时刻、A/B 对比混音），并引用它的真实读数。如果没装 earshot 听觉功能，就如实说明，只报告测量 QA——绝不编造读数。
+7. 署名：assets/audio/credits/[视频名].md，每首曲目写标题、创作者、许可证、来源链接；CC BY 署名还要放进视频简介。完整方法：https://sushil-viral-video-studio.pages.dev/zh/sound/
+
+第 3 步 — 配音：等待 Sushil 批准（已先把验证样本发给他；他批准路线前不要加配音）。
+
+Block Song Edit 技能（当视频是体素/方块歌曲剪辑时）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹（.claude/skills、.agents/skills、.opencode/skills、.agent/skills 或 .cursor/skills），阅读其 SKILL.md 并遵循。作者 @letsdecode.shivam——保留署名/许可证原样。运行 check.py 下载前（几百 MB）和最终渲染前（CPU 2K60 约 2-3 小时）先提醒我。必须说明歌曲版权警告 + 非官方 Minecraft/Mojang 声明。
+
+第 4 步 — 交付并如实报告
+交付：成品 MP4、3 张缩略图封面、署名文件、声音清单、带字幕时间的脚本。
+交付前 QA：前 3 秒有钩子、画面完整、字幕同步且手机上可读、配音在压低的背景声上清晰、实测 -14 LUFS、无削波/咔哒声、每个许可证都核对过、署名已保存。
+报告：用的风格+技能、曲目及许可证和来源链接、配音路线和声音 ID、实测响度、文件大小、做不到的事及原因。流水线总成本必须是 $0：无付费 API、无额度、任何地方都没有密钥。</pre></details>
+<details id="master-cursor-zh-box"><summary>Cursor <span class="badge">免费额度有限；流水线本身 $0，无付费 API</span> <span class="badge">3066 字</span></summary>
+<ol class="steps"><li>在 Cursor 打开项目文件夹，打开 Agent 聊天。</li><li>复制下面的提示词，作为第一条消息粘贴进去。</li><li>把 [主题]、[语言]、[格式] 换成你的内容后发送；需要运行终端命令时点批准。</li></ol>
+<p><button class="copy" data-for="master-cursor-zh" data-done="已复制 ✓">复制完整提示词</button></p>
+<pre id="master-cursor-zh">Viral Video Studio — 给 Cursor 的一条提示词（只走免费路线，$0）
+你运行在 Cursor 中。项目规则写进 AGENTS.md 或 .cursor/rules/，技能放在 .cursor/skills/（如不支持就放在 skills/ 文件夹并直接读取 SKILL.md），用集成终端渲染。
+
+我的视频
+- 主题：[主题]
+- 配音和字幕语言：[语言：尼泊尔语 / 印地语 / 英语]
+- 格式：[格式：9:16 竖屏 1080x1920 / 16:9 横屏 1920x1080]，时长 [时长，默认 45 秒]
+- 氛围：[氛围：悬疑 / 战争 / 悲伤 / 崇敬 / 胜利 / 惊奇 / 自然 / 人群 / 寺庙 / 雨 / 风]
+如果我没填，就用这些默认值并告诉我：尼泊尔语配音、9:16、45 秒、崇敬+雨。不要停下来问问题，直接做。
+
+第 1 步 — 从 Viral Video Studio 拿到全部内容
+1. 克隆或更新公开仓库：`git clone https://github.com/Sushil25742/explainer-video-studio`（已存在就 pull）。阅读 README 和 skills/explainer-video-studio/SKILL.md。
+2. 获取完整技能目录：https://sushil-viral-video-studio.pages.dev/skills-data.json —— 274 个技能，每个都有详细提示词、所需配套技能和安装步骤。不要盲目安装全部 274 个，只挑这个视频需要的（风格、字幕、缩略图、声音、配音、工作流），按目录条目写的 `npx skills add ...` 安装，使用前先读每个 SKILL.md。
+3. 从 133 种纯代码风格里选一个适合 [主题] 的（目录：https://sushil-viral-video-studio.pages.dev/#videos），预览后本地渲染。不用任何付费图片/视频 API。目录里标为付费的技能跳过，用免费替代。
+4. 缩略图：用 Studio Thumbnail Library 的配方（https://sushil-viral-video-studio.pages.dev/#studio-thumbnails）：真实照片/画面、钩子不超过 5 个词、每张封面明显不同。导出 3 张对比封面。
+
+第 2 步 — 声音：真实录音优先（Openverse + real-sound + earshot）
+1. 先写声音清单：每个声音、在第几秒、为什么。找素材之前先保存清单。
+2. 背景声/音乐/氛围先从 Openverse 找（openverse.org）：按 [氛围] 搜索，许可证只选 CC0 / 公共领域 / CC BY。打开原始来源页面亲自核对许可证。商业用途绝不用 NC、ND、SA 或许可证不明的音频。只从 Openverse 给出的原始来源链接下载，存到 assets/audio/openverse/。
+3. 免费安装声音技能：`npx skills add leonxlnx/earshot --skill real-sound` 和 `npx skills add leonxlnx/earshot --skill earshot`。earshot 的 Python 包从 GitHub 装进它自己的 venv，绝不从 PyPI 装（那个名字是另一个项目）：`python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`。运行其中任何东西之前先检查仓库。
+4. 需要拟音的时刻用 earshot（脚步、寺庙钟声、门、水、金属、雨、风、人群、UI）：`earshot make &quot;[用平常话描述的声音]&quot; -o assets/audio/earshot/[cue].wav`。earshot 不做完整音乐、不做语音——音乐/氛围保持 Openverse 真实录音，配音走第 3 步。有真实录音时绝不用假的合成音乐垫底。
+5. 确定性混音：配音在最上面，背景声在配音下压低约 -18 dB，拟音对准画面秒数。母带做到 -14 LUFS 综合响度、真峰值 -1.5 dBTP，并报告实测数字。
+6. 交付前听觉 QA：用 earshot 听（真实还是合成、是否同步、响度、最干净的时刻、A/B 对比混音），并引用它的真实读数。如果没装 earshot 听觉功能，就如实说明，只报告测量 QA——绝不编造读数。
+7. 署名：assets/audio/credits/[视频名].md，每首曲目写标题、创作者、许可证、来源链接；CC BY 署名还要放进视频简介。完整方法：https://sushil-viral-video-studio.pages.dev/zh/sound/
+
+第 3 步 — 配音：等待 Sushil 批准（已先把验证样本发给他；他批准路线前不要加配音）。
+
+Block Song Edit 技能（当视频是体素/方块歌曲剪辑时）：下载 https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip，解压到你的智能体技能文件夹（.claude/skills、.agents/skills、.opencode/skills、.agent/skills 或 .cursor/skills），阅读其 SKILL.md 并遵循。作者 @letsdecode.shivam——保留署名/许可证原样。运行 check.py 下载前（几百 MB）和最终渲染前（CPU 2K60 约 2-3 小时）先提醒我。必须说明歌曲版权警告 + 非官方 Minecraft/Mojang 声明。
+
+第 4 步 — 交付并如实报告
+交付：成品 MP4、3 张缩略图封面、署名文件、声音清单、带字幕时间的脚本。
+交付前 QA：前 3 秒有钩子、画面完整、字幕同步且手机上可读、配音在压低的背景声上清晰、实测 -14 LUFS、无削波/咔哒声、每个许可证都核对过、署名已保存。
+报告：用的风格+技能、曲目及许可证和来源链接、配音路线和声音 ID、实测响度、文件大小、做不到的事及原因。流水线总成本必须是 $0：无付费 API、无额度、任何地方都没有密钥。</pre></details>
+</main><script>document.querySelectorAll('button.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for).innerText;try{await navigator.clipboard.writeText(t);b.textContent=b.dataset.done}catch(e){b.textContent='Select + copy'}})</script><script src="../../unified.js?v=3"></script></body></html>

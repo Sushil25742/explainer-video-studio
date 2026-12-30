@@ -1,0 +1,40 @@
+{
+ "video": "viral-sound-proof-24s.mp4",
+ "cost_usd": 0,
+ "loudness_lufs": -14.37,
+ "true_peak_dbtp": -1.31,
+ "voice": {
+  "route": "Microsoft Edge TTS (free, no account)",
+  "voice": "ne-NP-SagarNeural",
+  "rate": "-8%"
+ },
+ "tracks": [
+  {
+   "title": "Rain Sound and Rainforest.mp3",
+   "creator": "INNORECORDS",
+   "licence": "CC0 1.0",
+   "openverse": "https://openverse.org/audio/9df463a7-c243-4e7d-9251-20ca3b8f8cce",
+   "source": "https://freesound.org/people/INNORECORDS/sounds/457447",
+   "file": "assets/audio/openverse/rain-sound-and-rainforest-innorecords-cc0.mp3",
+   "use": "Background rain bed 0:00-0:24 (trimmed 0:30-0:54 of source), ducked under voice"
+  },
+  {
+   "title": "Rainy Mansion Wind Fire Dark Thunder Cinematic Atmo.wav",
+   "creator": "szegvari",
+   "licence": "CC0 1.0",
+   "openverse": "https://openverse.org/audio/b79e6bd0-b3d4-4860-bfee-996b3d48e766",
+   "source": "https://freesound.org/people/szegvari/sounds/617594",
+   "file": "assets/audio/openverse/rainy-mansion-wind-fire-thunder-szegvari-cc0.mp3",
+   "use": "Cinematic wind/fire/thunder atmosphere layer 0:00-0:24, low under rain"
+  },
+  {
+   "title": "5. Bell Ring",
+   "creator": "Lsoundaccount",
+   "licence": "CC0 1.0",
+   "openverse": "https://openverse.org/audio/ea400b3f-0fce-45e6-8707-bf7361e3c1b5",
+   "source": "https://freesound.org/people/Lsoundaccount/sounds/753220",
+   "file": "assets/audio/openverse/bell-ring-lsoundaccount-cc0.mp3",
+   "use": "Real bell foley cues at 0:01.5, 0:13.5, 0:20.5"
+  }
+ ]
+}

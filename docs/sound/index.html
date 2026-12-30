@@ -1,0 +1,284 @@
+<!doctype html><html lang="en"><head><script>try{var t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('evs-theme')||'dark';var r=document.documentElement;r.dataset.theme=t;r.classList.toggle('g-dark',t==='dark');r.classList.toggle('g-light',t==='light');r.classList.toggle('ev',t==='dark')}catch(e){}</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sound & Credits | Viral Video Studio</title><meta name="description" content="Real background sound from Openverse, real-sound method, earshot foley and listening QA, per-video credits. Free route only, $0.">
+<link rel="canonical" href="https://sushil-viral-video-studio.pages.dev/sound/"><link rel="icon" href="../logo.svg">
+<link rel="stylesheet" href="../unified.css?v=2"><style>
+body{font-family:'Space Grotesk',system-ui,sans-serif;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+.kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;opacity:.75}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.05;margin:10px 0}
+.lede{font-size:18px;line-height:1.6;max-width:820px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:24px 0}
+.card{border:1px solid var(--border,#33415533);border-radius:16px;padding:18px;background:var(--surface,transparent)}
+.card h3{margin:0 0 8px}.card p{line-height:1.55}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th,td{border:1px solid var(--border,#33415533);padding:10px;text-align:left;vertical-align:top;line-height:1.45}
+code{font-family:'JetBrains Mono',monospace;font-size:.92em;word-break:break-word}
+pre{white-space:pre-wrap;word-break:break-word;border:1px solid var(--border,#33415533);border-radius:12px;padding:16px;max-height:420px;overflow:auto;font-size:13.5px;line-height:1.55}
+button.copy{cursor:pointer;border:0;border-radius:999px;padding:10px 18px;font-weight:700;background:#f59e0b;color:#111}
+video{width:100%;border-radius:16px;background:#000}
+.badge{display:inline-block;border:1px solid currentColor;border-radius:999px;padding:2px 10px;font-size:12px;margin-right:6px}
+details{margin:14px 0}summary{cursor:pointer;font-weight:700;font-size:18px;padding:8px 0}
+ol.steps li{margin:6px 0;line-height:1.55}
+</style></head><body>
+
+<main class="wrap">
+<p class="kicker">Viral Video Studio · Sound pipeline</p>
+<h1>Sound &amp; Credits</h1>
+<p class="lede"><b>Free route only — open-source/local, $0, Openverse CC0/CC BY, earshot/real-sound, free skills.</b>
+Every video published from this pipeline carries real background sound from Openverse, earshot foley where a moment needs it,
+earshot listening QA, a -14 LUFS master and a saved credits file. No paid API, no credits, no key.</p>
+
+<h2>Proof first: hear it</h2>
+<p>24-second proof made 100% on the free route ($0): real Openverse rain + cinematic atmosphere + real bell cues, measured master <b>-14.15 LUFS</b>, true peak -1.27 dBTP. Voice version held for Sushil approval. This is a proof for approval — the full catalogue is not rebuilt yet.</p>
+<video controls preload="metadata" src="../sound-proof/viral-sound-proof-24s.mp4"></video>
+
+<p><b>Honest limit:</b> earshot code was inspected (MIT, github.com/leonxlnx/earshot) but not run for this proof —
+it needs Sushil's explicit go-ahead after a security check flagged the repo content, and its listening models are a ~1.1 GB download.
+So this proof uses a real Openverse bell recording for foley and measured loudness QA only. No earshot reading is claimed.</p>
+
+<div class="grid">
+<div class="card"><h3>1 · Openverse background sound</h3><p>First source for background sounds, ambience and music.
+Search by mood/scene — suspense, war, sorrow, reverence, triumph, wonder, nature, crowd, temple, rain, wind —
+with licence filter <b>CC0 / Public Domain / CC BY only</b>. Licence-check on the original source page;
+never NC/ND/unclear commercially. Download only from the original source link Openverse gives,
+verify it plays, trim/fade/loop cleanly. Skill: <a href="../#skills/openverse-sound">Openverse Sound</a>.</p></div>
+<div class="card"><h3>2 · Real Sound method</h3><p>Soundtracks from <b>real licensed recordings only</b>:
+cue list first (what, at what second, why), licence audit, deterministic mix, duck under voice,
+master <b>-14 LUFS</b>, credits file. No fake synthesized music bed when a real recording exists.
+Skill: <a href="../#skills/real-sound">Real Sound</a> (github.com/leonxlnx/earshot, skills/real-sound).</p></div>
+<div class="card"><h3>3 · Earshot foley + listening</h3><p>Make foley/ambience/SFX in code — footsteps, temple bells,
+doors, water, metal, rain, wind, crowd, street, battle, UI — and <b>listen before delivery</b>:
+real vs synthesized, sync, loudness, cleanest moment, A/B mixes, quoted honestly.
+Limits: no full music tracks, no speech/singing. Skill: <a href="../#skills/earshot">Earshot</a>
+(Python package from GitHub in its own venv, never PyPI).</p></div>
+</div>
+
+<h2>Voice</h2><p>Voice route is being verified with Sushil first and will be published here after his approval.</p>
+<h2>Per-video credits</h2>
+<p>Files live in <code>assets/audio/openverse/</code>, <code>assets/audio/earshot/</code>, <code>assets/audio/credits/</code>
+(one credits file per video). Proof video credits:</p>
+<table><tr><th>Track</th><th>Creator</th><th>Licence</th><th>Source</th></tr><tr><td><b>Rain Sound and Rainforest.mp3</b><br>Background rain bed 0:00-0:24 (trimmed 0:30-0:54 of source), ducked under voice</td><td>INNORECORDS</td><td>CC0 1.0</td><td><a href="https://freesound.org/people/INNORECORDS/sounds/457447">Original source</a><br><a href="https://openverse.org/audio/9df463a7-c243-4e7d-9251-20ca3b8f8cce">Openverse</a></td></tr><tr><td><b>Rainy Mansion Wind Fire Dark Thunder Cinematic Atmo.wav</b><br>Cinematic wind/fire/thunder atmosphere layer 0:00-0:24, low under rain</td><td>szegvari</td><td>CC0 1.0</td><td><a href="https://freesound.org/people/szegvari/sounds/617594">Original source</a><br><a href="https://openverse.org/audio/b79e6bd0-b3d4-4860-bfee-996b3d48e766">Openverse</a></td></tr><tr><td><b>5. Bell Ring</b><br>Real bell foley cues at 0:01.5, 0:13.5, 0:20.5</td><td>Lsoundaccount</td><td>CC0 1.0</td><td><a href="https://freesound.org/people/Lsoundaccount/sounds/753220">Original source</a><br><a href="https://openverse.org/audio/ea400b3f-0fce-45e6-8707-bf7361e3c1b5">Openverse</a></td></tr></table>
+<p>Full credits file: <a href="../assets/audio/credits/viral-sound-proof-24s.md">viral-sound-proof-24s.md</a> ·
+<a href="../assets/audio/credits/viral-sound-proof-24s.json">JSON</a>. CC BY attribution goes in the video description and here.</p>
+
+<h2>One prompt for your coding agent</h2>
+<p>One paste includes everything on this website — 133 styles, 274 skills, thumbnails, sound and voice — in your agent.
+Full guide with steps: <a href="../guides/#one-prompt">Guides §08</a>.</p>
+<details id="master-opencode-en-box"><summary>OpenCode <span class="badge">Free · open-source agent (use a free/local model; pipeline $0)</span> <span class="badge">5856 characters</span></summary>
+<ol class="steps"><li>Open your project folder in OpenCode (terminal: `opencode`).</li><li>Copy the prompt below and paste it as your first message.</li><li>Replace [TOPIC], [LANGUAGE] and [FORMAT], then press Enter. OpenCode does the rest.</li></ol>
+<p><button class="copy" data-for="master-opencode-en" data-done="Copied ✓">Copy full prompt</button></p>
+<pre id="master-opencode-en">VIRAL VIDEO STUDIO — ONE PROMPT FOR OPENCODE (FREE ROUTE ONLY, $0)
+You are running in OpenCode. Keep project rules in AGENTS.md, put skills in .opencode/skills/ (or ~/.config/opencode/skills/), use your terminal and file tools directly, and show me the commands you run. Prefer a free or local model so the whole job stays $0.
+
+MY VIDEO
+- Topic: [TOPIC]
+- Language for voice + captions: [LANGUAGE: Nepali / Hindi / English]
+- Format: [FORMAT: 9:16 Short 1080x1920 / 16:9 1920x1080], duration [DURATION, default 45 seconds]
+- Mood: [MOOD: suspense / war / sorrow / reverence / triumph / wonder / nature / crowd / temple / rain / wind]
+If I left anything blank, use these defaults and tell me: Nepali voice, 9:16, 45 seconds, reverence + rain. Do not stall with questions; build it.
+
+STEP 1 — GET EVERYTHING FROM VIRAL VIDEO STUDIO
+1. Clone or update the public repo: `git clone https://github.com/Sushil25742/explainer-video-studio` (if it exists, pull instead). Read its README and skills/explainer-video-studio/SKILL.md.
+2. Fetch the full skills catalogue: https://sushil-viral-video-studio.pages.dev/skills-data.json — 274 skills with a detailed prompt, required companions and install step for each. Do NOT install all 273 blindly. Pick only the skills this video needs (style, captions, thumbnails, sound, voice, workflow), install those with `npx skills add ...` exactly as their catalogue entry says, and read each SKILL.md before using it.
+3. Pick ONE of the 133 pure-code styles that fits [TOPIC] (catalogue on https://sushil-viral-video-studio.pages.dev/#videos), preview it, and render locally. No paid image/video API. If a catalogued skill is labelled paid, skip it and use the free alternative.
+4. Thumbnail: use the Studio Thumbnail Library recipes (https://sushil-viral-video-studio.pages.dev/#studio-thumbnails): real photo/frame, hook of 5 words or fewer, each cover quite different. Export 3 contrasting covers.
+
+STEP 2 — SOUND: REAL RECORDINGS FIRST (Openverse + real-sound + earshot)
+1. Cue list first: every sound, at what second, why. Save it before sourcing.
+2. Background sound/music/ambience from Openverse first (openverse.org): search by [MOOD] with licence filter CC0 / Public Domain / CC BY only. Open the original source page and licence-check there. Never NC, ND, SA or unclear licences commercially. Download only from the original source link Openverse gives, into assets/audio/openverse/.
+3. Install the sound skills free: `npx skills add leonxlnx/earshot --skill real-sound` and `npx skills add leonxlnx/earshot --skill earshot`. The earshot Python package installs from GitHub in its own venv, never from PyPI (that name is a different project): `python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`. Inspect the repo before running anything from it.
+4. Foley with earshot where a moment needs it (footsteps, temple bells, doors, water, metal, rain, wind, crowd, UI): `earshot make &quot;[plain-words sound]&quot; -o assets/audio/earshot/[cue].wav`. Earshot makes no full music tracks and no speech — music/ambience stays real Openverse recordings, voice stays Step 3. No fake synthesized music bed when a real recording exists.
+5. Mix deterministically: voice on top, background ducked about -18 dB under voice, foley on exact picture seconds. Master to -14 LUFS integrated, true peak -1.5 dBTP, and report the measured numbers.
+6. Listening QA before delivery: earshot listening (real vs synthesized, sync, loudness, cleanest moment, A/B mixes) and quote its actual reading. If earshot listening is not installed, say so and report measured QA only — never invent a reading.
+7. Credits: assets/audio/credits/[video-name].md with title, creator, licence, source URL for every track; CC BY attribution also goes in the video description. Full method: https://sushil-viral-video-studio.pages.dev/sound/
+
+STEP 3 — VOICE: held for Sushil approval (verified samples sent to him first; do not add voice until he approves the route).
+
+BLOCK SONG EDIT SKILL (when the video is a voxel/block song edit): download https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip, unzip into your agent skills folder (.claude/skills, .agents/skills, .opencode/skills, .agent/skills or .cursor/skills), read its SKILL.md and follow it. Created by @letsdecode.shivam — keep credits/licences as-is. Warn me before its check.py download (a few hundred MB) and before final render (CPU 2K60 about 2-3 hours). Song copyright warning + not official Minecraft/Mojang disclaimer required.
+
+STEP 4 — DELIVER AND REPORT HONESTLY
+Deliver: finished MP4, 3 thumbnail covers, credits file, cue list, and the script with caption timings.
+QA before delivery: hook in first 3 seconds, full picture in frame, captions synced and readable on phone, voice clear over ducked background, measured -14 LUFS, no clipping/clicks, every licence checked, credits saved.
+Report: style + skills used, tracks with licences and source URLs, voice route and voice ID, measured loudness, file sizes, anything you could not do and why. Total pipeline cost must be $0: no paid API, no credits, no key anywhere.</pre></details>
+<details id="master-antigravity-en-box"><summary>Antigravity <span class="badge">Free tier available from Google (pipeline $0)</span> <span class="badge">5840 characters</span></summary>
+<ol class="steps"><li>Open Antigravity and open your project folder as the workspace.</li><li>Copy the prompt below and paste it into the Agent panel.</li><li>Replace [TOPIC], [LANGUAGE] and [FORMAT], then send. Approve terminal commands when asked.</li></ol>
+<p><button class="copy" data-for="master-antigravity-en" data-done="Copied ✓">Copy full prompt</button></p>
+<pre id="master-antigravity-en">VIRAL VIDEO STUDIO — ONE PROMPT FOR ANTIGRAVITY (FREE ROUTE ONLY, $0)
+You are running in Google Antigravity. Keep project rules in GEMINI.md / AGENTS.md, put skills in .agent/skills/, work in the open workspace, use the integrated terminal for renders, and ask me before any command that downloads large files.
+
+MY VIDEO
+- Topic: [TOPIC]
+- Language for voice + captions: [LANGUAGE: Nepali / Hindi / English]
+- Format: [FORMAT: 9:16 Short 1080x1920 / 16:9 1920x1080], duration [DURATION, default 45 seconds]
+- Mood: [MOOD: suspense / war / sorrow / reverence / triumph / wonder / nature / crowd / temple / rain / wind]
+If I left anything blank, use these defaults and tell me: Nepali voice, 9:16, 45 seconds, reverence + rain. Do not stall with questions; build it.
+
+STEP 1 — GET EVERYTHING FROM VIRAL VIDEO STUDIO
+1. Clone or update the public repo: `git clone https://github.com/Sushil25742/explainer-video-studio` (if it exists, pull instead). Read its README and skills/explainer-video-studio/SKILL.md.
+2. Fetch the full skills catalogue: https://sushil-viral-video-studio.pages.dev/skills-data.json — 274 skills with a detailed prompt, required companions and install step for each. Do NOT install all 273 blindly. Pick only the skills this video needs (style, captions, thumbnails, sound, voice, workflow), install those with `npx skills add ...` exactly as their catalogue entry says, and read each SKILL.md before using it.
+3. Pick ONE of the 133 pure-code styles that fits [TOPIC] (catalogue on https://sushil-viral-video-studio.pages.dev/#videos), preview it, and render locally. No paid image/video API. If a catalogued skill is labelled paid, skip it and use the free alternative.
+4. Thumbnail: use the Studio Thumbnail Library recipes (https://sushil-viral-video-studio.pages.dev/#studio-thumbnails): real photo/frame, hook of 5 words or fewer, each cover quite different. Export 3 contrasting covers.
+
+STEP 2 — SOUND: REAL RECORDINGS FIRST (Openverse + real-sound + earshot)
+1. Cue list first: every sound, at what second, why. Save it before sourcing.
+2. Background sound/music/ambience from Openverse first (openverse.org): search by [MOOD] with licence filter CC0 / Public Domain / CC BY only. Open the original source page and licence-check there. Never NC, ND, SA or unclear licences commercially. Download only from the original source link Openverse gives, into assets/audio/openverse/.
+3. Install the sound skills free: `npx skills add leonxlnx/earshot --skill real-sound` and `npx skills add leonxlnx/earshot --skill earshot`. The earshot Python package installs from GitHub in its own venv, never from PyPI (that name is a different project): `python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`. Inspect the repo before running anything from it.
+4. Foley with earshot where a moment needs it (footsteps, temple bells, doors, water, metal, rain, wind, crowd, UI): `earshot make &quot;[plain-words sound]&quot; -o assets/audio/earshot/[cue].wav`. Earshot makes no full music tracks and no speech — music/ambience stays real Openverse recordings, voice stays Step 3. No fake synthesized music bed when a real recording exists.
+5. Mix deterministically: voice on top, background ducked about -18 dB under voice, foley on exact picture seconds. Master to -14 LUFS integrated, true peak -1.5 dBTP, and report the measured numbers.
+6. Listening QA before delivery: earshot listening (real vs synthesized, sync, loudness, cleanest moment, A/B mixes) and quote its actual reading. If earshot listening is not installed, say so and report measured QA only — never invent a reading.
+7. Credits: assets/audio/credits/[video-name].md with title, creator, licence, source URL for every track; CC BY attribution also goes in the video description. Full method: https://sushil-viral-video-studio.pages.dev/sound/
+
+STEP 3 — VOICE: held for Sushil approval (verified samples sent to him first; do not add voice until he approves the route).
+
+BLOCK SONG EDIT SKILL (when the video is a voxel/block song edit): download https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip, unzip into your agent skills folder (.claude/skills, .agents/skills, .opencode/skills, .agent/skills or .cursor/skills), read its SKILL.md and follow it. Created by @letsdecode.shivam — keep credits/licences as-is. Warn me before its check.py download (a few hundred MB) and before final render (CPU 2K60 about 2-3 hours). Song copyright warning + not official Minecraft/Mojang disclaimer required.
+
+STEP 4 — DELIVER AND REPORT HONESTLY
+Deliver: finished MP4, 3 thumbnail covers, credits file, cue list, and the script with caption timings.
+QA before delivery: hook in first 3 seconds, full picture in frame, captions synced and readable on phone, voice clear over ducked background, measured -14 LUFS, no clipping/clicks, every licence checked, credits saved.
+Report: style + skills used, tracks with licences and source URLs, voice route and voice ID, measured loudness, file sizes, anything you could not do and why. Total pipeline cost must be $0: no paid API, no credits, no key anywhere.</pre></details>
+<details id="master-claude-code-en-box"><summary>Muse <span class="badge">Agent needs its own plan; pipeline itself $0, no paid API</span> <span class="badge">5813 characters</span></summary>
+<ol class="steps"><li>Open your project folder in a terminal and run `claude`.</li><li>Copy the prompt below and paste it as your first message.</li><li>Replace [TOPIC], [LANGUAGE] and [FORMAT], then press Enter.</li></ol>
+<p><button class="copy" data-for="master-claude-code-en" data-done="Copied ✓">Copy full prompt</button></p>
+<pre id="master-claude-code-en">VIRAL VIDEO STUDIO — ONE PROMPT FOR MUSE (FREE ROUTE ONLY, $0)
+You are running in Muse. Keep project rules in CLAUDE.md, put skills in .claude/skills/, use subagents for parallel sourcing/QA if helpful, and run renders in the terminal. Never put any key in CLAUDE.md or shipped code.
+
+MY VIDEO
+- Topic: [TOPIC]
+- Language for voice + captions: [LANGUAGE: Nepali / Hindi / English]
+- Format: [FORMAT: 9:16 Short 1080x1920 / 16:9 1920x1080], duration [DURATION, default 45 seconds]
+- Mood: [MOOD: suspense / war / sorrow / reverence / triumph / wonder / nature / crowd / temple / rain / wind]
+If I left anything blank, use these defaults and tell me: Nepali voice, 9:16, 45 seconds, reverence + rain. Do not stall with questions; build it.
+
+STEP 1 — GET EVERYTHING FROM VIRAL VIDEO STUDIO
+1. Clone or update the public repo: `git clone https://github.com/Sushil25742/explainer-video-studio` (if it exists, pull instead). Read its README and skills/explainer-video-studio/SKILL.md.
+2. Fetch the full skills catalogue: https://sushil-viral-video-studio.pages.dev/skills-data.json — 274 skills with a detailed prompt, required companions and install step for each. Do NOT install all 273 blindly. Pick only the skills this video needs (style, captions, thumbnails, sound, voice, workflow), install those with `npx skills add ...` exactly as their catalogue entry says, and read each SKILL.md before using it.
+3. Pick ONE of the 133 pure-code styles that fits [TOPIC] (catalogue on https://sushil-viral-video-studio.pages.dev/#videos), preview it, and render locally. No paid image/video API. If a catalogued skill is labelled paid, skip it and use the free alternative.
+4. Thumbnail: use the Studio Thumbnail Library recipes (https://sushil-viral-video-studio.pages.dev/#studio-thumbnails): real photo/frame, hook of 5 words or fewer, each cover quite different. Export 3 contrasting covers.
+
+STEP 2 — SOUND: REAL RECORDINGS FIRST (Openverse + real-sound + earshot)
+1. Cue list first: every sound, at what second, why. Save it before sourcing.
+2. Background sound/music/ambience from Openverse first (openverse.org): search by [MOOD] with licence filter CC0 / Public Domain / CC BY only. Open the original source page and licence-check there. Never NC, ND, SA or unclear licences commercially. Download only from the original source link Openverse gives, into assets/audio/openverse/.
+3. Install the sound skills free: `npx skills add leonxlnx/earshot --skill real-sound` and `npx skills add leonxlnx/earshot --skill earshot`. The earshot Python package installs from GitHub in its own venv, never from PyPI (that name is a different project): `python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`. Inspect the repo before running anything from it.
+4. Foley with earshot where a moment needs it (footsteps, temple bells, doors, water, metal, rain, wind, crowd, UI): `earshot make &quot;[plain-words sound]&quot; -o assets/audio/earshot/[cue].wav`. Earshot makes no full music tracks and no speech — music/ambience stays real Openverse recordings, voice stays Step 3. No fake synthesized music bed when a real recording exists.
+5. Mix deterministically: voice on top, background ducked about -18 dB under voice, foley on exact picture seconds. Master to -14 LUFS integrated, true peak -1.5 dBTP, and report the measured numbers.
+6. Listening QA before delivery: earshot listening (real vs synthesized, sync, loudness, cleanest moment, A/B mixes) and quote its actual reading. If earshot listening is not installed, say so and report measured QA only — never invent a reading.
+7. Credits: assets/audio/credits/[video-name].md with title, creator, licence, source URL for every track; CC BY attribution also goes in the video description. Full method: https://sushil-viral-video-studio.pages.dev/sound/
+
+STEP 3 — VOICE: held for Sushil approval (verified samples sent to him first; do not add voice until he approves the route).
+
+BLOCK SONG EDIT SKILL (when the video is a voxel/block song edit): download https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip, unzip into your agent skills folder (.claude/skills, .agents/skills, .opencode/skills, .agent/skills or .cursor/skills), read its SKILL.md and follow it. Created by @letsdecode.shivam — keep credits/licences as-is. Warn me before its check.py download (a few hundred MB) and before final render (CPU 2K60 about 2-3 hours). Song copyright warning + not official Minecraft/Mojang disclaimer required.
+
+STEP 4 — DELIVER AND REPORT HONESTLY
+Deliver: finished MP4, 3 thumbnail covers, credits file, cue list, and the script with caption timings.
+QA before delivery: hook in first 3 seconds, full picture in frame, captions synced and readable on phone, voice clear over ducked background, measured -14 LUFS, no clipping/clicks, every licence checked, credits saved.
+Report: style + skills used, tracks with licences and source URLs, voice route and voice ID, measured loudness, file sizes, anything you could not do and why. Total pipeline cost must be $0: no paid API, no credits, no key anywhere.</pre></details>
+<details id="master-codex-en-box"><summary>Codex (CLI) <span class="badge">Agent needs its own plan; pipeline itself $0, no paid API</span> <span class="badge">5801 characters</span></summary>
+<ol class="steps"><li>Open your project folder in a terminal and run `codex`.</li><li>Copy the prompt below and paste it as your first message.</li><li>Replace [TOPIC], [LANGUAGE] and [FORMAT], then press Enter.</li></ol>
+<p><button class="copy" data-for="master-codex-en" data-done="Copied ✓">Copy full prompt</button></p>
+<pre id="master-codex-en">VIRAL VIDEO STUDIO — ONE PROMPT FOR CODEX (CLI) (FREE ROUTE ONLY, $0)
+You are running in the Muse. Keep project rules in AGENTS.md, put skills in .codex/skills/ (or ~/.codex/skills/), respect the sandbox approval mode, and render locally with ffmpeg/Node in the terminal.
+
+MY VIDEO
+- Topic: [TOPIC]
+- Language for voice + captions: [LANGUAGE: Nepali / Hindi / English]
+- Format: [FORMAT: 9:16 Short 1080x1920 / 16:9 1920x1080], duration [DURATION, default 45 seconds]
+- Mood: [MOOD: suspense / war / sorrow / reverence / triumph / wonder / nature / crowd / temple / rain / wind]
+If I left anything blank, use these defaults and tell me: Nepali voice, 9:16, 45 seconds, reverence + rain. Do not stall with questions; build it.
+
+STEP 1 — GET EVERYTHING FROM VIRAL VIDEO STUDIO
+1. Clone or update the public repo: `git clone https://github.com/Sushil25742/explainer-video-studio` (if it exists, pull instead). Read its README and skills/explainer-video-studio/SKILL.md.
+2. Fetch the full skills catalogue: https://sushil-viral-video-studio.pages.dev/skills-data.json — 274 skills with a detailed prompt, required companions and install step for each. Do NOT install all 273 blindly. Pick only the skills this video needs (style, captions, thumbnails, sound, voice, workflow), install those with `npx skills add ...` exactly as their catalogue entry says, and read each SKILL.md before using it.
+3. Pick ONE of the 133 pure-code styles that fits [TOPIC] (catalogue on https://sushil-viral-video-studio.pages.dev/#videos), preview it, and render locally. No paid image/video API. If a catalogued skill is labelled paid, skip it and use the free alternative.
+4. Thumbnail: use the Studio Thumbnail Library recipes (https://sushil-viral-video-studio.pages.dev/#studio-thumbnails): real photo/frame, hook of 5 words or fewer, each cover quite different. Export 3 contrasting covers.
+
+STEP 2 — SOUND: REAL RECORDINGS FIRST (Openverse + real-sound + earshot)
+1. Cue list first: every sound, at what second, why. Save it before sourcing.
+2. Background sound/music/ambience from Openverse first (openverse.org): search by [MOOD] with licence filter CC0 / Public Domain / CC BY only. Open the original source page and licence-check there. Never NC, ND, SA or unclear licences commercially. Download only from the original source link Openverse gives, into assets/audio/openverse/.
+3. Install the sound skills free: `npx skills add leonxlnx/earshot --skill real-sound` and `npx skills add leonxlnx/earshot --skill earshot`. The earshot Python package installs from GitHub in its own venv, never from PyPI (that name is a different project): `python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`. Inspect the repo before running anything from it.
+4. Foley with earshot where a moment needs it (footsteps, temple bells, doors, water, metal, rain, wind, crowd, UI): `earshot make &quot;[plain-words sound]&quot; -o assets/audio/earshot/[cue].wav`. Earshot makes no full music tracks and no speech — music/ambience stays real Openverse recordings, voice stays Step 3. No fake synthesized music bed when a real recording exists.
+5. Mix deterministically: voice on top, background ducked about -18 dB under voice, foley on exact picture seconds. Master to -14 LUFS integrated, true peak -1.5 dBTP, and report the measured numbers.
+6. Listening QA before delivery: earshot listening (real vs synthesized, sync, loudness, cleanest moment, A/B mixes) and quote its actual reading. If earshot listening is not installed, say so and report measured QA only — never invent a reading.
+7. Credits: assets/audio/credits/[video-name].md with title, creator, licence, source URL for every track; CC BY attribution also goes in the video description. Full method: https://sushil-viral-video-studio.pages.dev/sound/
+
+STEP 3 — VOICE: held for Sushil approval (verified samples sent to him first; do not add voice until he approves the route).
+
+BLOCK SONG EDIT SKILL (when the video is a voxel/block song edit): download https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip, unzip into your agent skills folder (.claude/skills, .agents/skills, .opencode/skills, .agent/skills or .cursor/skills), read its SKILL.md and follow it. Created by @letsdecode.shivam — keep credits/licences as-is. Warn me before its check.py download (a few hundred MB) and before final render (CPU 2K60 about 2-3 hours). Song copyright warning + not official Minecraft/Mojang disclaimer required.
+
+STEP 4 — DELIVER AND REPORT HONESTLY
+Deliver: finished MP4, 3 thumbnail covers, credits file, cue list, and the script with caption timings.
+QA before delivery: hook in first 3 seconds, full picture in frame, captions synced and readable on phone, voice clear over ducked background, measured -14 LUFS, no clipping/clicks, every licence checked, credits saved.
+Report: style + skills used, tracks with licences and source URLs, voice route and voice ID, measured loudness, file sizes, anything you could not do and why. Total pipeline cost must be $0: no paid API, no credits, no key anywhere.</pre></details>
+<details id="master-codex-cloud-en-box"><summary>Codex Cloud / cloud coding agents <span class="badge">Agent needs its own plan; pipeline itself $0, no paid API</span> <span class="badge">5985 characters</span></summary>
+<ol class="steps"><li>Open Codex Cloud (or your cloud coding agent) and connect the GitHub repo Sushil25742/explainer-video-studio.</li><li>Copy the prompt below and paste it as the task.</li><li>Replace [TOPIC], [LANGUAGE] and [FORMAT], then start the task. Download the MP4, thumbnail and credits from the result.</li></ol>
+<p><button class="copy" data-for="master-codex-cloud-en" data-done="Copied ✓">Copy full prompt</button></p>
+<pre id="master-codex-cloud-en">VIRAL VIDEO STUDIO — ONE PROMPT FOR CODEX CLOUD / CLOUD CODING AGENTS (FREE ROUTE ONLY, $0)
+You are running in a cloud sandbox (Codex Cloud or similar). There is no local GPU and internet access may be limited: fetch the skills catalogue JSON and Openverse tracks first and report plainly if a download is blocked, keep renders CPU-only (ffmpeg, headless Chromium), commit outputs or attach them as task artifacts, and keep rules in AGENTS.md in the repo.
+
+MY VIDEO
+- Topic: [TOPIC]
+- Language for voice + captions: [LANGUAGE: Nepali / Hindi / English]
+- Format: [FORMAT: 9:16 Short 1080x1920 / 16:9 1920x1080], duration [DURATION, default 45 seconds]
+- Mood: [MOOD: suspense / war / sorrow / reverence / triumph / wonder / nature / crowd / temple / rain / wind]
+If I left anything blank, use these defaults and tell me: Nepali voice, 9:16, 45 seconds, reverence + rain. Do not stall with questions; build it.
+
+STEP 1 — GET EVERYTHING FROM VIRAL VIDEO STUDIO
+1. Clone or update the public repo: `git clone https://github.com/Sushil25742/explainer-video-studio` (if it exists, pull instead). Read its README and skills/explainer-video-studio/SKILL.md.
+2. Fetch the full skills catalogue: https://sushil-viral-video-studio.pages.dev/skills-data.json — 274 skills with a detailed prompt, required companions and install step for each. Do NOT install all 273 blindly. Pick only the skills this video needs (style, captions, thumbnails, sound, voice, workflow), install those with `npx skills add ...` exactly as their catalogue entry says, and read each SKILL.md before using it.
+3. Pick ONE of the 133 pure-code styles that fits [TOPIC] (catalogue on https://sushil-viral-video-studio.pages.dev/#videos), preview it, and render locally. No paid image/video API. If a catalogued skill is labelled paid, skip it and use the free alternative.
+4. Thumbnail: use the Studio Thumbnail Library recipes (https://sushil-viral-video-studio.pages.dev/#studio-thumbnails): real photo/frame, hook of 5 words or fewer, each cover quite different. Export 3 contrasting covers.
+
+STEP 2 — SOUND: REAL RECORDINGS FIRST (Openverse + real-sound + earshot)
+1. Cue list first: every sound, at what second, why. Save it before sourcing.
+2. Background sound/music/ambience from Openverse first (openverse.org): search by [MOOD] with licence filter CC0 / Public Domain / CC BY only. Open the original source page and licence-check there. Never NC, ND, SA or unclear licences commercially. Download only from the original source link Openverse gives, into assets/audio/openverse/.
+3. Install the sound skills free: `npx skills add leonxlnx/earshot --skill real-sound` and `npx skills add leonxlnx/earshot --skill earshot`. The earshot Python package installs from GitHub in its own venv, never from PyPI (that name is a different project): `python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`. Inspect the repo before running anything from it.
+4. Foley with earshot where a moment needs it (footsteps, temple bells, doors, water, metal, rain, wind, crowd, UI): `earshot make &quot;[plain-words sound]&quot; -o assets/audio/earshot/[cue].wav`. Earshot makes no full music tracks and no speech — music/ambience stays real Openverse recordings, voice stays Step 3. No fake synthesized music bed when a real recording exists.
+5. Mix deterministically: voice on top, background ducked about -18 dB under voice, foley on exact picture seconds. Master to -14 LUFS integrated, true peak -1.5 dBTP, and report the measured numbers.
+6. Listening QA before delivery: earshot listening (real vs synthesized, sync, loudness, cleanest moment, A/B mixes) and quote its actual reading. If earshot listening is not installed, say so and report measured QA only — never invent a reading.
+7. Credits: assets/audio/credits/[video-name].md with title, creator, licence, source URL for every track; CC BY attribution also goes in the video description. Full method: https://sushil-viral-video-studio.pages.dev/sound/
+
+STEP 3 — VOICE: held for Sushil approval (verified samples sent to him first; do not add voice until he approves the route).
+
+BLOCK SONG EDIT SKILL (when the video is a voxel/block song edit): download https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip, unzip into your agent skills folder (.claude/skills, .agents/skills, .opencode/skills, .agent/skills or .cursor/skills), read its SKILL.md and follow it. Created by @letsdecode.shivam — keep credits/licences as-is. Warn me before its check.py download (a few hundred MB) and before final render (CPU 2K60 about 2-3 hours). Song copyright warning + not official Minecraft/Mojang disclaimer required.
+
+STEP 4 — DELIVER AND REPORT HONESTLY
+Deliver: finished MP4, 3 thumbnail covers, credits file, cue list, and the script with caption timings.
+QA before delivery: hook in first 3 seconds, full picture in frame, captions synced and readable on phone, voice clear over ducked background, measured -14 LUFS, no clipping/clicks, every licence checked, credits saved.
+Report: style + skills used, tracks with licences and source URLs, voice route and voice ID, measured loudness, file sizes, anything you could not do and why. Total pipeline cost must be $0: no paid API, no credits, no key anywhere.</pre></details>
+<details id="master-cursor-en-box"><summary>Cursor <span class="badge">Free tier limited; pipeline itself $0, no paid API</span> <span class="badge">5836 characters</span></summary>
+<ol class="steps"><li>Open your project folder in Cursor and open the Agent chat.</li><li>Copy the prompt below and paste it as your first message.</li><li>Replace [TOPIC], [LANGUAGE] and [FORMAT], then send. Approve terminal commands when asked.</li></ol>
+<p><button class="copy" data-for="master-cursor-en" data-done="Copied ✓">Copy full prompt</button></p>
+<pre id="master-cursor-en">VIRAL VIDEO STUDIO — ONE PROMPT FOR CURSOR (FREE ROUTE ONLY, $0)
+You are running in Cursor. Keep project rules in AGENTS.md or .cursor/rules/, put skills in .cursor/skills/ if supported (otherwise keep them in a skills/ folder and read SKILL.md files directly), and use the integrated terminal for renders.
+
+MY VIDEO
+- Topic: [TOPIC]
+- Language for voice + captions: [LANGUAGE: Nepali / Hindi / English]
+- Format: [FORMAT: 9:16 Short 1080x1920 / 16:9 1920x1080], duration [DURATION, default 45 seconds]
+- Mood: [MOOD: suspense / war / sorrow / reverence / triumph / wonder / nature / crowd / temple / rain / wind]
+If I left anything blank, use these defaults and tell me: Nepali voice, 9:16, 45 seconds, reverence + rain. Do not stall with questions; build it.
+
+STEP 1 — GET EVERYTHING FROM VIRAL VIDEO STUDIO
+1. Clone or update the public repo: `git clone https://github.com/Sushil25742/explainer-video-studio` (if it exists, pull instead). Read its README and skills/explainer-video-studio/SKILL.md.
+2. Fetch the full skills catalogue: https://sushil-viral-video-studio.pages.dev/skills-data.json — 274 skills with a detailed prompt, required companions and install step for each. Do NOT install all 273 blindly. Pick only the skills this video needs (style, captions, thumbnails, sound, voice, workflow), install those with `npx skills add ...` exactly as their catalogue entry says, and read each SKILL.md before using it.
+3. Pick ONE of the 133 pure-code styles that fits [TOPIC] (catalogue on https://sushil-viral-video-studio.pages.dev/#videos), preview it, and render locally. No paid image/video API. If a catalogued skill is labelled paid, skip it and use the free alternative.
+4. Thumbnail: use the Studio Thumbnail Library recipes (https://sushil-viral-video-studio.pages.dev/#studio-thumbnails): real photo/frame, hook of 5 words or fewer, each cover quite different. Export 3 contrasting covers.
+
+STEP 2 — SOUND: REAL RECORDINGS FIRST (Openverse + real-sound + earshot)
+1. Cue list first: every sound, at what second, why. Save it before sourcing.
+2. Background sound/music/ambience from Openverse first (openverse.org): search by [MOOD] with licence filter CC0 / Public Domain / CC BY only. Open the original source page and licence-check there. Never NC, ND, SA or unclear licences commercially. Download only from the original source link Openverse gives, into assets/audio/openverse/.
+3. Install the sound skills free: `npx skills add leonxlnx/earshot --skill real-sound` and `npx skills add leonxlnx/earshot --skill earshot`. The earshot Python package installs from GitHub in its own venv, never from PyPI (that name is a different project): `python -m venv .venv &amp;&amp; .venv/bin/pip install &quot;earshot @ git+https://github.com/Leonxlnx/earshot&quot;`. Inspect the repo before running anything from it.
+4. Foley with earshot where a moment needs it (footsteps, temple bells, doors, water, metal, rain, wind, crowd, UI): `earshot make &quot;[plain-words sound]&quot; -o assets/audio/earshot/[cue].wav`. Earshot makes no full music tracks and no speech — music/ambience stays real Openverse recordings, voice stays Step 3. No fake synthesized music bed when a real recording exists.
+5. Mix deterministically: voice on top, background ducked about -18 dB under voice, foley on exact picture seconds. Master to -14 LUFS integrated, true peak -1.5 dBTP, and report the measured numbers.
+6. Listening QA before delivery: earshot listening (real vs synthesized, sync, loudness, cleanest moment, A/B mixes) and quote its actual reading. If earshot listening is not installed, say so and report measured QA only — never invent a reading.
+7. Credits: assets/audio/credits/[video-name].md with title, creator, licence, source URL for every track; CC BY attribution also goes in the video description. Full method: https://sushil-viral-video-studio.pages.dev/sound/
+
+STEP 3 — VOICE: held for Sushil approval (verified samples sent to him first; do not add voice until he approves the route).
+
+BLOCK SONG EDIT SKILL (when the video is a voxel/block song edit): download https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip, unzip into your agent skills folder (.claude/skills, .agents/skills, .opencode/skills, .agent/skills or .cursor/skills), read its SKILL.md and follow it. Created by @letsdecode.shivam — keep credits/licences as-is. Warn me before its check.py download (a few hundred MB) and before final render (CPU 2K60 about 2-3 hours). Song copyright warning + not official Minecraft/Mojang disclaimer required.
+
+STEP 4 — DELIVER AND REPORT HONESTLY
+Deliver: finished MP4, 3 thumbnail covers, credits file, cue list, and the script with caption timings.
+QA before delivery: hook in first 3 seconds, full picture in frame, captions synced and readable on phone, voice clear over ducked background, measured -14 LUFS, no clipping/clicks, every licence checked, credits saved.
+Report: style + skills used, tracks with licences and source URLs, voice route and voice ID, measured loudness, file sizes, anything you could not do and why. Total pipeline cost must be $0: no paid API, no credits, no key anywhere.</pre></details>
+</main><script>document.querySelectorAll('button.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for).innerText;try{await navigator.clipboard.writeText(t);b.textContent=b.dataset.done}catch(e){b.textContent='Select + copy'}})</script><script src="../unified.js?v=3"></script></body></html>
