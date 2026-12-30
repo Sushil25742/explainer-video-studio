@@ -126,3 +126,41 @@ thead th{background:var(--bg-subtle);color:var(--fg-secondary)}
 .gh-btn span{position:static!important;visibility:visible!important;pointer-events:auto!important;background:none!important;color:inherit!important;padding:0!important;font-size:13px!important}
 .gh-btn svg{width:14px;height:14px}
 @media(max-width:740px){.nav-actions .gh-btn{padding:0 11px!important}.gh-btn span{display:none!important}}
+
+/* ===== v11 UI layout fix (31 Dec): header fit, phone nav, tables, cards ===== */
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip}
+img,video{max-width:100%}
+.topbar{max-width:none;padding:0 24px;gap:clamp(12px,1.6vw,26px)}
+.brand,.nav-actions{flex:none}
+#media-tabs{gap:clamp(10px,1.4vw,22px);min-width:0;overflow-x:auto;scrollbar-width:none}
+#media-tabs::-webkit-scrollbar{display:none}
+.media-tab{flex:none}
+.lang-select,.lang-link{white-space:nowrap;flex:none}
+@media(max-width:1280px){.brand-tag{display:none}}
+@media(max-width:1020px){.media-tab svg{display:none}.media-tab{font-size:13px}}
+/* tables + audio never break layout */
+table{max-width:100%}
+td,th{overflow-wrap:anywhere}
+audio{width:100%;min-width:200px;max-width:340px}
+@media(max-width:900px){
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  th,td{min-width:150px}
+}
+/* skill/thumb cards: fill height, button anchored bottom, no dead space */
+.skill-card,.thumb-card,.make-card{display:flex;flex-direction:column}
+.skill-card .copy-btn,.skill-card button,.thumb-card .copy-btn{margin-top:auto;align-self:flex-start}
+.skill-card p{margin-bottom:14px}
+/* code/install lines wrap instead of truncating */
+.cli-code,code{overflow-wrap:anywhere}
+pre{overflow-x:auto;max-width:100%}
+/* dialog fits phone */
+dialog,.detail-dialog,[role="dialog"]{max-width:min(860px,calc(100vw - 24px))}
+@media(max-width:740px){
+  .topbar{padding:10px 14px 0}
+  #media-tabs{justify-content:flex-start;gap:16px;padding-right:24px;
+    -webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .media-tab{font-size:13.5px}
+  .hero,.workspace,.studio-sec{padding-left:16px;padding-right:16px}
+  h1{overflow-wrap:break-word}
+}
