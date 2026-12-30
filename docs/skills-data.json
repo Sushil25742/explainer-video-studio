@@ -1,5 +1,89 @@
 [
  {
+  "slug": "stream-clips",
+  "name": "Stream Clips",
+  "category": "Editing & Captions",
+  "what": "FEATURED · TESTED — Turns long streams/VODs into ready-to-post vertical clips with genre-matched voice and layout: facecam tight top ~30%, gameplay action bottom ~70%, seam headline + 2–4 word captions, hook in first 2s, post caption and hashtags. Quality proof approved.",
+  "cost": "Free · local · ffmpeg + deno/Node + Python 3.9+ · macOS/Windows (Linux works for most steps)",
+  "requires": [
+   "viral-clip-finder",
+   "ai-video-editor"
+  ],
+  "prompt": "STEP 0 — GET AND INSTALL THE ORIGINAL SKILL FIRST (before anything else):\nDownload the original free skill from https://nafay3d.com/#skills (the site asks for an email, then the zip downloads). Unzip it so the skill folder sits one level deep in my agent's skills folder: Muse / Claude Code — the folder my agent tells me it reads skills from (Claude Code: ~/.claude/skills/<skill-name>/); Google Antigravity: ~/.gemini/config/skills/<skill-name>/ (or project .agents/skills/); OpenCode: ~/.config/opencode/skills/<skill-name>/ (it also reads ~/.claude/skills); Codex: ~/.codex/skills/<skill-name>/; Gemini CLI: ~/.gemini/skills/<skill-name>/. Copy the whole folder, not only SKILL.md. Restart/reload the agent, confirm the skill loaded, and read its SKILL.md fully before starting. Never ask me for passwords, API keys or payment details, and never spend credits or money without showing me the cost and getting my OK first.\n\nSKILL: stream-clips\n\nMY REQUEST: [Find today's biggest streams about <topic/game> and make 3 clips from each / Clip this stream: <link>, focus on <funniest / most exciting / most useful> moments.]\n\nSETUP (first run only):\n- Check ffmpeg, deno or Node.js, and Python 3.9+. Read the setup script before running it: it builds a private Python environment and installs free tools (Whisper, OpenCV, yt-dlp) plus about 220 MB of speech models. No API keys.\n- Browser cookies: only use --cookies if I explicitly agree, and explain first that it reads my signed-in browser session for age-restricted or subscriber-only VODs. Never extract or store my cookies or passwords.\n\nRULES:\n- Only clip creators who allow clipping, or my own streams. If permission is unclear, flag it and ask me before downloading. Watch-outs: many big streamers run paid clipping programmes — do not help me evade them.\n- Download audio first, video only for the chosen clip seconds, to save disk and bandwidth.\n\nWORKFLOW:\n- List the streams you found (creator, title, length, link) before downloading anything long.\n- Transcribe locally, rank moments by loudness, chat reaction and speech content, and show me the top candidate timestamps with a one-line reason each.\n- Cut vertical 9:16 clips: facecam on top, gameplay/content below, title bar, word-by-word captions, clean loudness. Write a POSTING.md with a caption and hashtags per clip.\n- Deliver the clips for my review. Do not post them anywhere.\n\nQUALITY BAR (check before you call it done):\n- Watch/listen to the result yourself (frames, contact sheet, waveform, transcript) — never hand me an unchecked render.\n- Text must be readable on a phone: big type, high contrast, nothing important near the edges or under platform UI (title, buttons, progress bar).\n- Voice first: narration clear and in front, music and effects soft underneath, no harsh or sudden loud sounds, loudness consistent start to finish.\n- Sync is everything: captions, cuts and graphics land on the spoken word they belong to, not a beat late.\n- No placeholder text, no invented facts, no fake screenshots/receipts/messages, no real logos or people unless I supplied them and have the rights.\n- If a render, download or setup step fails, show me the exact error and the smallest fix; do not silently switch to a paid API, a different style, or a lower-quality shortcut.\n\nDELIVERABLES:\n- The finished MP4 (tell me resolution, duration and file size), the script/transcript used, and the project folder so any shot can be rebuilt.\n- A short summary: what you made, what it cost (credits/money — should be zero unless I approved), what still needs my decision.\n- Nothing posted, uploaded, shared or scheduled. I review first, always.\n\nIF SOMETHING IS MISSING:\n- Missing software, model, asset or permission: name it exactly, give me the official install/source link, and wait — do not install system software or create accounts for me.\n- Missing topic/script/idea from me: ask one short question with 3 concrete options instead of guessing.\n\nGENRE VOICE + LAYOUT RULE (mandatory — voice especially, and layout, must match the video's genre):\n- Recognise genre first, then pick voice arc, pace, layout, captions and music from the genre matrix (templates/genre-voice-layout/ on GitHub: https://github.com/Sushil25742/explainer-video-studio/tree/main/templates/genre-voice-layout).\n- Voice roster: English = Kokoro local, locked base blend af_heart 0.65 + af_bella 0.35 (warm teacher/explainer/story); energetic male blends for gaming/esports, deeper male for documentary, bright female for cozy/comedy, calm male for business/tech. Hindi = Kokoro hm_omega 0.70 + hf_alpha 0.30 base, fine-tuning ongoing. Nepali = directed Sagar best, Hemkala warm alternative, fine-tuning ongoing.\n- ROTATION RULE: don't use the same voice everywhere — change/rotate voice time to time per video/genre/series; consistency only within a series or recurring character.\n- FINE-TUNE LOOP: fine-tune voice settings every video (blend ratio, speed, pitch, volume, pauses, emphasis, script wording) and log voice/blend/settings/good/bad/feedback/next-time improvement; carry improved settings forward. Fine-tuning is direction/settings iteration, not model retraining.\n- Natural spoken script, contractions, breath pauses, clause-by-clause direction; captions re-timed to final voice; real licensed music far under voice, no harsh SFX, no flat Piper/robot voice; master -14 LUFS, true peak <= -1.\n- Layout must match genre too, safe zones clear, frame QA: nothing cut off, overlapping or empty. V2 genre-matched samples will replace current proofs when approved.\n\nGENRE LAYOUT — STREAM CLIPS:\n- Gaming/streamer: excited streamer arc (calm setup -> rising tension -> shouted peak -> warm/laugh outro), fast at peak; facecam tight top ~30%, gameplay cropped to action bottom ~70%, headline hook on the seam, captions 2-4 words just below seam with spoken word highlighted, clear of bottom 20% / right 15% platform zones; hook in first 2s, start 3-5s before moment, end after reaction.\n- Horror = hushed/tense, sparse captions, near-silence; comedy = deadpan + pause timing, punchline accent; esports = fast hype, stats card, numbers accent; cozy = soft slow warm, gentle captions, lo-fi/rain bed.\n- Only clip creators who allow clipping. Never use --cookies without my explicit approval (it reads the signed-in browser session).\n\nTESTED HERE (quality proof approved): 1080x1920, 34.1s, -13.73 LUFS, real facecam + gameplay, seam headline/captions, directed emotional voice, soft licensed bed. Honest limits: stock footage + directed TTS, no lip-sync, retro gameplay in proof. Sample credits (small print): Mixkit Free License stock, Freedoom gameplay CC BY-SA 4.0, CC0 rain bed.\nAttribution (small print): curated free skill, original download https://nafay3d.com/#skills — install from original, do not rehost.\n",
+  "reference": [
+   {
+    "label": "Genre voice + layout templates (GitHub)",
+    "url": "https://github.com/Sushil25742/explainer-video-studio/tree/main/templates/genre-voice-layout"
+   },
+   {
+    "label": "Original skill download",
+    "url": "https://nafay3d.com/#skills"
+   }
+  ],
+  "techniques": [
+   "Find the biggest streams or VODs for a topic, or start from a recording you already have.",
+   "Transcribe locally with Whisper and score moments for hook, emotion and completeness.",
+   "Cut the strongest moments into vertical 9:16 clips with facecam framing where available.",
+   "Burn in word-synced captions, clean the audio, and write the post caption with hashtags."
+  ],
+  "featured": true,
+  "sample": {
+   "label": "Tested quality proof — Stream Clips (34.1s, 1080×1920, -13.73 LUFS)",
+   "note": "Real facecam + gameplay, seam headline/captions, genre voice arc. Stock + directed TTS, no lip-sync. Credits: Mixkit Free License, Freedoom CC BY-SA 4.0, CC0 rain. Templates: github.com/Sushil25742/explainer-video-studio/tree/main/templates/genre-voice-layout",
+   "poster": "./assets/skills/stream-clips-poster.jpg",
+   "src": "./assets/skills/stream-clips-sample.mp4",
+   "aspect": "9:16"
+  },
+  "chips": [
+   "Genre: Gaming",
+   "Voice: streamer arc, rotate",
+   "Layout: facecam 30% / gameplay 70%",
+   "Seam captions"
+  ]
+ },
+ {
+  "slug": "ai-video-editor",
+  "name": "AI Video Editor",
+  "category": "Editing & Captions",
+  "what": "FEATURED · TESTED — Edits talking-head recordings with genre-matched voice and layout: cuts silences/retakes, visual change ~2s illustrating exact words, punch-ins, cards/B-roll, phrase captions, music far under voice. Quality proof approved.",
+  "cost": "Free · local · ffmpeg + Python 3.9+ · first transcript downloads a Whisper model (0.5–1.6 GB)",
+  "requires": [
+   "faceless-shorts",
+   "stream-clips"
+  ],
+  "prompt": "STEP 0 — GET AND INSTALL THE ORIGINAL SKILL FIRST (before anything else):\nDownload the original free skill from https://nafay3d.com/#skills (the site asks for an email, then the zip downloads). Unzip it so the skill folder sits one level deep in my agent's skills folder: Muse / Claude Code — the folder my agent tells me it reads skills from (Claude Code: ~/.claude/skills/<skill-name>/); Google Antigravity: ~/.gemini/config/skills/<skill-name>/ (or project .agents/skills/); OpenCode: ~/.config/opencode/skills/<skill-name>/ (it also reads ~/.claude/skills); Codex: ~/.codex/skills/<skill-name>/; Gemini CLI: ~/.gemini/skills/<skill-name>/. Copy the whole folder, not only SKILL.md. Restart/reload the agent, confirm the skill loaded, and read its SKILL.md fully before starting. Never ask me for passwords, API keys or payment details, and never spend credits or money without showing me the cost and getting my OK first.\n\nSKILL: ai-video-editor\n\nMY REQUEST: Edit my talking-head video at: [path to video file]. Style: [ask me / pick the best of the seven motion-graphics styles and tell me why]. Captions: [yes/no].\n\nSETUP (first run only):\n- Check ffmpeg and Python 3.9+. Read the setup script before running it: it installs free Python packages and a headless browser. The first transcription downloads a Whisper model once (0.5–1.6 GB; Hindi uses the larger model and is slow without a GPU — warn me first).\n- 16:9 videos only for now; if my video is vertical, tell me plainly instead of stretching it.\n\nWORKFLOW:\n- Transcribe locally, then show me your cut plan before rendering: which silences, retakes and false starts you will remove, with timestamps. Never cut meaning — if a retake is ambiguous, ask.\n- Add motion graphics that match what I am saying at that second (numbers, lists, key terms), sound effects kept soft under my voice, captions if I asked, loudness set for YouTube.\n- Render a short preview first if the video is long; then the final MP4. Keep my original file untouched and tell me exactly where outputs are.\n- Do not upload the video anywhere.\n\nQUALITY BAR (check before you call it done):\n- Watch/listen to the result yourself (frames, contact sheet, waveform, transcript) — never hand me an unchecked render.\n- Text must be readable on a phone: big type, high contrast, nothing important near the edges or under platform UI (title, buttons, progress bar).\n- Voice first: narration clear and in front, music and effects soft underneath, no harsh or sudden loud sounds, loudness consistent start to finish.\n- Sync is everything: captions, cuts and graphics land on the spoken word they belong to, not a beat late.\n- No placeholder text, no invented facts, no fake screenshots/receipts/messages, no real logos or people unless I supplied them and have the rights.\n- If a render, download or setup step fails, show me the exact error and the smallest fix; do not silently switch to a paid API, a different style, or a lower-quality shortcut.\n\nDELIVERABLES:\n- The finished MP4 (tell me resolution, duration and file size), the script/transcript used, and the project folder so any shot can be rebuilt.\n- A short summary: what you made, what it cost (credits/money — should be zero unless I approved), what still needs my decision.\n- Nothing posted, uploaded, shared or scheduled. I review first, always.\n\nIF SOMETHING IS MISSING:\n- Missing software, model, asset or permission: name it exactly, give me the official install/source link, and wait — do not install system software or create accounts for me.\n- Missing topic/script/idea from me: ask one short question with 3 concrete options instead of guessing.\n\nGENRE VOICE + LAYOUT RULE (mandatory — voice especially, and layout, must match the video's genre):\n- Recognise genre first, then pick voice arc, pace, layout, captions and music from the genre matrix (templates/genre-voice-layout/ on GitHub: https://github.com/Sushil25742/explainer-video-studio/tree/main/templates/genre-voice-layout).\n- Voice roster: English = Kokoro local, locked base blend af_heart 0.65 + af_bella 0.35 (warm teacher/explainer/story); energetic male blends for gaming/esports, deeper male for documentary, bright female for cozy/comedy, calm male for business/tech. Hindi = Kokoro hm_omega 0.70 + hf_alpha 0.30 base, fine-tuning ongoing. Nepali = directed Sagar best, Hemkala warm alternative, fine-tuning ongoing.\n- ROTATION RULE: don't use the same voice everywhere — change/rotate voice time to time per video/genre/series; consistency only within a series or recurring character.\n- FINE-TUNE LOOP: fine-tune voice settings every video (blend ratio, speed, pitch, volume, pauses, emphasis, script wording) and log voice/blend/settings/good/bad/feedback/next-time improvement; carry improved settings forward. Fine-tuning is direction/settings iteration, not model retraining.\n- Natural spoken script, contractions, breath pauses, clause-by-clause direction; captions re-timed to final voice; real licensed music far under voice, no harsh SFX, no flat Piper/robot voice; master -14 LUFS, true peak <= -1.\n- Layout must match genre too, safe zones clear, frame QA: nothing cut off, overlapping or empty. V2 genre-matched samples will replace current proofs when approved.\n\nGENRE LAYOUT — AI VIDEO EDITOR:\n- Tutorial/talking-head: clear warm teacher voice, steady pace, emphasis on key words; layout visual change ~every 2s illustrating exact words (number=counter, process=steps building, list=stacking, claim=key words large), punch-ins 1.14-1.25x, B-roll/UI cards, phrase captions 1-5 words lower-third clear of mouth, one accent max.\n- Business = confident, data cards; story = emotional arc, real B-roll per sentence; tech = crisp energetic, real UI full frame + cursor highlight; documentary = deep slow, real evidence/maps/parallax.\n- Open on first real line, cut silences/retakes/dead air, leave breath after key lines, music far under voice, soft taps only.\n\nKNOWN FRESH-INSTALL FIXES: pin av==16.1.0 (av 19.1.0 breaks faster-whisper transcription); ffmpeg 9.1 removed -filter_complex_script — patch cut.py/render.py to pass filter graph inline or use a work-folder shim.\n\nTESTED HERE (quality proof approved): 1280x720, 49.0s, -13.96 LUFS, cut 57.6s -> 49.0s (retake + silence + dead air removed), graphics illustrating words, phrase captions. Honest limits: stock footage + directed TTS, no lip-sync, 720p proof. Sample credits (small print): Mixkit Free License stock, MusicLFiles CC BY 4.0 music.\nAttribution (small print): curated free skill, original download https://nafay3d.com/#skills — install from original, do not rehost.\n",
+  "reference": [
+   {
+    "label": "Genre voice + layout templates (GitHub)",
+    "url": "https://github.com/Sushil25742/explainer-video-studio/tree/main/templates/genre-voice-layout"
+   },
+   {
+    "label": "Original skill download",
+    "url": "https://nafay3d.com/#skills"
+   }
+  ],
+  "techniques": [
+   "Transcribe the talking-head recording locally with Whisper (English and Hindi supported).",
+   "Cut silences, retakes and false starts by editing the transcript, then rebuild the timeline in ffmpeg.",
+   "Add motion graphics, captions and zooms in one of seven styles, timed to the speech.",
+   "Master loudness to about -14 LUFS and export ready to post."
+  ],
+  "featured": true,
+  "sample": {
+   "label": "Tested quality proof — AI Video Editor (49.0s, 720p, -13.96 LUFS)",
+   "note": "Retake/silences cut 57.6s to 49.0s, graphics illustrate words, phrase captions. Stock + directed TTS, no lip-sync. Credits: Mixkit Free License, MusicLFiles CC BY 4.0. Templates: github.com/Sushil25742/explainer-video-studio/tree/main/templates/genre-voice-layout",
+   "poster": "./assets/skills/ai-video-editor-poster.jpg",
+   "src": "./assets/skills/ai-video-editor-sample.mp4",
+   "aspect": "16:9"
+  },
+  "chips": [
+   "Genre: Tutorial",
+   "Voice: warm teacher, rotate",
+   "Layout: visual change ~2s",
+   "Phrase captions"
+  ]
+ },
+ {
   "slug": "explainer-video",
   "name": "Explainer Video",
   "category": "Explainer",
@@ -3890,54 +3974,6 @@
    "Write the narration script and generate a free local voice; word timings sync the captions.",
    "Draw and animate every scene in code (Node, Chrome, ffmpeg, Python) — no camera or presenter needed.",
    "Add procedural sound and music, render 1080x1920, and master to about -14 LUFS."
-  ]
- },
- {
-  "slug": "stream-clips",
-  "name": "Stream Clips",
-  "category": "Editing & Captions",
-  "what": "Turns long streams and VODs into ready-to-post vertical clips: finds big streams for a topic, listens locally with Whisper, picks the loudest/most-reacted moments, cuts 9:16 clips with facecam on top, word captions, title bar, post caption and hashtags.",
-  "cost": "Free · local · ffmpeg + deno/Node + Python 3.9+ · macOS/Windows (Linux works for most steps)",
-  "requires": [
-   "viral-clip-finder",
-   "ai-video-editor"
-  ],
-  "prompt": "STEP 0 — GET AND INSTALL THE ORIGINAL SKILL FIRST (before anything else):\nThis is a free skill by Nafay 3D, not by this site. Download it from the original page https://nafay3d.com/#skills (the site asks for an email, then the zip downloads). Unzip it so the skill folder sits one level deep in my agent's skills folder: Muse / Claude Code — the folder my agent tells me it reads skills from (Claude Code: ~/.claude/skills/<skill-name>/); Google Antigravity: ~/.gemini/config/skills/<skill-name>/ (or project .agents/skills/); OpenCode: ~/.config/opencode/skills/<skill-name>/ (it also reads ~/.claude/skills); Codex: ~/.codex/skills/<skill-name>/; Gemini CLI: ~/.gemini/skills/<skill-name>/. Copy the whole folder, not only SKILL.md. Restart/reload the agent, confirm the skill loaded, and read its SKILL.md fully before starting. Never ask me for passwords, API keys or payment details, and never spend credits or money without showing me the cost and getting my OK first.\n\nSKILL: stream-clips (by Nafay 3D — credit him, original: https://nafay3d.com/#skills)\n\nMY REQUEST: [Find today's biggest streams about <topic/game> and make 3 clips from each / Clip this stream: <link>, focus on <funniest / most exciting / most useful> moments.]\n\nSETUP (first run only):\n- Check ffmpeg, deno or Node.js, and Python 3.9+. Read the setup script before running it: it builds a private Python environment and installs free tools (Whisper, OpenCV, yt-dlp) plus about 220 MB of speech models. No API keys.\n- Browser cookies: only use --cookies if I explicitly agree, and explain first that it reads my signed-in browser session for age-restricted or subscriber-only VODs. Never extract or store my cookies or passwords.\n\nRULES:\n- Only clip creators who allow clipping, or my own streams. If permission is unclear, flag it and ask me before downloading. Watch-outs: many big streamers run paid clipping programmes — do not help me evade them.\n- Download audio first, video only for the chosen clip seconds, to save disk and bandwidth.\n\nWORKFLOW:\n- List the streams you found (creator, title, length, link) before downloading anything long.\n- Transcribe locally, rank moments by loudness, chat reaction and speech content, and show me the top candidate timestamps with a one-line reason each.\n- Cut vertical 9:16 clips: facecam on top, gameplay/content below, title bar, word-by-word captions, clean loudness. Write a POSTING.md with a caption and hashtags per clip.\n- Deliver the clips for my review. Do not post them anywhere.\n\nQUALITY BAR (check before you call it done):\n- Watch/listen to the result yourself (frames, contact sheet, waveform, transcript) — never hand me an unchecked render.\n- Text must be readable on a phone: big type, high contrast, nothing important near the edges or under platform UI (title, buttons, progress bar).\n- Voice first: narration clear and in front, music and effects soft underneath, no harsh or sudden loud sounds, loudness consistent start to finish.\n- Sync is everything: captions, cuts and graphics land on the spoken word they belong to, not a beat late.\n- No placeholder text, no invented facts, no fake screenshots/receipts/messages, no real logos or people unless I supplied them and have the rights.\n- If a render, download or setup step fails, show me the exact error and the smallest fix; do not silently switch to a paid API, a different style, or a lower-quality shortcut.\n\nDELIVERABLES:\n- The finished MP4 (tell me resolution, duration and file size), the script/transcript used, and the project folder so any shot can be rebuilt.\n- A short summary: what you made, what it cost (credits/money — should be zero unless I approved), what still needs my decision.\n- Nothing posted, uploaded, shared or scheduled. I review first, always.\n\nIF SOMETHING IS MISSING:\n- Missing software, model, asset or permission: name it exactly, give me the official install/source link, and wait — do not install system software or create accounts for me.\n- Missing topic/script/idea from me: ask one short question with 3 concrete options instead of guessing.",
-  "reference": [
-   {
-    "label": "Original skill library source",
-    "url": "https://nafay3d.com"
-   }
-  ],
-  "techniques": [
-   "Find the biggest streams or VODs for a topic, or start from a recording you already have.",
-   "Transcribe locally with Whisper and score moments for hook, emotion and completeness.",
-   "Cut the strongest moments into vertical 9:16 clips with facecam framing where available.",
-   "Burn in word-synced captions, clean the audio, and write the post caption with hashtags."
-  ]
- },
- {
-  "slug": "ai-video-editor",
-  "name": "AI Video Editor",
-  "category": "Editing & Captions",
-  "what": "Edits talking-head recordings: local Whisper transcript (English/Hindi), cuts silences, retakes and false starts, then adds code-drawn motion graphics in one of seven styles, sound effects and optional captions. 16:9 for now.",
-  "cost": "Free · local · ffmpeg + Python 3.9+ · first transcript downloads a Whisper model (0.5–1.6 GB)",
-  "requires": [
-   "faceless-shorts",
-   "stream-clips"
-  ],
-  "prompt": "STEP 0 — GET AND INSTALL THE ORIGINAL SKILL FIRST (before anything else):\nThis is a free skill by Nafay 3D, not by this site. Download it from the original page https://nafay3d.com/#skills (the site asks for an email, then the zip downloads). Unzip it so the skill folder sits one level deep in my agent's skills folder: Muse / Claude Code — the folder my agent tells me it reads skills from (Claude Code: ~/.claude/skills/<skill-name>/); Google Antigravity: ~/.gemini/config/skills/<skill-name>/ (or project .agents/skills/); OpenCode: ~/.config/opencode/skills/<skill-name>/ (it also reads ~/.claude/skills); Codex: ~/.codex/skills/<skill-name>/; Gemini CLI: ~/.gemini/skills/<skill-name>/. Copy the whole folder, not only SKILL.md. Restart/reload the agent, confirm the skill loaded, and read its SKILL.md fully before starting. Never ask me for passwords, API keys or payment details, and never spend credits or money without showing me the cost and getting my OK first.\n\nSKILL: ai-video-editor (by Nafay 3D — credit him, original: https://nafay3d.com/#skills)\n\nMY REQUEST: Edit my talking-head video at: [path to video file]. Style: [ask me / pick the best of the seven motion-graphics styles and tell me why]. Captions: [yes/no].\n\nSETUP (first run only):\n- Check ffmpeg and Python 3.9+. Read the setup script before running it: it installs free Python packages and a headless browser. The first transcription downloads a Whisper model once (0.5–1.6 GB; Hindi uses the larger model and is slow without a GPU — warn me first).\n- 16:9 videos only for now; if my video is vertical, tell me plainly instead of stretching it.\n\nWORKFLOW:\n- Transcribe locally, then show me your cut plan before rendering: which silences, retakes and false starts you will remove, with timestamps. Never cut meaning — if a retake is ambiguous, ask.\n- Add motion graphics that match what I am saying at that second (numbers, lists, key terms), sound effects kept soft under my voice, captions if I asked, loudness set for YouTube.\n- Render a short preview first if the video is long; then the final MP4. Keep my original file untouched and tell me exactly where outputs are.\n- Do not upload the video anywhere.\n\nQUALITY BAR (check before you call it done):\n- Watch/listen to the result yourself (frames, contact sheet, waveform, transcript) — never hand me an unchecked render.\n- Text must be readable on a phone: big type, high contrast, nothing important near the edges or under platform UI (title, buttons, progress bar).\n- Voice first: narration clear and in front, music and effects soft underneath, no harsh or sudden loud sounds, loudness consistent start to finish.\n- Sync is everything: captions, cuts and graphics land on the spoken word they belong to, not a beat late.\n- No placeholder text, no invented facts, no fake screenshots/receipts/messages, no real logos or people unless I supplied them and have the rights.\n- If a render, download or setup step fails, show me the exact error and the smallest fix; do not silently switch to a paid API, a different style, or a lower-quality shortcut.\n\nDELIVERABLES:\n- The finished MP4 (tell me resolution, duration and file size), the script/transcript used, and the project folder so any shot can be rebuilt.\n- A short summary: what you made, what it cost (credits/money — should be zero unless I approved), what still needs my decision.\n- Nothing posted, uploaded, shared or scheduled. I review first, always.\n\nIF SOMETHING IS MISSING:\n- Missing software, model, asset or permission: name it exactly, give me the official install/source link, and wait — do not install system software or create accounts for me.\n- Missing topic/script/idea from me: ask one short question with 3 concrete options instead of guessing.",
-  "reference": [
-   {
-    "label": "Original skill library source",
-    "url": "https://nafay3d.com"
-   }
-  ],
-  "techniques": [
-   "Transcribe the talking-head recording locally with Whisper (English and Hindi supported).",
-   "Cut silences, retakes and false starts by editing the transcript, then rebuild the timeline in ffmpeg.",
-   "Add motion graphics, captions and zooms in one of seven styles, timed to the speech.",
-   "Master loudness to about -14 LUFS and export ready to post."
   ]
  },
  {
