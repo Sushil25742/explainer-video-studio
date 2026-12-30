@@ -4,32 +4,32 @@
 
 ## Official resources
 
-- [Website](https://sushil25742.github.io/explainer-video-studio/)
+- [Website](https://sushil-viral-video-studio.pages.dev/)
 - [Source and installation](https://github.com/Sushil25742/explainer-video-studio)
 - [Maintainer · Viral Video Studio by Sushil Kumar Sah](https://github.com/Studio)
 - [MIT license](https://github.com/Sushil25742/explainer-video-studio/blob/main/LICENSE)
 
 ## Guides
 
-- [Guides](https://sushil25742.github.io/explainer-video-studio/guides/)
-- [How do I make a 3D explainer video with code?](https://sushil25742.github.io/explainer-video-studio/guides/3d-explainer-with-code/)
-- [怎么用代码做一条 3D 科普视频？](https://sushil25742.github.io/explainer-video-studio/zh/guides/3d-explainer-with-code/)
-- [How do I connect Viral Video Studio to an AI coding assistant with MCP?](https://sushil25742.github.io/explainer-video-studio/mcp/)
-- [怎么用 MCP 把 Viral Video Studio 接入 AI 编码助手？](https://sushil25742.github.io/explainer-video-studio/zh/mcp/)
+- [Guides](https://sushil-viral-video-studio.pages.dev/guides/)
+- [How do I make a 3D explainer video with code?](https://sushil-viral-video-studio.pages.dev/guides/3d-explainer-with-code/)
+- [怎么用代码做一条 3D 科普视频？](https://sushil-viral-video-studio.pages.dev/zh/guides/3d-explainer-with-code/)
+- [How do I connect Viral Video Studio to an AI coding assistant with MCP?](https://sushil-viral-video-studio.pages.dev/mcp/)
+- [怎么用 MCP 把 Viral Video Studio 接入 AI 编码助手？](https://sushil-viral-video-studio.pages.dev/zh/mcp/)
 
-- [Resources](https://sushil25742.github.io/explainer-video-studio/resources/)
-- [How can I make a 3D explainer without a paid API?](https://sushil25742.github.io/explainer-video-studio/guides/free-3d-explainer/)
-- [Which open-source tool fits a faceless YouTube explainer?](https://sushil25742.github.io/explainer-video-studio/guides/faceless-youtube-tools/)
-- [How do I keep a 3D bar chart accurate on screen?](https://sushil25742.github.io/explainer-video-studio/guides/accurate-3d-charts/)
-- [How do I turn a README into a launch video with Claude Code or Codex?](https://sushil25742.github.io/explainer-video-studio/guides/readme-to-launch-video/)
-- [How do I make a vertical 3D Short from a widescreen animation?](https://sushil25742.github.io/explainer-video-studio/guides/vertical-3d-shorts/)
-- [资源库](https://sushil25742.github.io/explainer-video-studio/zh/resources/)
-- [中文指南](https://sushil25742.github.io/explainer-video-studio/zh/guides/)
-- [不用付费 API 怎么做 3D 科普视频](https://sushil25742.github.io/explainer-video-studio/zh/guides/free-3d-explainer/)
-- [不露脸的 YouTube 科普视频用什么工具](https://sushil25742.github.io/explainer-video-studio/zh/guides/faceless-youtube-tools/)
-- [3D 柱状图怎样避免透视误导](https://sushil25742.github.io/explainer-video-studio/zh/guides/accurate-3d-charts/)
-- [怎么用 Claude Code 或 Codex 把 README 做成发布短片](https://sushil25742.github.io/explainer-video-studio/zh/guides/readme-to-launch-video/)
-- [横屏 3D 动画怎样改成竖屏 Shorts](https://sushil25742.github.io/explainer-video-studio/zh/guides/vertical-3d-shorts/)
+- [Resources](https://sushil-viral-video-studio.pages.dev/resources/)
+- [How can I make a 3D explainer without a paid API?](https://sushil-viral-video-studio.pages.dev/guides/free-3d-explainer/)
+- [Which open-source tool fits a faceless YouTube explainer?](https://sushil-viral-video-studio.pages.dev/guides/faceless-youtube-tools/)
+- [How do I keep a 3D bar chart accurate on screen?](https://sushil-viral-video-studio.pages.dev/guides/accurate-3d-charts/)
+- [How do I turn a README into a launch video with Claude Code or Codex?](https://sushil-viral-video-studio.pages.dev/guides/readme-to-launch-video/)
+- [How do I make a vertical 3D Short from a widescreen animation?](https://sushil-viral-video-studio.pages.dev/guides/vertical-3d-shorts/)
+- [资源库](https://sushil-viral-video-studio.pages.dev/zh/resources/)
+- [中文指南](https://sushil-viral-video-studio.pages.dev/zh/guides/)
+- [不用付费 API 怎么做 3D 科普视频](https://sushil-viral-video-studio.pages.dev/zh/guides/free-3d-explainer/)
+- [不露脸的 YouTube 科普视频用什么工具](https://sushil-viral-video-studio.pages.dev/zh/guides/faceless-youtube-tools/)
+- [3D 柱状图怎样避免透视误导](https://sushil-viral-video-studio.pages.dev/zh/guides/accurate-3d-charts/)
+- [怎么用 Claude Code 或 Codex 把 README 做成发布短片](https://sushil-viral-video-studio.pages.dev/zh/guides/readme-to-launch-video/)
+- [横屏 3D 动画怎样改成竖屏 Shorts](https://sushil-viral-video-studio.pages.dev/zh/guides/vertical-3d-shorts/)
 
 ## Capabilities and limits
 
@@ -40,7 +40,7 @@
 
 ## Examples
 
-- [3D scale comparison](https://sushil25742.github.io/explainer-video-studio/demos/wealth-scale-skyscraper/)
+- [3D scale comparison](https://sushil-viral-video-studio.pages.dev/demos/wealth-scale-skyscraper/)
 - [MCP tool definitions](https://github.com/Sushil25742/explainer-video-studio/blob/main/core/mcp/server.mjs)
 
 ## Also by Viral Video Studio by Sushil Kumar Sah
