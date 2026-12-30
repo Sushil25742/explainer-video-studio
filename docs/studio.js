@@ -6,6 +6,7 @@
  // ---- detail dialog (shared: skills, routes, thumbnails) ----
  const dlg=document.createElement('dialog');dlg.id='prompt-detail';dlg.setAttribute('aria-labelledby','pd-title');
  dlg.innerHTML=`<div class="pd-head"><div><span class="tag" id="pd-cat"></span><span class="tag" id="pd-cost"></span><h3 id="pd-title"></h3><p id="pd-what"></p></div><button type="button" id="pd-close" aria-label="Close">✕</button></div>
+ <div id="pd-extra"></div>
  <div class="pd-req"><b>Required skills — install first</b><div id="pd-req-list"></div></div>
  <div class="pd-actions"><button type="button" class="copy-btn" id="pd-copy">Copy full detailed prompt</button><span id="pd-len"></span></div>
  <pre id="pd-prompt" tabindex="0"></pre>`;
@@ -18,6 +19,17 @@
    const cost=dlg.querySelector('#pd-cost');cost.textContent=item.cost||'Free · local';
    cost.className='tag '+(/paid|key|gpu|engine/i.test(item.cost||'')?'cost-paid':'cost-free');
    dlg.querySelector('#pd-what').textContent=item.what||'';
+   // optional curated extras: reference links, sample, generation steps
+   const extra=dlg.querySelector('#pd-extra');let eh='';
+   const refs=(item.reference||[]).filter(r=>r&&/^https:\/\//.test(r.url||''));
+   if(refs.length)eh+=`<div class="pd-sec"><b>Reference</b><ul class="pd-refs">${refs.map(r=>`<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.label||r.url)}</a></li>`).join('')}</ul></div>`;
+   const sm=item.sample;
+   if(sm&&sm.src)eh+=`<div class="pd-sec"><b>Sample</b><div class="pd-sample"><video class="${sm.aspect==='16:9'?'wide':''}" controls playsinline preload="metadata" ${sm.poster?`poster="${esc(sm.poster)}"`:''} src="${esc(sm.src)}"></video><div><p class="pd-sample-label">${esc(sm.label||'Sample video')}</p>${sm.note?`<p class="pd-sample-note">${esc(sm.note)}</p>`:''}</div></div></div>`;
+   const dl=item.download;
+   if(dl&&dl.url)eh+=`<div class="pd-sec"><b>Skill file</b><p class="pd-download"><a class="copy-btn pd-download-btn" href="${esc(dl.url)}" download>${esc(dl.label||'Download skill file')}</a></p>${dl.note?`<p class="pd-sample-note">${esc(dl.note)}</p>`:''}</div>`;
+   const tech=item.techniques||[];
+   if(tech.length)eh+=`<div class="pd-sec"><b>How the video gets generated</b><ol class="pd-steps">${tech.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></div>`;
+   extra.innerHTML=eh;
    dlg.querySelector('#pd-len').textContent=currentPrompt.length.toLocaleString()+' characters · fully detailed';
    const req=item.requires||[];
    dlg.querySelector('#pd-req-list').innerHTML=req.length?req.map(r=>{
@@ -31,7 +43,7 @@
  };
  dlg.querySelector('#pd-close').onclick=()=>dlg.close();
  dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
- dlg.addEventListener('close',()=>{if(/^#(skills|routes|thumbnails)\//.test(location.hash))history.replaceState(null,'','#skills')});
+ dlg.addEventListener('close',()=>{const v=dlg.querySelector('video');if(v)v.pause();if(/^#(skills|routes|thumbnails)\//.test(location.hash))history.replaceState(null,'','#skills')});
  const copyBtn=dlg.querySelector('#pd-copy');copyBtn.dataset.label=copyBtn.textContent;
  copyBtn.onclick=()=>copy(currentPrompt,copyBtn);
 
@@ -62,7 +74,7 @@
   const render=()=>{
    const list=skills.filter(s=>(cat==='All'||s.category===cat)&&(!q||(s.name+' '+s.slug+' '+s.category+' '+s.what).toLowerCase().includes(q)));
    count.textContent=list.length+' of '+skills.length+' skills shown · free routes first · click a skill for its full detailed prompt';
-   grid.innerHTML=list.slice(0,shown).map(s=>`<article class="skill-card" data-slug="${esc(s.slug)}" tabindex="0" role="button" aria-label="View detailed prompt for ${esc(s.name)}"><span class="tag">${esc(s.category)}</span><span class="tag ${/paid|key|gpu|engine/i.test(s.cost)?'cost-paid':'cost-free'}">${esc(s.cost)}</span><h3>${esc(s.name)}</h3><p>${esc(s.what)}</p><button class="copy-btn view-btn">View detailed prompt</button></article>`).join('')
+   grid.innerHTML=list.slice(0,shown).map(s=>`<article class="skill-card${s.featured?' featured':''}" data-slug="${esc(s.slug)}" tabindex="0" role="button" aria-label="View detailed prompt for ${esc(s.name)}"><span class="tag">${esc(s.category)}</span><span class="tag ${/paid|key|gpu|engine/i.test(s.cost)?'cost-paid':'cost-free'}">${esc(s.cost)}</span>${s.featured?'<span class="tag featured-tag">★ Featured · Tested</span>':''}<h3>${esc(s.name)}</h3><p>${esc(s.what)}</p>${(s.chips||[]).length?`<div class="genre-chips">${s.chips.map(c=>`<span class="tag genre-chip">${esc(c)}</span>`).join('')}</div>`:''}${s.sample?`<p class="sample-note">▶ Tested sample inside — click to watch</p>`:''}<button class="copy-btn view-btn">View detailed prompt</button></article>`).join('')
      +(list.length>shown?`<button class="chip" id="skill-more" style="grid-column:1/-1">Show more skills (${list.length-shown} remaining)</button>`:'')
      ||'<p>No skills match.</p>';
    grid.querySelectorAll('.skill-card').forEach(card=>{

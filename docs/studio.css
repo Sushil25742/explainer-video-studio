@@ -67,3 +67,22 @@ h1,h2,h3,.content-title{font-family:"Space Grotesk",system-ui,sans-serif!importa
 .pd-actions{display:flex;align-items:center;gap:14px;margin-top:16px}.pd-actions span{color:var(--fg-muted);font-size:13px}
 #pd-prompt{margin-top:14px;background:var(--bg-subtle);border:1.5px solid var(--border);border-radius:14px;padding:18px;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;line-height:1.65;color:var(--fg);max-height:46vh;overflow:auto}
 @media(max-width:640px){#prompt-detail{padding:16px;max-height:94vh}#pd-prompt{max-height:52vh;font-size:12.5px}.pd-head h3{font-size:20px}}
+.pd-sec{margin-top:16px}.pd-sec>b{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg-muted)}
+.pd-refs{margin:8px 0 0;padding-left:18px}.pd-refs li{margin:4px 0;font-size:14px}
+.pd-refs a{color:#ffb020;text-decoration:underline;text-underline-offset:3px;word-break:break-word}
+:root[data-theme="light"] .pd-refs a{color:#c81e3a}
+.pd-sample{display:flex;gap:16px;margin-top:10px;align-items:flex-start}
+.pd-sample video{width:min(240px,42vw);aspect-ratio:9/16;max-height:56vh;background:#000;border:1.5px solid var(--border);border-radius:14px;flex:none}
+.pd-sample-label{margin:0 0 6px;font-weight:700;color:var(--fg);font-size:15px}
+.pd-sample-note{margin:0;color:var(--fg-secondary);font-size:14px;line-height:1.55}
+.pd-steps{margin:8px 0 0;padding-left:20px}.pd-steps li{margin:6px 0;color:var(--fg-secondary);font-size:14.5px;line-height:1.55}
+@media(max-width:640px){.pd-sample{flex-direction:column}.pd-sample video{width:min(280px,78vw);margin:0 auto}}
+.pd-download{margin:10px 0 8px}.pd-download-btn{display:inline-block;text-decoration:none}
+
+.skill-card.featured{border-color:#ffb020;box-shadow:0 0 0 1px #ffb02033}
+.tag.featured-tag{background:#ffb020;color:#1a1200;border-color:#ffb020}
+.genre-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.tag.genre-chip{text-transform:none;letter-spacing:0;font-weight:600}
+.sample-note{font-weight:700;color:var(--fg)}
+.pd-sample video.wide{width:min(440px,100%);aspect-ratio:16/9;max-height:52vh}
+@media(max-width:640px){.pd-sample video.wide{width:100%}}
