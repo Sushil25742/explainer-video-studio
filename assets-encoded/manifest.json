@@ -1,13 +1,269 @@
 {
  "format": "base64-parts-v1",
- "count": 487,
+ "count": 545,
  "files": [
+  {
+   "path": "assets/audio/credits/nepali-voice-sample.mp3",
+   "size": 48096,
+   "sha256": "f1614042fb93ac08b4b67e8af3af1f9fb64c61b714d668bb716bc1d021ba1825",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/credits/nepali-voice-sample.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/openverse/bell-ring-lsoundaccount-cc0.mp3",
+   "size": 250342,
+   "sha256": "c4d45b4ed25a248ebb095832f834228fb00912f85fd5a105636327d2f32cf24f",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/openverse/bell-ring-lsoundaccount-cc0.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/openverse/rain-sound-and-rainforest-innorecords-cc0.mp3",
+   "size": 5468620,
+   "sha256": "3fb52816724ddab1b4af2c6c2106965595e228af38133b4eef4a3a6552980e10",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/openverse/rain-sound-and-rainforest-innorecords-cc0.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/openverse/rainy-mansion-wind-fire-thunder-szegvari-cc0.mp3",
+   "size": 2173728,
+   "sha256": "1f4a5571022e081e6f42c1769b5b80fae506f378df37d49deffbb41bfc3b2982",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/openverse/rainy-mansion-wind-fire-thunder-szegvari-cc0.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/voice/E-hemkala-ne-directed-v2.mp3",
+   "size": 228909,
+   "sha256": "307a94e13fc355402ba5e210fd5c2ac8fa441ac876fe1441c854996baa3c85a8",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/voice/E-hemkala-ne-directed-v2.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/voice/F-sagar-ne-directed-v2.mp3",
+   "size": 220845,
+   "sha256": "849d10345b43d0941af3cc6ae9de07b69912bf23eec371bd62f92d7f420c1d85",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/voice/F-sagar-ne-directed-v2.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/voice/G-hemkala-v2-in-video-mix.mp3",
+   "size": 365325,
+   "sha256": "53806c3c3da17c70fa22dfaa497cafb476ca59c0c8e4a287e524a3cba602d94e",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/voice/G-hemkala-v2-in-video-mix.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/voice/H-madhur-hi-directed.mp3",
+   "size": 308205,
+   "sha256": "c8dc203a27ce4750076ed68f95db23ce558277c54357048db4e1930cfe28da03",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/voice/H-madhur-hi-directed.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/voice/I-swara-hi-directed.mp3",
+   "size": 307245,
+   "sha256": "50626b400e6b86cc22feacc2aa05050a00ef922260b4c6f9589c618d2e1f8fc9",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/voice/I-swara-hi-directed.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/voice/J-christopher-en-directed.mp3",
+   "size": 281805,
+   "sha256": "a849c8c11b7dfbfcc9d9fd09544a19779e44d126eac984fafeced94d2bd4b00b",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/voice/J-christopher-en-directed.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/voice/K-aria-en-directed.mp3",
+   "size": 274605,
+   "sha256": "06be5b98bb876cb66a416b21d939f6b1b97eb804baa630dc7d2ffadd0d805069",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/voice/K-aria-en-directed.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/voice/L-madhur-hi-in-video-mix.mp3",
+   "size": 388845,
+   "sha256": "0d3157dd87763fc677ca8956f90929feeaf3a2cdaeba9a568dac7d411b3bc310",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/voice/L-madhur-hi-in-video-mix.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/audio/voice/M-christopher-en-in-video-mix.mp3",
+   "size": 362445,
+   "sha256": "4fc5ffca263e31af7f150cb2ab8d13ed57e2442379fa73c2dfac794f33c841e4",
+   "encoded_parts": [
+    "assets-encoded/assets/audio/voice/M-christopher-en-in-video-mix.mp3.b64"
+   ]
+  },
+  {
+   "path": "assets/skills/block-song-edit.zip",
+   "size": 9481449,
+   "sha256": "42c5df9056f74883ee8a92c9f92ecb1d9ad975691f0bba87cba1368e4f5aabc8",
+   "encoded_parts": [
+    "assets-encoded/assets/skills/block-song-edit.zip.b64.part001",
+    "assets-encoded/assets/skills/block-song-edit.zip.b64.part002"
+   ]
+  },
   {
    "path": "core/tests/fixtures/orbital-relay-draco.glb",
    "size": 61008,
    "sha256": "576c71639b3ec2649274754f103635c65fe917480aa1292fabe9c67930052cc5",
    "encoded_parts": [
     "assets-encoded/core/tests/fixtures/orbital-relay-draco.glb.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/audio/voice/E-hemkala-ne-directed-v2.mp3",
+   "size": 228909,
+   "sha256": "307a94e13fc355402ba5e210fd5c2ac8fa441ac876fe1441c854996baa3c85a8",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/audio/voice/E-hemkala-ne-directed-v2.mp3.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/audio/voice/F-sagar-ne-directed-v2.mp3",
+   "size": 220845,
+   "sha256": "849d10345b43d0941af3cc6ae9de07b69912bf23eec371bd62f92d7f420c1d85",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/audio/voice/F-sagar-ne-directed-v2.mp3.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/audio/voice/G-hemkala-v2-in-video-mix.mp3",
+   "size": 365325,
+   "sha256": "53806c3c3da17c70fa22dfaa497cafb476ca59c0c8e4a287e524a3cba602d94e",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/audio/voice/G-hemkala-v2-in-video-mix.mp3.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/audio/voice/T-kokoro-heart-bella-en-v4.mp3",
+   "size": 606285,
+   "sha256": "397294cee33bf7c6a8467e1a00b4e79412610789ffe36096a6e4847bfb921283",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/audio/voice/T-kokoro-heart-bella-en-v4.mp3.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/audio/voice/U-kokoro-omega-alpha-hi-v4.mp3",
+   "size": 824685,
+   "sha256": "89fe7b464565a8559e5631f1ad8f265185fa61afb1629d81ca79e3833537cddf",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/audio/voice/U-kokoro-omega-alpha-hi-v4.mp3.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/audio/voice/V-kokoro-en-in-video-mix-v4.mp3",
+   "size": 686925,
+   "sha256": "a4931f0db05b7c650e45050cfc1ce22f7af84435f48025a9d3a8bc824c0a8054",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/audio/voice/V-kokoro-en-in-video-mix-v4.mp3.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/audio/voice/W-kokoro-hi-in-video-mix-v4.mp3",
+   "size": 905325,
+   "sha256": "db9ac9f79790142b78367566a00e2351b87f9a1ec38b23b40ffb5110e9b470cc",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/audio/voice/W-kokoro-hi-in-video-mix-v4.mp3.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/skills/ai-video-editor-poster.jpg",
+   "size": 52494,
+   "sha256": "f07a1b689288e4cc18c97de19bcf8122bd6fcfa3c122c8c6c48b9828ab65c71f",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/skills/ai-video-editor-poster.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/skills/ai-video-editor-sample.mp4",
+   "size": 3368804,
+   "sha256": "aa0c741d31cfdb8eebb3594ebb9b5ec7987f9abb6e9153c0c91ca21d25e65522",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/skills/ai-video-editor-sample.mp4.b64.part001",
+    "assets-encoded/docs/assets/skills/ai-video-editor-sample.mp4.b64.part002",
+    "assets-encoded/docs/assets/skills/ai-video-editor-sample.mp4.b64.part003"
+   ]
+  },
+  {
+   "path": "docs/assets/skills/block-song-edit-cover.jpg",
+   "size": 40041,
+   "sha256": "feb873b3f1e210ccf5818b0d3bc9af6d085526a94ee129f544c66b8555f4ce44",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/skills/block-song-edit-cover.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/skills/block-song-edit-preview.mp4",
+   "size": 7779359,
+   "sha256": "957c4ac2f9e683ba6bd04891fbc4239d8a0c8dcadc992d1c8273abd5975632ee",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/skills/block-song-edit-preview.mp4.b64.part001",
+    "assets-encoded/docs/assets/skills/block-song-edit-preview.mp4.b64.part002"
+   ]
+  },
+  {
+   "path": "docs/assets/skills/block-song-edit.zip",
+   "size": 9481449,
+   "sha256": "42c5df9056f74883ee8a92c9f92ecb1d9ad975691f0bba87cba1368e4f5aabc8",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/skills/block-song-edit.zip.b64.part001",
+    "assets-encoded/docs/assets/skills/block-song-edit.zip.b64.part002"
+   ]
+  },
+  {
+   "path": "docs/assets/skills/roblox-story-shorts-poster.jpg",
+   "size": 163528,
+   "sha256": "1197f54c2d035a4fa243fe0a869630024ec580d4266c975a5244109580a9303b",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/skills/roblox-story-shorts-poster.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/skills/roblox-story-shorts-sample.mp4",
+   "size": 4506779,
+   "sha256": "ca5bf91f5f3c6135a35b13f86c94cde8898ff8bcc0d62c86a7c07f092e125b30",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/skills/roblox-story-shorts-sample.mp4.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/skills/roblox-story-shorts-skill.zip",
+   "size": 14014,
+   "sha256": "287cd3c3f73f9b957a16213f33ad2fe74dff943a1e652a4660f5787b61dd3b42",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/skills/roblox-story-shorts-skill.zip.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/skills/stream-clips-poster.jpg",
+   "size": 88543,
+   "sha256": "1407e20414ea92e810a7eb2aeae79b07ab77f4442f9c9db3ddc590882c5227c6",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/skills/stream-clips-poster.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/assets/skills/stream-clips-sample.mp4",
+   "size": 4188591,
+   "sha256": "db6ffa25ad0cf5ad14ad8add6be44887fb150adccabdebe1b7dc22486bb41751",
+   "encoded_parts": [
+    "assets-encoded/docs/assets/skills/stream-clips-sample.mp4.b64.part001",
+    "assets-encoded/docs/assets/skills/stream-clips-sample.mp4.b64.part002",
+    "assets-encoded/docs/assets/skills/stream-clips-sample.mp4.b64.part003",
+    "assets-encoded/docs/assets/skills/stream-clips-sample.mp4.b64.part004"
    ]
   },
   {
@@ -1383,8 +1639,15 @@
    "size": 4595346,
    "sha256": "74ed109803486b0876e7391b9dfbbf468ab44f5d9311c6e3d6e7fbf0135a0946",
    "encoded_parts": [
-    "assets-encoded/docs/readme/trailer-hero.webp.b64.part001",
-    "assets-encoded/docs/readme/trailer-hero.webp.b64.part002"
+    "assets-encoded/docs/readme/trailer-hero.webp.b64"
+   ]
+  },
+  {
+   "path": "docs/sound-proof/viral-sound-proof-24s.mp4",
+   "size": 2539236,
+   "sha256": "5050a45775e95b3c817f1aaf60816d8e39f8a90c21f9d4833d9a52c091e7055b",
+   "encoded_parts": [
+    "assets-encoded/docs/sound-proof/viral-sound-proof-24s.mp4.b64"
    ]
   },
   {
@@ -3652,34 +3915,6 @@
    ]
   },
   {
-   "path": "docs/trailer/launch-trailer-16x9.mp4",
-   "size": 15547352,
-   "sha256": "cbdbb82ca03a3b2450999680b08eb1a2507313bf292ec5b329629676e090a5de",
-   "encoded_parts": [
-    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part001",
-    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part002",
-    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part003",
-    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part004",
-    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part005"
-   ]
-  },
-  {
-   "path": "docs/vendor/jsm/libs/draco/draco_decoder.wasm",
-   "size": 285747,
-   "sha256": "c55a594e8ffd18426d36b27fea9618af3df5e173640a3e56d46f09d76f0574f2",
-   "encoded_parts": [
-    "assets-encoded/docs/vendor/jsm/libs/draco/draco_decoder.wasm.b64"
-   ]
-  },
-  {
-   "path": "styles/glb-3d-showcase/demo/assets/orbital-relay.glb",
-   "size": 231864,
-   "sha256": "b67c9f0e4c9a592be498d355180ca98b2b7b3148fb8b759e5cd9dbfc123a587e",
-   "encoded_parts": [
-    "assets-encoded/styles/glb-3d-showcase/demo/assets/orbital-relay.glb.b64"
-   ]
-  },
-  {
    "path": "docs/thumbnails/studio/01-news-report.jpg",
    "size": 287874,
    "sha256": "3f1f6d5f7d4011495e79f672f88e167abca946f5aadb07bebec612010e0be79b",
@@ -3901,6 +4136,241 @@
    "sha256": "a95dcfff4ba231d93bca50e78da5fb7d1ff8c53e625454c1dec987ddb913bb80",
    "encoded_parts": [
     "assets-encoded/docs/thumbnails/studio/28-finance-newspaper.jpg.b64"
+   ]
+  },
+  {
+   "path": "docs/trailer/launch-trailer-16x9.mp4",
+   "size": 15547352,
+   "sha256": "cbdbb82ca03a3b2450999680b08eb1a2507313bf292ec5b329629676e090a5de",
+   "encoded_parts": [
+    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part001",
+    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part002",
+    "assets-encoded/docs/trailer/launch-trailer-16x9.mp4.b64.part003"
+   ]
+  },
+  {
+   "path": "docs/vendor/jsm/libs/draco/draco_decoder.wasm",
+   "size": 285747,
+   "sha256": "c55a594e8ffd18426d36b27fea9618af3df5e173640a3e56d46f09d76f0574f2",
+   "encoded_parts": [
+    "assets-encoded/docs/vendor/jsm/libs/draco/draco_decoder.wasm.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/engine/Baloo2-ExtraBold.ttf",
+   "size": 421836,
+   "sha256": "0f63d0bfd172c8524aed9c0a8134b9959625e8cdb794a2c767522862b7badd47",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/engine/Baloo2-ExtraBold.ttf.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/engine/models/boy.vox",
+   "size": 565118,
+   "sha256": "dc0bd9fde984b07bf6d799454e11da11e77ccfee5488f4a147197ccd29462853",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/engine/models/boy.vox.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/engine/models/cow.vox",
+   "size": 30512,
+   "sha256": "a27d59b7af77daa189c0b6a136889ae08d6ece4ae9f33c45ff8533d7e28d0647",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/engine/models/cow.vox.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/engine/models/girl.vox",
+   "size": 655164,
+   "sha256": "7adc5a72ecd51948f14bd43d3995facf894c2c7f9e4150c83fe1a6bcab489080",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/engine/models/girl.vox.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/engine/models/haveli.vox",
+   "size": 933968,
+   "sha256": "1c48999fc2f1990cfe48fc35a7aeec2cfdcf499ead2326cb1b6041a6bc6d486c",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/engine/models/haveli.vox.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/engine/models/windmill.vox",
+   "size": 152333,
+   "sha256": "7137cf723d24b777b3f9d93dbe6d4b72b2fefe7e3020d650b104398d11e41bfc",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/engine/models/windmill.vox.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/example/example-preview.mp4",
+   "size": 7779359,
+   "sha256": "957c4ac2f9e683ba6bd04891fbc4239d8a0c8dcadc992d1c8273abd5975632ee",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/example/example-preview.mp4.b64.part001",
+    "assets-encoded/skills/block-song-edit/example/example-preview.mp4.b64.part002"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/example/tune.mp3",
+   "size": 461325,
+   "sha256": "6bb3ee20d2ebb6401a301e6e63ec2d07f8403e6d2dfc806097ea3f67874f76ab",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/example/tune.mp3.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactBell_heavy_001.ogg",
+   "size": 15577,
+   "sha256": "9df61e3ae9a83dc65e5a1fd3ed19d480876f3b22b963a1b9ef6fa293592dcec4",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactBell_heavy_001.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactBell_heavy_003.ogg",
+   "size": 9429,
+   "sha256": "5572ccdeb3b62373b86fa955355b3a222c36e815f0636ba16165189a21cf2514",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactBell_heavy_003.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactGlass_light_000.ogg",
+   "size": 6526,
+   "sha256": "d750cf88097d0c3e69920e6e14496e1444e1a9da01aa4cca8f5ec8cb44c57b4f",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactGlass_light_000.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactGlass_light_002.ogg",
+   "size": 6562,
+   "sha256": "710db7451bb7857b9140dfe6afe4621ea2188ad65eda3919c569d1bb285b933d",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactGlass_light_002.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactPlank_medium_000.ogg",
+   "size": 12016,
+   "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactPlank_medium_000.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactPlank_medium_001.ogg",
+   "size": 12082,
+   "sha256": "d7c304319f8beac616231b62041fa8da74045b62d7155965516efb9b19303df4",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactPlank_medium_001.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactPlank_medium_002.ogg",
+   "size": 12313,
+   "sha256": "f6a14da45994229676b4f29e6a35f504b5c2ec2b8166fb1a3b1aa004bc6911ef",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactPlank_medium_002.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactSoft_heavy_000.ogg",
+   "size": 6570,
+   "sha256": "49e7ca88743fca974bb8676ea138b751cfd8f9033b5e7af8736c2a215d6edbc1",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactSoft_heavy_000.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactSoft_heavy_001.ogg",
+   "size": 6689,
+   "sha256": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactSoft_heavy_001.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactWood_heavy_000.ogg",
+   "size": 6233,
+   "sha256": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactWood_heavy_000.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactWood_heavy_002.ogg",
+   "size": 6146,
+   "sha256": "ce1e06f2a05f2634c645cb72f6a1623e64bc2d92be34917430a61031fb6597d4",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactWood_heavy_002.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactWood_light_000.ogg",
+   "size": 6343,
+   "sha256": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactWood_light_000.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactWood_light_001.ogg",
+   "size": 6373,
+   "sha256": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactWood_light_001.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactWood_light_002.ogg",
+   "size": 6366,
+   "sha256": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactWood_light_002.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactWood_medium_000.ogg",
+   "size": 6575,
+   "sha256": "1723a9fd25103ed41af06054814e84e65f4a772bac86ab2dc927da93d9592ff5",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactWood_medium_000.ogg.b64"
+   ]
+  },
+  {
+   "path": "skills/block-song-edit/sounds/impactWood_medium_002.ogg",
+   "size": 6607,
+   "sha256": "3f3f1917428b828f733a963167833c707bf88296ff158e1559c57c5cb813d799",
+   "encoded_parts": [
+    "assets-encoded/skills/block-song-edit/sounds/impactWood_medium_002.ogg.b64"
+   ]
+  },
+  {
+   "path": "styles/glb-3d-showcase/demo/assets/orbital-relay.glb",
+   "size": 231864,
+   "sha256": "b67c9f0e4c9a592be498d355180ca98b2b7b3148fb8b759e5cd9dbfc123a587e",
+   "encoded_parts": [
+    "assets-encoded/styles/glb-3d-showcase/demo/assets/orbital-relay.glb.b64"
+   ]
+  },
+  {
+   "path": "templates/genre-voice-layout/images/ai-video-editor-proof.jpg",
+   "size": 52494,
+   "sha256": "f07a1b689288e4cc18c97de19bcf8122bd6fcfa3c122c8c6c48b9828ab65c71f",
+   "encoded_parts": [
+    "assets-encoded/templates/genre-voice-layout/images/ai-video-editor-proof.jpg.b64"
+   ]
+  },
+  {
+   "path": "templates/genre-voice-layout/images/stream-clips-proof.jpg",
+   "size": 88543,
+   "sha256": "1407e20414ea92e810a7eb2aeae79b07ab77f4442f9c9db3ddc590882c5227c6",
+   "encoded_parts": [
+    "assets-encoded/templates/genre-voice-layout/images/stream-clips-proof.jpg.b64"
    ]
   }
  ]
