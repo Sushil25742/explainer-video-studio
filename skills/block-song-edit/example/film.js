@@ -78,7 +78,7 @@ export async function boot(cv,WW,HH,q){const R=new Renderer(cv,WW,HH,q&&q.get('o
  const spray=drift(R,240,{box:[20,9,14],size:[.05,.17],v:[-5,2.2,3],cols:['#eefaff','#bfe4f5'],sway:.8,seed:9});root.add(spray);
  const bolts=[1,2,3].map(s=>{const b=new Boxes(),r=rng(s*7);let x=0,y=30;while(y>0){const d=(r()-.5)*3.2;b.add(x+d/2,y-1.3,0,Math.abs(d)+.45,.45,.45,'#e8f0ff',M.LAMP);b.add(x+d,y-1.4,0,.45,1.5,.45,'#ffffff',M.LAMP);if(r()>.6)b.add(x+d+1.2,y-1.6,0,2.4,.3,.3,'#cfe0ff',M.LAMP);x+=d;y-=1.4}const o=b.obj(R,{noShadow:true,emis:7});root.add(o);return o});
  const heart=(()=>{const m=['.##.##.','#######','#######','.#####.','..###..','...#...'];const l=[];m.forEach((r,j)=>[...r].forEach((c,i)=>{if(c==='#')for(const z of[0,1])l.push({p:[(i-3)*.09,(2.5-j)*.09,z*.09-.045],s:.092,c:(i<3&&j<3&&z)?'#ff8fa8':'#ff2f56',m:M.LAMP,d:hash2(i,j)})}));return cubes(R,l,{spread:2,up:.5,inDur:.35,seed:2})})();root.add(heart);
- {const o=new OffscreenCanvas(WW,HH),x=o.getContext('2d'),k=WW/1440;x.font=`800 ${36*k}px Baloo2`;x.textAlign='right';x.shadowColor='rgba(0,0,0,.55)';x.shadowBlur=8*k;x.fillStyle='rgba(255,255,255,.86)';x.fillText('@yourname',1256*k,318*k);R.over=R.tex(o,false)}
+ {const o=new OffscreenCanvas(WW,HH),x=o.getContext('2d'),k=WW/1440;x.font=`800 ${36*k}px Baloo2`;x.textAlign='right';x.shadowColor='rgba(0,0,0,.55)';x.shadowBlur=8*k;x.fillStyle='rgba(255,255,255,.86)';x.fillText('Sushil S.H. Sah',1256*k,318*k);R.over=R.tex(o,false)}
  const NEVER=[1e9,null];const mix3=(k,...p)=>{k=clamp(k)*(p.length-1);const i=Math.min(p.length-2,Math.floor(k));return v3(p[i],p[i+1],k-i)};
  // ---- cameras, one per shot
  const CAM={

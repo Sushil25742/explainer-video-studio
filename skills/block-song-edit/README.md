@@ -52,4 +52,4 @@ Abhi tak ye files asli MagicaVoxel app mein kholkar nahi dekhi gayi hain, sirf h
 - Gaana uske banane walon ka hota hai. Instagram awaaz band kar sakta hai: wahi gaana Instagram ki music library se lagana sabse safe hai.
 - Ye official Minecraft product nahi hai, aur Mojang ya Microsoft se juda ya unka approve kiya hua nahi hai. Game ki textures, sounds ya logo ismein nahi hain, tum bhi mat daalna.
 
-Banaya: @letsdecode.shivam
+Banaya: Sushil S.H. Sah

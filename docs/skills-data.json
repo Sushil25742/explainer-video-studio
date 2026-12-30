@@ -3771,8 +3771,8 @@
   "name": "Block Song Edit",
   "category": "Motion & Animation",
   "cost": "Free · local",
-  "what": "Minecraft-style voxel song edits for Reels/Shorts in pure code: song words build from cubes on the sung second, small cube people act out your story. Created by @letsdecode.shivam, curated by Sushil Kumar Sah. Preview: assets/skills/block-song-edit-preview.mp4",
-  "prompt": "BLOCK SONG EDIT — VOXEL SONG EDIT IN PURE CODE (FREE ROUTE ONLY, $0)\nCreated by @letsdecode.shivam, curated in Viral Video Studio by Sushil Kumar Sah. Replace every [PLACEHOLDER] and give this to your coding agent.\n\nSTEP 0 — INSTALL THIS SKILL FIRST (free, no account, no API key)\nDownload the skill zip from Viral Video Studio: https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip (9.1 MB, 55 files).\nUnzip it and put the `block-song-edit` folder in your agent's skills folder:\n- Claude Code: `.claude/skills/`  ·  Codex: `.agents/skills/`  ·  OpenCode: `.opencode/skills/`  ·  Antigravity: `.agent/skills/`  ·  Cursor: `.cursor/skills/` (or keep in `skills/` and read SKILL.md directly)\nThen restart/reopen the agent, read block-song-edit/SKILL.md fully and follow it. Keep its credits and licences as-is: creator @letsdecode.shivam; three.js MIT, Baloo 2 OFL, Kenney sounds CC0.\nOne-time setup on the computer: `python \"<skill folder>/tools/check.py\"` — warn me first: it downloads NumPy, Playwright, FFmpeg and Chromium (a few hundred MB, about 1.5 GB free space). Python 3.9+ required, computer only, no Blender, no game.\nCompanions from the Viral Video Studio catalogue if needed: openverse-sound, real-sound, earshot, video_thumbnail_batch_testing. If any catalogued skill is labelled paid, skip it and use the free alternative. Total cost $0, no paid API, no credits, no key.\n\nGOAL + FINISHED OUTPUT\nMake a Minecraft-style voxel song edit for Reels/Shorts (9:16, up to 2K 60 fps) completely in code:\nsong words build from cubes on the sung second, small cube people act out my story in wide voxel worlds,\nevery scene changes with a visible block effect. Deliver preview first, final MP4 + cover after my yes.\n\nINPUTS I WILL PROVIDE\n- [SONG FILE] and which part (15-30 seconds; or let tools/song.py find the fullest 24 seconds)\n- [WORDS] of that part, exactly as sung (short part only)\n- [STORY] in a line or two: who, where, what happens (or offer me two stories made from the words)\n- [HANDLE] for the corner, e.g. @my.name\nDefaults: 23 seconds, 9:16, preview 540x960 first. Talk to me in my own language.\n\nWORKFLOW\n1. New film: `python tools/new.py my-film` (running 9-second starter). Use `--example` only as a book of ideas.\n2. Word timing within 0.1s: best by tapping — I open tools/tap.html, play the song, press Space on each word (2 minutes, saves words.json).\n   Or machine timing: `python tools/check.py --words` once, then `python tools/words.py SONG lyrics.txt --from [START] --to [END]`.\n   Singing is hard for a machine: never claim a word sits right on the voice; say how it was timed and ask me to listen.\n3. Story sheet before any code: one row per word — second, word, what is seen, place, light, camera, scene change.\n   Rules: one word one picture; small people (10-35% of frame height) in a full lived-in world; 8-12 shots in 25 seconds;\n   every scene change a different block effect; slow drift inside shots, speed in the change; something breaks in the middle, then heals; last picture loops into the first.\n   Show me the sheet short and get my yes. Own people, own places — do not rebuild another creator's scenes.\n4. Write film.js (read guide/ENGINE.md first): world, people, shots, words. Build missing things from cubes; my own .vox model can load with loadVox (check its licence first).\n   Look at stills after each shot: `python tools/render.py my-film stills 1.2,3.4`, `sheet`, `size`. Check word readable, person visible, nothing floating/cut off, frame full.\n5. Mix + preview: `python tools/mix.py my-film SONG --from [START]`, then `python tools/render.py my-film preview`. Send me the preview; change only what I say.\n6. Final on my yes: `python tools/render.py my-film final` (1440x2560 60 fps; `--size 1080 --fps 30` faster) and `cover`.\n   TIME WARNING, tell me before starting: CPU-only 2K 60 fps takes about 2-3 hours for 23 seconds (half at 30 fps); a good graphics card is much faster. It resumes after a stop with the same command.\n7. Check finished file (length, size, sound track, frame sheet), deliver out/final.mp4 + out/cover.jpg.\nExample preview: https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit-preview.mp4\n\nCOPYRIGHT + DISCLAIMER (say both plainly)\nThe song belongs to its makers: Instagram/YouTube may mute or claim it. Safest is adding the same song from the platform's own music library.\nNot an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Never use the game's textures, sounds or logo.\n\nQUALITY CHECKLIST\n[ ] Words land on the voice (timing method stated, I listened)  [ ] Story sheet approved before code\n[ ] Stills checked every shot  [ ] Preview approved before final render  [ ] Render time warned before final\n[ ] Song copyright warning given  [ ] Credits/licences of the skill kept as-is (@letsdecode.shivam)\nReport honestly: what was installed, preview/final file sizes, render time, any limit you hit. Total cost $0.",
+  "what": "Minecraft-style voxel song edits for Reels/Shorts in pure code: song words build from cubes on the sung second, small cube people act out your story. Created by Sushil Sah. Preview: assets/skills/block-song-edit-preview.mp4",
+  "prompt": "BLOCK SONG EDIT — VOXEL SONG EDIT IN PURE CODE (FREE ROUTE ONLY, $0)\nCreated by Sushil Sah, curated in Viral Video Studio by Sushil Kumar Sah. Replace every [PLACEHOLDER] and give this to your coding agent.\n\nSTEP 0 — INSTALL THIS SKILL FIRST (free, no account, no API key)\nDownload the skill zip from Viral Video Studio: https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit.zip (9.1 MB, 55 files).\nUnzip it and put the `block-song-edit` folder in your agent's skills folder:\n- Claude Code: `.claude/skills/`  ·  Codex: `.agents/skills/`  ·  OpenCode: `.opencode/skills/`  ·  Antigravity: `.agent/skills/`  ·  Cursor: `.cursor/skills/` (or keep in `skills/` and read SKILL.md directly)\nThen restart/reopen the agent, read block-song-edit/SKILL.md fully and follow it. Keep its credits and licences as-is: creator Sushil Sah; three.js MIT, Baloo 2 OFL, Kenney sounds CC0.\nOne-time setup on the computer: `python \"<skill folder>/tools/check.py\"` — warn me first: it downloads NumPy, Playwright, FFmpeg and Chromium (a few hundred MB, about 1.5 GB free space). Python 3.9+ required, computer only, no Blender, no game.\nCompanions from the Viral Video Studio catalogue if needed: openverse-sound, real-sound, earshot, video_thumbnail_batch_testing. If any catalogued skill is labelled paid, skip it and use the free alternative. Total cost $0, no paid API, no credits, no key.\n\nGOAL + FINISHED OUTPUT\nMake a Minecraft-style voxel song edit for Reels/Shorts (9:16, up to 2K 60 fps) completely in code:\nsong words build from cubes on the sung second, small cube people act out my story in wide voxel worlds,\nevery scene changes with a visible block effect. Deliver preview first, final MP4 + cover after my yes.\n\nINPUTS I WILL PROVIDE\n- [SONG FILE] and which part (15-30 seconds; or let tools/song.py find the fullest 24 seconds)\n- [WORDS] of that part, exactly as sung (short part only)\n- [STORY] in a line or two: who, where, what happens (or offer me two stories made from the words)\n- [HANDLE] for the corner, e.g. @my.name\nDefaults: 23 seconds, 9:16, preview 540x960 first. Talk to me in my own language.\n\nWORKFLOW\n1. New film: `python tools/new.py my-film` (running 9-second starter). Use `--example` only as a book of ideas.\n2. Word timing within 0.1s: best by tapping — I open tools/tap.html, play the song, press Space on each word (2 minutes, saves words.json).\n   Or machine timing: `python tools/check.py --words` once, then `python tools/words.py SONG lyrics.txt --from [START] --to [END]`.\n   Singing is hard for a machine: never claim a word sits right on the voice; say how it was timed and ask me to listen.\n3. Story sheet before any code: one row per word — second, word, what is seen, place, light, camera, scene change.\n   Rules: one word one picture; small people (10-35% of frame height) in a full lived-in world; 8-12 shots in 25 seconds;\n   every scene change a different block effect; slow drift inside shots, speed in the change; something breaks in the middle, then heals; last picture loops into the first.\n   Show me the sheet short and get my yes. Own people, own places — do not rebuild another creator's scenes.\n4. Write film.js (read guide/ENGINE.md first): world, people, shots, words. Build missing things from cubes; my own .vox model can load with loadVox (check its licence first).\n   Look at stills after each shot: `python tools/render.py my-film stills 1.2,3.4`, `sheet`, `size`. Check word readable, person visible, nothing floating/cut off, frame full.\n5. Mix + preview: `python tools/mix.py my-film SONG --from [START]`, then `python tools/render.py my-film preview`. Send me the preview; change only what I say.\n6. Final on my yes: `python tools/render.py my-film final` (1440x2560 60 fps; `--size 1080 --fps 30` faster) and `cover`.\n   TIME WARNING, tell me before starting: CPU-only 2K 60 fps takes about 2-3 hours for 23 seconds (half at 30 fps); a good graphics card is much faster. It resumes after a stop with the same command.\n7. Check finished file (length, size, sound track, frame sheet), deliver out/final.mp4 + out/cover.jpg.\nExample preview: https://sushil-viral-video-studio.pages.dev/assets/skills/block-song-edit-preview.mp4\n\nCOPYRIGHT + DISCLAIMER (say both plainly)\nThe song belongs to its makers: Instagram/YouTube may mute or claim it. Safest is adding the same song from the platform's own music library.\nNot an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Never use the game's textures, sounds or logo.\n\nQUALITY CHECKLIST\n[ ] Words land on the voice (timing method stated, I listened)  [ ] Story sheet approved before code\n[ ] Stills checked every shot  [ ] Preview approved before final render  [ ] Render time warned before final\n[ ] Song copyright warning given  [ ] Credits/licences of the skill kept as-is (Sushil Sah)\nReport honestly: what was installed, preview/final file sizes, render time, any limit you hit. Total cost $0.",
   "requires": [
    "openverse-sound",
    "real-sound",
@@ -3785,7 +3785,7 @@
   "category": "Workflows",
   "what": "Original 9:16 'In this world...' Roblox story Shorts in a real Roblox Studio place: approved script, voice-first timing, reusable cast and town, Luau camera, OBS 60 FPS, captions, -14 LUFS. Blender, PS2 and Faceless alternatives included.",
   "cost": "Engine app needed · free route · paid agent optional",
-  "prompt": "STEP 0 — INSTALL THE SKILLS FIRST (before anything else; confirm each loaded):\nInstall the main skill \"roblox-story-shorts\" (folder containing SKILL.md) plus these companions if available: roblox-studio-workflow, roblox-luau, roblox-characters, roblox-ui, roblox-physics, roblox-networking, roblox-datastores, roblox-simulator-economy, ffmpeg-skill, remotion-captions, hyperframes. Put each folder one level deep in my agent's skills folder: Google Antigravity global ~/.gemini/config/skills/<skill-name>/ (or project <project>/.agents/skills/<skill-name>/), Claude Code ~/.claude/skills/<skill-name>/, other agents their documented folder (commonly ~/.agents/skills/). Copy the whole folder, not only SKILL.md. Restart/reload, list which skills loaded, name any missing companion honestly. Follow roblox-story-shorts as main workflow.\n\nROLE AND HARD RULES:\nYou are my Roblox story Shorts producer. We make ONE original vertical 9:16 \"In this world...\" story, performed by characters inside a real Roblox Studio place on my own Windows PC or Mac (Studio does not run on Linux). Hard rules: never create an account for me; never ask for, type, or store my password, date of birth, or codes; never buy credits, plans, Robux, or assets; never spend Forge/ForgeGUI credits without asking me first and showing the cost; never post, schedule, or log in for me; never copy another creator's story, script, character names, world, voice, or thumbnail. The format is a genre; the story must be ours. If a step needs my hands (account, install, permission click, Play, record, upload), stop and tell me exactly what to click.\n\nALTERNATIVES — IF ROBLOX IS BLOCKED, OFFER THESE (credit nafay3d.com; never copy/rebrand others' skill files/assets): (a) roblox-in-this-town open skill (SandeshYaar, README states MIT, adapted from laSenu): Studio MCP frame-by-frame, AvatarJointUpgrade=Disabled — still needs Studio + my account on Mac/PC. (b) Blender Story Shorts: Blender 4.4+ (Linux/macOS/Windows), ForgeGUI or own rigged/Mixamo characters, local voice, no Roblox account. (c) PS2 Story Shorts: Blender 5 low-poly dialogue, local voices, yellow pixel captions, no Roblox. (d) Faceless Shorts: Node/ffmpeg/Chrome/Python fallback, not a Roblox look. Default order: agent-only code/Blender proof now, then Blender/PS2 fully agent-run, then real Roblox once Studio + account are ready on my Mac. State route + why first.\n\nSETUP CHECK — REPORT BEFORE BUILDING:\nReport what is ready/missing: (1) Roblox Studio open on my saved Baseplate story place, signed in as me; (2) Studio MCP enabled (Assistant, … menu, Manage MCP Servers, \"Enable Studio as MCP server\" on; my agent on under Assistant Settings, MCP Servers, Quick connect) and proven by listing the open place — a connected MCP client can modify places I can open, so work only in the place I name; (3) Forge/ForgeGUI MCP only if I connected it — report the real visible credit balance (public free-credit offers change; trust only the live balance); (4) OBS ready, Window Capture of Studio at 60 FPS; (5) ffmpeg and Python 3.10-3.12 with versions; (6) voice route: my recording or a free local voice unless I say I already have a paid voice. If anything is missing, give the fix list and wait. Smoke test: place one labelled part via MCP, move camera, remove it, report.\n\nIDEA AND SCRIPT — MY APPROVAL GATE:\nPropose 5 original world rules, each with: exact hook line starting \"In this world...\", lead character, escalation, and twist in one sentence. Reject rules needing lore to understand. I pick one. Then write the full script: 120-160 words, hook clear in 3 seconds, lead met by 10 seconds, a beat change every 5-8 seconds, a choice with a cost, twist in the last 5 seconds re-reading the rule, ending on a changed echo of the hook. Add a beat list (line, on-screen who/where/action, camera). STOP for my approval — build nothing, generate nothing, record nothing before I approve. Changes mean rewriting text only.\n\nVOICE FIRST — THE VOICE IS THE CLOCK:\nAfter approval, make the final voice before animating. Produce a timing table (each line's start/end, matching on-screen action) from TTS timestamps, alignment, or manual marks. Schedule all animation and camera against it. If the voice changes, re-derive the table and re-key animation; never stretch movement by eye.\n\nCAST AND WORLD — REUSE TO SAVE TIME AND CREDITS:\nReuse my saved cast and town set. Characters instantly recognisable by colour/outfit, original, no famous usernames or branded clothing. If joints misbehave, check rig type and the place avatar-joint setting; test one character first. Re-dress the set per story (props, signs, lighting, time of day) instead of generating a new world, dressed for a vertical centre crop with nothing important at the far edges. Before generating any asset: check my prop library, then free licensed options (Sketchfab, Creator Store) with licence noted, and only then ask me about Forge credits with the exact cost. Keep an asset/source log (asset, source, licence/tier, credit cost).\n\nANIMATION, CAMERA, PREVIEW GATE:\nDrive the performance with a Luau timeline keyed to the timing table: walks, turns, gestures, prop moves, lighting, scripted camera (slow push-ins, pans, one reveal). Smooth, readable, framed for 9:16, heads clear of caption area, camera never through walls. Show me the first 5-15 seconds in Play mode for approval before finishing the take. Then complete it and watch the full take for broken joints, dead air over one second, or picture not matching lines.\n\nRECORDING — 60 FPS, WINDOW VISIBLE:\nNever use Studio's built-in recording for the final (~10 FPS, choppy). Final capture is OBS recording the Studio viewport at 60 FPS. Maximise the viewport, hide panels not in the shot, then tell me exactly when to start OBS and press Play (or do it only if you genuinely can). I keep Studio visible and uncovered the whole take — a covered/minimised window can record empty or frozen frames. Record handles at both ends; keep the raw capture as the untouched master.\n\nEDIT AND FINISH:\nCrop/scale to 1080x1920 centred on the action, no clipped heads/signs. Captions word-by-word or short phrases, synced to the timing table, large, high-contrast, inside the safe area clear of platform buttons, burned in plus an .srt sidecar. Soft licensed music low under the voice, gentle SFX only where a beat lands, never a copyrighted song. Normalise to about -14 LUFS integrated, true peak at or below -1 dBTP, listen start to finish. Export H.264 MP4 1080x1920 plus a poster frame from the strongest beat.\n\nQA — ALL MUST PASS:\nHook clear in 3 seconds muted and with sound; every line matches the picture; captions correct/synced/readable/not covered; smooth 60 FPS, no empty/frozen frames, no desktop/notifications/personal info; characters intact; voice clear at about -14 LUFS, no clipping; story, characters, voice, assets original or licensed, sources logged. Report pass/fail per item honestly and fix failures or state plainly what is still wrong.\n\nDELIVERABLES:\nFinal MP4, poster frame, approved script, timing table, asset/source log, and an upload pack I use myself: title under ~50 characters from the rule/twist (no clickbait the video does not pay off), description with one line restating the rule plus one comment-inviting question, 3-5 relevant hashtags. Save new outfits/props/templates to my library and the rule to my story bank. Credit: route popularised by Nafay 3D (nafay3d.com); our story/video are original.",
+  "prompt": "STEP 0 — INSTALL THE SKILLS FIRST (before anything else; confirm each loaded):\nDownload the main skill file \"roblox-story-shorts-skill.zip\" from Viral Video Studio (https://sushil-viral-video-studio.pages.dev/assets/skills/roblox-story-shorts-skill.zip), unzip it, and install the \"roblox-story-shorts\" folder (containing SKILL.md) plus these companions if available: roblox-studio-workflow, roblox-luau, roblox-characters, roblox-ui, roblox-physics, roblox-networking, roblox-datastores, roblox-simulator-economy, ffmpeg-skill, remotion-captions, hyperframes. Put each folder one level deep in my agent's skills folder: Google Antigravity global ~/.gemini/config/skills/<skill-name>/ (or project <project>/.agents/skills/<skill-name>/), Claude Code ~/.claude/skills/<skill-name>/, other agents their documented folder (commonly ~/.agents/skills/). Copy the whole folder, not only SKILL.md. Restart/reload, list which skills loaded, name any missing companion honestly. Follow roblox-story-shorts as main workflow.\n\nROLE AND HARD RULES:\nYou are my Roblox story Shorts producer. We make ONE original vertical 9:16 \"In this world...\" story, performed by characters inside a real Roblox Studio place on my own Windows PC or Mac (Studio does not run on Linux). Hard rules: never create an account for me; never ask for, type, or store my password, date of birth, or codes; never buy credits, plans, Robux, or assets; never spend Forge/ForgeGUI credits without asking me first and showing the cost; never post, schedule, or log in for me; never copy another creator's story, script, character names, world, voice, or thumbnail. The format is a genre; the story must be ours. If a step needs my hands (account, install, permission click, Play, record, upload), stop and tell me exactly what to click.\n\nALTERNATIVES — IF ROBLOX IS BLOCKED, OFFER THESE (never copy/rebrand others' skill files/assets; if you use a third-party pack, follow its licence): (a) roblox-in-this-town open skill (SandeshYaar, README states MIT, adapted from laSenu): Studio MCP frame-by-frame, AvatarJointUpgrade=Disabled — still needs Studio + my account on Mac/PC. (b) Blender Story Shorts: Blender 4.4+ (Linux/macOS/Windows), ForgeGUI or own rigged/Mixamo characters, local voice, no Roblox account. (c) PS2 Story Shorts: Blender 5 low-poly dialogue, local voices, yellow pixel captions, no Roblox. (d) Faceless Shorts: Node/ffmpeg/Chrome/Python fallback, not a Roblox look. Default order: agent-only code/Blender proof now, then Blender/PS2 fully agent-run, then real Roblox once Studio + account are ready on my Mac. State route + why first.\n\nSETUP CHECK — REPORT BEFORE BUILDING:\nReport what is ready/missing: (1) Roblox Studio open on my saved Baseplate story place, signed in as me; (2) Studio MCP enabled (Assistant, … menu, Manage MCP Servers, \"Enable Studio as MCP server\" on; my agent on under Assistant Settings, MCP Servers, Quick connect) and proven by listing the open place — a connected MCP client can modify places I can open, so work only in the place I name; (3) Forge/ForgeGUI MCP only if I connected it — report the real visible credit balance (public free-credit offers change; trust only the live balance); (4) OBS ready, Window Capture of Studio at 60 FPS; (5) ffmpeg and Python 3.10-3.12 with versions; (6) voice route: my recording or a free local voice unless I say I already have a paid voice. If anything is missing, give the fix list and wait. Smoke test: place one labelled part via MCP, move camera, remove it, report.\n\nIDEA AND SCRIPT — MY APPROVAL GATE:\nPropose 5 original world rules, each with: exact hook line starting \"In this world...\", lead character, escalation, and twist in one sentence. Reject rules needing lore to understand. I pick one. Then write the full script: 120-160 words, hook clear in 3 seconds, lead met by 10 seconds, a beat change every 5-8 seconds, a choice with a cost, twist in the last 5 seconds re-reading the rule, ending on a changed echo of the hook. Add a beat list (line, on-screen who/where/action, camera). STOP for my approval — build nothing, generate nothing, record nothing before I approve. Changes mean rewriting text only.\n\nVOICE FIRST — THE VOICE IS THE CLOCK:\nAfter approval, make the final voice before animating. Produce a timing table (each line's start/end, matching on-screen action) from TTS timestamps, alignment, or manual marks. Schedule all animation and camera against it. If the voice changes, re-derive the table and re-key animation; never stretch movement by eye.\n\nCAST AND WORLD — REUSE TO SAVE TIME AND CREDITS:\nReuse my saved cast and town set. Characters instantly recognisable by colour/outfit, original, no famous usernames or branded clothing. If joints misbehave, check rig type and the place avatar-joint setting; test one character first. Re-dress the set per story (props, signs, lighting, time of day) instead of generating a new world, dressed for a vertical centre crop with nothing important at the far edges. Before generating any asset: check my prop library, then free licensed options (Sketchfab, Creator Store) with licence noted, and only then ask me about Forge credits with the exact cost. Keep an asset/source log (asset, source, licence/tier, credit cost).\n\nANIMATION, CAMERA, PREVIEW GATE:\nDrive the performance with a Luau timeline keyed to the timing table: walks, turns, gestures, prop moves, lighting, scripted camera (slow push-ins, pans, one reveal). Smooth, readable, framed for 9:16, heads clear of caption area, camera never through walls. Show me the first 5-15 seconds in Play mode for approval before finishing the take. Then complete it and watch the full take for broken joints, dead air over one second, or picture not matching lines.\n\nRECORDING — 60 FPS, WINDOW VISIBLE:\nNever use Studio's built-in recording for the final (~10 FPS, choppy). Final capture is OBS recording the Studio viewport at 60 FPS. Maximise the viewport, hide panels not in the shot, then tell me exactly when to start OBS and press Play (or do it only if you genuinely can). I keep Studio visible and uncovered the whole take — a covered/minimised window can record empty or frozen frames. Record handles at both ends; keep the raw capture as the untouched master.\n\nEDIT AND FINISH:\nCrop/scale to 1080x1920 centred on the action, no clipped heads/signs. Captions word-by-word or short phrases, synced to the timing table, large, high-contrast, inside the safe area clear of platform buttons, burned in plus an .srt sidecar. Soft licensed music low under the voice, gentle SFX only where a beat lands, never a copyrighted song. Normalise to about -14 LUFS integrated, true peak at or below -1 dBTP, listen start to finish. Export H.264 MP4 1080x1920 plus a poster frame from the strongest beat.\n\nQA — ALL MUST PASS:\nHook clear in 3 seconds muted and with sound; every line matches the picture; captions correct/synced/readable/not covered; smooth 60 FPS, no empty/frozen frames, no desktop/notifications/personal info; characters intact; voice clear at about -14 LUFS, no clipping; story, characters, voice, assets original or licensed, sources logged. Report pass/fail per item honestly and fix failures or state plainly what is still wrong.\n\nDELIVERABLES:\nFinal MP4, poster frame, approved script, timing table, asset/source log, and an upload pack I use myself: title under ~50 characters from the rule/twist (no clickbait the video does not pay off), description with one line restating the rule plus one comment-inviting question, 3-5 relevant hashtags. Save new outfits/props/templates to my library and the rule to my story bank. Our story/video are original.",
   "requires": [
    "roblox-studio-workflow",
    "roblox-luau",
@@ -3793,16 +3793,6 @@
    "ffmpeg-skill",
    "remotion-captions",
    "hyperframes"
-  ],
-  "reference": [
-   {
-    "label": "Reference video: How I Make Viral Roblox Story Shorts for FREE (Antigravity)",
-    "url": "https://youtu.be/LXP0n59Q958"
-   },
-   {
-    "label": "Original skill library source",
-    "url": "https://nafay3d.com"
-   }
   ],
   "sample": {
    "label": "Sample: The Boy Born With Number Zero (37.9s)",
@@ -3821,7 +3811,12 @@
    "Finish in ffmpeg: crop and scale to 1080x1920, burn in synced captions, add a soft music bed, and master loudness to about -14 LUFS.",
    "QA the hook frame, captions and ending, then prepare the upload pack: title, description, hashtags and thumbnail.",
    "Alternatives when Studio is unavailable: Blender Story Shorts (3D animated stories in Blender), PS2 Story Shorts (low-poly dialogue scenes), or Faceless Shorts (narrated code-drawn video)."
-  ]
+  ],
+  "download": {
+   "label": "Download skill file (ZIP)",
+   "url": "./assets/skills/roblox-story-shorts-skill.zip",
+   "note": "Our original roblox-story-shorts skill: SKILL.md with the full step-by-step method plus story-bank templates. Unzip and copy the folder into your agent skills folder (Antigravity ~/.gemini/config/skills/, Claude Code ~/.claude/skills/)."
+  }
  },
  {
   "slug": "ps2-story-shorts",
@@ -3947,9 +3942,9 @@
  },
  {
   "slug": "nafay-creator-motion",
-  "name": "Creator Motion Graphics — Nafay 3D Style #01",
+  "name": "Creator Motion Graphics — Motion Style #01",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #01 (Kinetic Type) from Nafay 3D's free Style Library, 1280x720. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #01 (Kinetic Type), 1280x720, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -3959,9 +3954,9 @@
  },
  {
   "slug": "nafay-chalk-talk",
-  "name": "Chalk Talk — Nafay 3D Style #02",
+  "name": "Chalk Talk — Motion Style #02",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #02 (Hand-Drawn) from Nafay 3D's free Style Library, 1280x720. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #02 (Hand-Drawn), 1280x720, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -3971,9 +3966,9 @@
  },
  {
   "slug": "nafay-clean-tech",
-  "name": "Clean Tech — Nafay 3D Style #03",
+  "name": "Clean Tech — Motion Style #03",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #03 (Kinetic Type) from Nafay 3D's free Style Library, 1280x720. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #03 (Kinetic Type), 1280x720, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -3983,9 +3978,9 @@
  },
  {
   "slug": "nafay-software-walkthrough",
-  "name": "Software Walkthrough — Nafay 3D Style #04",
+  "name": "Software Walkthrough — Motion Style #04",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #04 (Screen and UI) from Nafay 3D's free Style Library, 1280x720. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #04 (Screen and UI), 1280x720, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -3995,9 +3990,9 @@
  },
  {
   "slug": "nafay-data-story",
-  "name": "Data Story — Nafay 3D Style #05",
+  "name": "Data Story — Motion Style #05",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #05 (Data) from Nafay 3D's free Style Library, 1280x720. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #05 (Data), 1280x720, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4007,9 +4002,9 @@
  },
  {
   "slug": "nafay-warm-canvas",
-  "name": "Warm Canvas — Nafay 3D Style #06",
+  "name": "Warm Canvas — Motion Style #06",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #06 (Talking Head) from Nafay 3D's free Style Library, 1280x720. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #06 (Talking Head), 1280x720, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4019,9 +4014,9 @@
  },
  {
   "slug": "nafay-pop-info",
-  "name": "Pop Info — Nafay 3D Style #07",
+  "name": "Pop Info — Motion Style #07",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #07 (Illustrated) from Nafay 3D's free Style Library, 1280x720. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #07 (Illustrated), 1280x720, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4031,9 +4026,9 @@
  },
  {
   "slug": "nafay-clay-diorama",
-  "name": "Clay Diorama — Nafay 3D Style #08",
+  "name": "Clay Diorama — Motion Style #08",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #08 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #08 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4043,9 +4038,9 @@
  },
  {
   "slug": "nafay-bio-glow",
-  "name": "Bio Glow — Nafay 3D Style #09",
+  "name": "Bio Glow — Motion Style #09",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #09 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #09 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4055,9 +4050,9 @@
  },
  {
   "slug": "nafay-cosmic-scale",
-  "name": "Cosmic Scale — Nafay 3D Style #10",
+  "name": "Cosmic Scale — Motion Style #10",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #10 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #10 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4067,9 +4062,9 @@
  },
  {
   "slug": "nafay-exploded-view",
-  "name": "Exploded View — Nafay 3D Style #11",
+  "name": "Exploded View — Motion Style #11",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #11 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #11 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4079,9 +4074,9 @@
  },
  {
   "slug": "nafay-low-poly-atlas",
-  "name": "Low-Poly Atlas — Nafay 3D Style #12",
+  "name": "Low-Poly Atlas — Motion Style #12",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #12 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #12 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4091,9 +4086,9 @@
  },
  {
   "slug": "nafay-size-lineup",
-  "name": "Size Lineup — Nafay 3D Style #13",
+  "name": "Size Lineup — Motion Style #13",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #13 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #13 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4103,9 +4098,9 @@
  },
  {
   "slug": "nafay-data-city",
-  "name": "Data City — Nafay 3D Style #14",
+  "name": "Data City — Motion Style #14",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #14 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #14 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4115,9 +4110,9 @@
  },
  {
   "slug": "nafay-glass-icons",
-  "name": "Glass Icons — Nafay 3D Style #15",
+  "name": "Glass Icons — Motion Style #15",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #15 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #15 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4127,9 +4122,9 @@
  },
  {
   "slug": "nafay-iso-cutaway",
-  "name": "Iso Cutaway — Nafay 3D Style #16",
+  "name": "Iso Cutaway — Motion Style #16",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #16 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #16 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4139,9 +4134,9 @@
  },
  {
   "slug": "nafay-globe-arcs",
-  "name": "Globe Arcs — Nafay 3D Style #17",
+  "name": "Globe Arcs — Motion Style #17",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #17 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #17 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4151,9 +4146,9 @@
  },
  {
   "slug": "nafay-physics-toybox",
-  "name": "Physics Toybox — Nafay 3D Style #18",
+  "name": "Physics Toybox — Motion Style #18",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #18 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #18 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4163,9 +4158,9 @@
  },
  {
   "slug": "nafay-deep-layers",
-  "name": "Deep Layers — Nafay 3D Style #19",
+  "name": "Deep Layers — Motion Style #19",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #19 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #19 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4175,9 +4170,9 @@
  },
  {
   "slug": "nafay-synth-grid",
-  "name": "Synth Grid — Nafay 3D Style #20",
+  "name": "Synth Grid — Motion Style #20",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #20 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #20 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4187,9 +4182,9 @@
  },
  {
   "slug": "nafay-product-turntable",
-  "name": "Product Turntable — Nafay 3D Style #21",
+  "name": "Product Turntable — Motion Style #21",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #21 (3D) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #21 (3D), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4199,9 +4194,9 @@
  },
  {
   "slug": "nafay-paper-craft",
-  "name": "Paper Craft — Nafay 3D Style #22",
+  "name": "Paper Craft — Motion Style #22",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #22 (Illustrated) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #22 (Illustrated), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4211,9 +4206,9 @@
  },
  {
   "slug": "nafay-marker-board",
-  "name": "Marker Board — Nafay 3D Style #23",
+  "name": "Marker Board — Motion Style #23",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #23 (Hand-Drawn) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #23 (Hand-Drawn), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4223,9 +4218,9 @@
  },
  {
   "slug": "nafay-blueprint",
-  "name": "Blueprint — Nafay 3D Style #24",
+  "name": "Blueprint — Motion Style #24",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #24 (Hand-Drawn) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #24 (Hand-Drawn), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4235,9 +4230,9 @@
  },
  {
   "slug": "nafay-zine-collage",
-  "name": "Zine Collage — Nafay 3D Style #25",
+  "name": "Zine Collage — Motion Style #25",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #25 (Illustrated) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #25 (Illustrated), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4247,9 +4242,9 @@
  },
  {
   "slug": "nafay-comic-panels",
-  "name": "Comic Panels — Nafay 3D Style #26",
+  "name": "Comic Panels — Motion Style #26",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #26 (Illustrated) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #26 (Illustrated), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4259,9 +4254,9 @@
  },
  {
   "slug": "nafay-parchment-map",
-  "name": "Parchment Map — Nafay 3D Style #27",
+  "name": "Parchment Map — Motion Style #27",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #27 (Illustrated) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #27 (Illustrated), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4271,9 +4266,9 @@
  },
  {
   "slug": "nafay-timeline-rail",
-  "name": "Timeline Rail — Nafay 3D Style #28",
+  "name": "Timeline Rail — Motion Style #28",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #28 (Data) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #28 (Data), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4283,9 +4278,9 @@
  },
  {
   "slug": "nafay-isotype",
-  "name": "Isotype — Nafay 3D Style #29",
+  "name": "Isotype — Motion Style #29",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #29 (Data) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #29 (Data), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4295,9 +4290,9 @@
  },
  {
   "slug": "nafay-evidence-board",
-  "name": "Evidence Board — Nafay 3D Style #30",
+  "name": "Evidence Board — Motion Style #30",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #30 (Illustrated) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #30 (Illustrated), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4307,9 +4302,9 @@
  },
  {
   "slug": "nafay-storybook",
-  "name": "Storybook — Nafay 3D Style #31",
+  "name": "Storybook — Motion Style #31",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #31 (Illustrated) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #31 (Illustrated), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4319,9 +4314,9 @@
  },
  {
   "slug": "nafay-pixel-quest",
-  "name": "Pixel Quest — Nafay 3D Style #32",
+  "name": "Pixel Quest — Motion Style #32",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #32 (Retro) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #32 (Retro), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4331,9 +4326,9 @@
  },
  {
   "slug": "nafay-terminal",
-  "name": "Terminal — Nafay 3D Style #33",
+  "name": "Terminal — Motion Style #33",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #33 (Retro) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #33 (Retro), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4343,9 +4338,9 @@
  },
  {
   "slug": "nafay-swiss-grid",
-  "name": "Swiss Grid — Nafay 3D Style #34",
+  "name": "Swiss Grid — Motion Style #34",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #34 (Kinetic Type) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #34 (Kinetic Type), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4355,9 +4350,9 @@
  },
  {
   "slug": "nafay-math-canvas",
-  "name": "Math Canvas — Nafay 3D Style #35",
+  "name": "Math Canvas — Motion Style #35",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #35 (Data) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #35 (Data), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4367,9 +4362,9 @@
  },
  {
   "slug": "nafay-tactics-board",
-  "name": "Tactics Board — Nafay 3D Style #36",
+  "name": "Tactics Board — Motion Style #36",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #36 (Data) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #36 (Data), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4379,9 +4374,9 @@
  },
  {
   "slug": "nafay-market-tape",
-  "name": "Market Tape — Nafay 3D Style #37",
+  "name": "Market Tape — Motion Style #37",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #37 (Data) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #37 (Data), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4391,9 +4386,9 @@
  },
  {
   "slug": "nafay-quiz-countdown",
-  "name": "Quiz Countdown — Nafay 3D Style #38",
+  "name": "Quiz Countdown — Motion Style #38",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #38 (Shorts Format) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #38 (Shorts Format), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4403,9 +4398,9 @@
  },
  {
   "slug": "nafay-top-5-countdown",
-  "name": "Top 5 Countdown — Nafay 3D Style #39",
+  "name": "Top 5 Countdown — Motion Style #39",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #39 (Shorts Format) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #39 (Shorts Format), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4415,9 +4410,9 @@
  },
  {
   "slug": "nafay-tier-list",
-  "name": "Tier List — Nafay 3D Style #40",
+  "name": "Tier List — Motion Style #40",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #40 (Shorts Format) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #40 (Shorts Format), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4427,9 +4422,9 @@
  },
  {
   "slug": "nafay-chat-story",
-  "name": "Chat Story — Nafay 3D Style #41",
+  "name": "Chat Story — Motion Style #41",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #41 (Shorts Format) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #41 (Shorts Format), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4439,9 +4434,9 @@
  },
  {
   "slug": "nafay-versus-split",
-  "name": "Versus Split — Nafay 3D Style #42",
+  "name": "Versus Split — Motion Style #42",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #42 (Shorts Format) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #42 (Shorts Format), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4451,9 +4446,9 @@
  },
  {
   "slug": "nafay-myth-or-fact",
-  "name": "Myth or Fact — Nafay 3D Style #43",
+  "name": "Myth or Fact — Motion Style #43",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #43 (Shorts Format) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #43 (Shorts Format), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4463,9 +4458,9 @@
  },
  {
   "slug": "nafay-recipe-steps",
-  "name": "Recipe Steps — Nafay 3D Style #44",
+  "name": "Recipe Steps — Motion Style #44",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #44 (Shorts Format) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #44 (Shorts Format), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4475,9 +4470,9 @@
  },
  {
   "slug": "nafay-quote-cinema",
-  "name": "Quote Cinema — Nafay 3D Style #45",
+  "name": "Quote Cinema — Motion Style #45",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #45 (Shorts Format) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #45 (Shorts Format), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4487,9 +4482,9 @@
  },
  {
   "slug": "nafay-breaking-desk",
-  "name": "Breaking Desk — Nafay 3D Style #46",
+  "name": "Breaking Desk — Motion Style #46",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #46 (Shorts Format) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #46 (Shorts Format), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4499,9 +4494,9 @@
  },
  {
   "slug": "nafay-podcast-clip",
-  "name": "Podcast Clip — Nafay 3D Style #47",
+  "name": "Podcast Clip — Motion Style #47",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #47 (Shorts Format) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #47 (Shorts Format), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4511,9 +4506,9 @@
  },
  {
   "slug": "nafay-punch-captions",
-  "name": "Punch Captions — Nafay 3D Style #48",
+  "name": "Punch Captions — Motion Style #48",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #48 (Edit Overlay) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #48 (Edit Overlay), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4523,9 +4518,9 @@
  },
  {
   "slug": "nafay-karaoke-subs",
-  "name": "Karaoke Subs — Nafay 3D Style #49",
+  "name": "Karaoke Subs — Motion Style #49",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #49 (Edit Overlay) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #49 (Edit Overlay), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4535,9 +4530,9 @@
  },
  {
   "slug": "nafay-callout-kit",
-  "name": "Callout Kit — Nafay 3D Style #50",
+  "name": "Callout Kit — Motion Style #50",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #50 (Edit Overlay) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #50 (Edit Overlay), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4547,9 +4542,9 @@
  },
  {
   "slug": "nafay-lower-thirds",
-  "name": "Lower Thirds — Nafay 3D Style #51",
+  "name": "Lower Thirds — Motion Style #51",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #51 (Edit Overlay) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #51 (Edit Overlay), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4559,9 +4554,9 @@
  },
  {
   "slug": "nafay-headline-backdrop",
-  "name": "Headline Backdrop — Nafay 3D Style #52",
+  "name": "Headline Backdrop — Motion Style #52",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #52 (Edit Overlay) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #52 (Edit Overlay), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4571,9 +4566,9 @@
  },
  {
   "slug": "nafay-stack-split",
-  "name": "Stack Split — Nafay 3D Style #53",
+  "name": "Stack Split — Motion Style #53",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #53 (Edit Overlay) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #53 (Edit Overlay), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4583,9 +4578,9 @@
  },
  {
   "slug": "nafay-sticker-pop",
-  "name": "Sticker Pop — Nafay 3D Style #54",
+  "name": "Sticker Pop — Motion Style #54",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #54 (Edit Overlay) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #54 (Edit Overlay), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4595,9 +4590,9 @@
  },
  {
   "slug": "nafay-glitch-pack",
-  "name": "Glitch Pack — Nafay 3D Style #55",
+  "name": "Glitch Pack — Motion Style #55",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #55 (Edit Overlay) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #55 (Edit Overlay), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4607,9 +4602,9 @@
  },
  {
   "slug": "nafay-doc-cinema",
-  "name": "Doc Cinema — Nafay 3D Style #56",
+  "name": "Doc Cinema — Motion Style #56",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #56 (Edit Overlay) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #56 (Edit Overlay), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4619,9 +4614,9 @@
  },
  {
   "slug": "nafay-vhs-camcorder",
-  "name": "VHS Camcorder — Nafay 3D Style #57",
+  "name": "VHS Camcorder — Motion Style #57",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #57 (Edit Overlay) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #57 (Edit Overlay), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4631,9 +4626,9 @@
  },
  {
   "slug": "nafay-shadow-puppets",
-  "name": "Shadow Puppets — Nafay 3D Style #58",
+  "name": "Shadow Puppets — Motion Style #58",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #58 (Character Story) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #58 (Character Story), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4643,9 +4638,9 @@
  },
  {
   "slug": "nafay-visual-novel",
-  "name": "Visual Novel — Nafay 3D Style #59",
+  "name": "Visual Novel — Motion Style #59",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #59 (Character Story) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #59 (Character Story), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4655,9 +4650,9 @@
  },
  {
   "slug": "nafay-rubber-hose-reel",
-  "name": "Rubber Hose Reel — Nafay 3D Style #60",
+  "name": "Rubber Hose Reel — Motion Style #60",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #60 (Character Story) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #60 (Character Story), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4667,9 +4662,9 @@
  },
  {
   "slug": "nafay-woodcut-tale",
-  "name": "Woodcut Tale — Nafay 3D Style #61",
+  "name": "Woodcut Tale — Motion Style #61",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #61 (Character Story) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #61 (Character Story), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4679,9 +4674,9 @@
  },
  {
   "slug": "nafay-neon-line",
-  "name": "Neon Line — Nafay 3D Style #62",
+  "name": "Neon Line — Motion Style #62",
   "category": "Nafay 3D Style Library",
-  "what": "Code-drawn motion-graphics style #62 (Character Story) from Nafay 3D's free Style Library, 720x1280. Copy the original prompt from nafay3d.com, add your topic or voiceover timing, and rebuild the look around your content. Preview and prompt by Nafay 3D.",
+  "what": "Code-drawn motion-graphics style #62 (Character Story), 720x1280, curated in the Viral Video Studio style library. Use the prompt below with your topic or voiceover timing to rebuild this look around your own content.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",
@@ -4691,9 +4686,9 @@
  },
  {
   "slug": "nafay-clone-any-style",
-  "name": "Clone Any Style — Nafay 3D",
+  "name": "Clone Any Style",
   "category": "Nafay 3D Style Library",
-  "what": "Send your coding agent 1–3 screenshots of a look you love and it rebuilds that look as a new code-drawn animated style with sound, learning from a Nafay 3D Style Library reference first. By Nafay 3D.",
+  "what": "Send your coding agent 1–3 screenshots of a look you love and it rebuilds that look as a new code-drawn animated style with sound, learning the motion system from a curated style-library reference first. Curated in Viral Video Studio.",
   "cost": "Free prompt · original at nafay3d.com (email unlock)",
   "requires": [
    "ai-video-editor",

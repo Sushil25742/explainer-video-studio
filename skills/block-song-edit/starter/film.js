@@ -2,7 +2,7 @@
 import {film,look,mixLook,mix3,sea,lampPost,petals,fireflies,Person,guest,lantern,tree,island,haveli,windmill,cloud,mountains,balloon,boat,lights,fall,fence,cow,hen,clothes,pots,crate,skyLamp,waterLamps,twin,lerp,ss,eIO,eO,eI} from './engine/stage.js';
 
 export const boot=(cv,W,H,q)=>film(cv,W,H,q,{
- dur:9, handle:'@yourname', cover:7.9,
+ dur:9, handle:'Sushil S.H. Sah', cover:7.9,
  cuts:[0,2.35,4.55,6.75],
  wall:['#ffb3cf','#ff8fb8','#ffd3e2','#ff7fae','#ffe6ee'],          // blocks open the film and close it, so it loops
  changes:[{into:1,kind:'word'},{into:2,kind:'columns'},{into:3,kind:'heart',at:[.5,.45]}],
