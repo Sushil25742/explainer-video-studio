@@ -30,8 +30,8 @@
     guides: '<svg viewBox="0 0 20 20"><path d="M10 5Q6 2 1.7 3.5v12Q6 14 10 17q4-3 8.3-1.5v-12Q14 2 10 5v12"/></svg>'
   };
   const L = zh
-    ? { videos: "视频", thumbs: "缩略图", studio: "工作室封面", skills: "技能", guides: "指南", tag: "Sushil 制作 · 133 种风格" }
-    : { videos: "Videos", thumbs: "Thumbnails", studio: "Studio Thumbs", skills: "Skills", guides: "Guides", tag: "By Sushil · 133 styles" };
+    ? { videos: "视频", thumbs: "缩略图", studio: "工作室缩略图", skills: "视频技能", guides: "指南", tag: "Sushil 制作 · 133 种风格" }
+    : { videos: "Videos", thumbs: "Thumbnails", studio: "Studio Thumbnails", skills: "Video Skills", guides: "Guides", tag: "By Sushil · 133 styles" };
 
   const headerHTML = (active, langHref, langLabel) => `
   <div class="topbar-wrap"><header class="topbar">
