@@ -14,3 +14,14 @@ body.g-page{background:var(--paper);color:var(--text)}
 .studio-guide .card b{display:block;font-size:17px;color:var(--text);margin-bottom:6px}
 .studio-guide .card p{font-size:14px;margin:0}
 .studio-guide a.go{display:inline-block;margin-top:12px;font-weight:700;color:var(--pop)}
+
+/* 06/07 sections inside the guide column */
+.ev-manual .sg-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+.ev-manual .sg-card{background:var(--tile);border:1.5px solid var(--edge);border-top:4px solid #ffb020;border-radius:14px;padding:18px}
+.ev-manual .sg-card b{display:block;font-size:17px;color:var(--text);margin-bottom:6px}
+.ev-manual .sg-card p{font-size:14px;margin:0}
+.ev-manual .sg-card a.go{display:inline-block;margin-top:12px;font-weight:700;color:var(--pop)}
+.ev-manual .sg-card a.go:hover{text-decoration:underline}
+.m-tabs{flex-wrap:wrap}
+@media(max-width:740px){.m-tabs{gap:8px 16px}.m-tabs a{min-height:44px;display:flex;align-items:center}}
+nav .tools{flex-wrap:wrap}
