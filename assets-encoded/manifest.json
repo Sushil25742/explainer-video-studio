@@ -181,20 +181,19 @@
   },
   {
    "path": "docs/assets/skills/ai-video-editor-poster.jpg",
-   "size": 52494,
-   "sha256": "f07a1b689288e4cc18c97de19bcf8122bd6fcfa3c122c8c6c48b9828ab65c71f",
+   "size": 144618,
+   "sha256": "a2b37aba34bae49b236e6ff446ca56d03a8ddae02c4117c6719d1d6858af3323",
    "encoded_parts": [
     "assets-encoded/docs/assets/skills/ai-video-editor-poster.jpg.b64"
    ]
   },
   {
    "path": "docs/assets/skills/ai-video-editor-sample.mp4",
-   "size": 3368804,
-   "sha256": "aa0c741d31cfdb8eebb3594ebb9b5ec7987f9abb6e9153c0c91ca21d25e65522",
+   "size": 2443503,
+   "sha256": "a6f93d022d08b955f0e7636fb340a47fce20c683ec290e17c694de6133b414e9",
    "encoded_parts": [
     "assets-encoded/docs/assets/skills/ai-video-editor-sample.mp4.b64.part001",
-    "assets-encoded/docs/assets/skills/ai-video-editor-sample.mp4.b64.part002",
-    "assets-encoded/docs/assets/skills/ai-video-editor-sample.mp4.b64.part003"
+    "assets-encoded/docs/assets/skills/ai-video-editor-sample.mp4.b64.part002"
    ]
   },
   {
@@ -225,40 +224,40 @@
   },
   {
    "path": "docs/assets/skills/roblox-story-shorts-poster.jpg",
-   "size": 163528,
-   "sha256": "1197f54c2d035a4fa243fe0a869630024ec580d4266c975a5244109580a9303b",
+   "size": 98237,
+   "sha256": "615e35d96c721a9c11493b5aedeec326e6831599fdb89c78465354d1249281a4",
    "encoded_parts": [
     "assets-encoded/docs/assets/skills/roblox-story-shorts-poster.jpg.b64"
    ]
   },
   {
    "path": "docs/assets/skills/roblox-story-shorts-sample.mp4",
-   "size": 4506779,
-   "sha256": "ca5bf91f5f3c6135a35b13f86c94cde8898ff8bcc0d62c86a7c07f092e125b30",
+   "size": 5910331,
+   "sha256": "be66f640211f9da4a175b894d9e4660f1cf7f60c1549e8ba75c2da9ef4d37648",
    "encoded_parts": [
     "assets-encoded/docs/assets/skills/roblox-story-shorts-sample.mp4.b64"
    ]
   },
   {
    "path": "docs/assets/skills/roblox-story-shorts-skill.zip",
-   "size": 14014,
-   "sha256": "287cd3c3f73f9b957a16213f33ad2fe74dff943a1e652a4660f5787b61dd3b42",
+   "size": 15430,
+   "sha256": "6242030a896327122d6816c6c642594ed38d0987df6475b91418d42af06f345a",
    "encoded_parts": [
     "assets-encoded/docs/assets/skills/roblox-story-shorts-skill.zip.b64"
    ]
   },
   {
    "path": "docs/assets/skills/stream-clips-poster.jpg",
-   "size": 88543,
-   "sha256": "1407e20414ea92e810a7eb2aeae79b07ab77f4442f9c9db3ddc590882c5227c6",
+   "size": 170554,
+   "sha256": "df46fbbd4bb206f0338bd2d44267de9ccb3008a5f83f65d711149d936953bc92",
    "encoded_parts": [
     "assets-encoded/docs/assets/skills/stream-clips-poster.jpg.b64"
    ]
   },
   {
    "path": "docs/assets/skills/stream-clips-sample.mp4",
-   "size": 4188591,
-   "sha256": "db6ffa25ad0cf5ad14ad8add6be44887fb150adccabdebe1b7dc22486bb41751",
+   "size": 4676826,
+   "sha256": "0919c2e56e5b42f3b805f4d7df78e4ac3138fd6438d5f63d8f2af6471d718b9e",
    "encoded_parts": [
     "assets-encoded/docs/assets/skills/stream-clips-sample.mp4.b64.part001",
     "assets-encoded/docs/assets/skills/stream-clips-sample.mp4.b64.part002",
@@ -4359,16 +4358,16 @@
   },
   {
    "path": "templates/genre-voice-layout/images/ai-video-editor-proof.jpg",
-   "size": 52494,
-   "sha256": "f07a1b689288e4cc18c97de19bcf8122bd6fcfa3c122c8c6c48b9828ab65c71f",
+   "size": 144618,
+   "sha256": "a2b37aba34bae49b236e6ff446ca56d03a8ddae02c4117c6719d1d6858af3323",
    "encoded_parts": [
     "assets-encoded/templates/genre-voice-layout/images/ai-video-editor-proof.jpg.b64"
    ]
   },
   {
    "path": "templates/genre-voice-layout/images/stream-clips-proof.jpg",
-   "size": 88543,
-   "sha256": "1407e20414ea92e810a7eb2aeae79b07ab77f4442f9c9db3ddc590882c5227c6",
+   "size": 170554,
+   "sha256": "df46fbbd4bb206f0338bd2d44267de9ccb3008a5f83f65d711149d936953bc92",
    "encoded_parts": [
     "assets-encoded/templates/genre-voice-layout/images/stream-clips-proof.jpg.b64"
    ]
